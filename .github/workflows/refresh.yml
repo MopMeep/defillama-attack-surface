@@ -1,0 +1,48 @@
+name: Refresh data
+
+on:
+  schedule:
+    - cron: "43 6 * * *"
+  workflow_dispatch:
+    inputs:
+      min_tvl:
+        description: "Minimum TVL in USD (daily runs use 500000)"
+        required: false
+        default: "500000"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Refresh hacks dataset and risk matrix
+        env:
+          MIN_TVL: ${{ github.event.inputs.min_tvl || '500000' }}
+        run: python3 scripts/refresh.py --min-tvl "$MIN_TVL"
+
+      - name: Commit and push changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data README.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: refresh hacks and risk matrix ($(date -u +%Y-%m-%d))"
+            git push
+          fi

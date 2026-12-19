@@ -1,0 +1,81 @@
+technique,dominant_classification,hacks,share_of_hacks_pct,hacks_last_2y,losses_usd,losses_last_2y_usd,median_loss_usd
+Improper Access Control,Access Control,146,10.26,49,1194397151.00,85427783.00,590000.00
+Spot Price Manipulation,Oracle Manipulation,137,9.63,49,840378363.66,101573214.66,750000.00
+Unknown,Protocol Logic,79,5.55,41,70412095.00,50618329.00,163326.00
+Private Key Compromised,Key Compromise,77,5.41,38,1261738076.00,224823366.00,2750000.00
+Hot Wallet Key Compromised,Key Compromise,60,4.22,11,3084392500.00,632375000.00,17350000.00
+Reentrancy,Reentrancy,58,4.08,7,385304515.00,44635700.00,1400000.00
+Missing Input Validation,Input Validation,57,4.01,19,334766461.53,11945859.53,542000.00
+Incorrect Share Accounting,Token & Share Accounting,49,3.44,29,69772366.36,20105366.36,200000.00
+Key Leaked via Infrastructure,Frontend & Infrastructure,46,3.23,14,6734259150.00,6438584150.00,4254000.00
+Swap Logic Flaw,Protocol Logic,41,2.88,19,53333029.88,5116468.88,191741.44
+Arithmetic Error,Token & Share Accounting,38,2.67,18,564789615.00,317143215.00,825000.00
+Infinite Mint,Token & Share Accounting,37,2.60,11,213565912.00,21196000.00,980000.00
+Withdrawal Logic Flaw,Protocol Logic,36,2.53,17,61868357.47,20624184.47,437000.00
+Arbitrary External Call,Access Control,33,2.32,13,37108508.00,9005530.00,608000.00
+Reward Logic Flaw,Protocol Logic,32,2.25,11,38765932.00,7096294.00,164500.00
+Phishing,Social Engineering,29,2.04,5,871993000.00,17700000.00,1735000.00
+Token Approval Abuse,Access Control,23,1.62,12,28858868.00,8789868.00,330000.00
+Admin Drain,Rugpull,21,1.48,3,180722316.00,4145000.00,2815000.00
+DNS Hijack,Frontend & Infrastructure,20,1.41,6,6947600.00,1930000.00,240000.00
+Forged Proof,Bridge & Cross-Chain,19,1.34,10,265452500.00,44033000.00,2260000.00
+Malicious Proposal,Governance,19,1.34,11,63149178.00,42904674.00,2173500.00
+Oracle Misconfiguration,Oracle Manipulation,19,1.34,12,27948500.00,11895500.00,894500.00
+Signature Verification Flaw,Input Validation,18,1.26,11,428925506.00,17595506.00,400000.00
+Bridge Logic Flaw,Bridge & Cross-Chain,18,1.26,11,35618867.55,24179031.55,768221.08
+Rounding Error,Token & Share Accounting,17,1.19,7,197333982.87,136901374.87,234000.00
+Donation Attack,Token & Share Accounting,16,1.12,7,372949000.00,145252000.00,1501000.00
+Malware,Social Engineering,13,0.91,2,331099000.00,118000000.00,4600000.00
+Weak Key Generation,Key Compromise,12,0.84,6,3832740000.00,160340000.00,2350000.00
+Deployer Key Compromised,Key Compromise,12,0.84,9,27694964.00,15057964.00,1157000.00
+Validator Key Compromised,Key Compromise,11,0.77,4,893321029.00,38050000.00,5300500.00
+Supply Chain Attack,Frontend & Infrastructure,11,0.77,7,233715260.00,132508260.00,1826500.00
+Uninitialized Proxy,Access Control,10,0.70,4,197707442.00,4215442.00,1400000.00
+Frontend Compromise,Frontend & Infrastructure,10,0.70,3,33148000.00,16830000.00,2450000.00
+Deposit Logic Flaw,Protocol Logic,10,0.70,3,10569998.00,1058461.00,576000.00
+Liquidity Rug,Rugpull,9,0.63,1,55319400.00,7300000.00,2500000.00
+Caller Impersonation,Access Control,9,0.63,7,28519000.00,22619000.00,2230000.00
+Unbacked Mint,Token & Share Accounting,9,0.63,6,25609666.00,11379666.00,731500.00
+Unbacked Cross-Chain Mint,Bridge & Cross-Chain,8,0.56,8,335466000.00,335466000.00,2095000.00
+Cross-Chain Message Spoofing,Bridge & Cross-Chain,8,0.56,8,309249529.00,309249529.00,2035000.00
+API Key Compromised,Frontend & Infrastructure,8,0.56,2,123013057.00,51893057.00,7696528.50
+Impersonation Scam,Social Engineering,8,0.56,4,61675800.00,13130000.00,3390000.00
+Backdoor Contract,Rugpull,8,0.56,2,38138600.00,169600.00,1949000.00
+Stale Oracle Price,Oracle Manipulation,8,0.56,1,31631000.00,300000.00,1345000.00
+Risk Parameter Abuse,Market Manipulation,8,0.56,1,26380666.00,287666.00,715000.00
+Liquidation Logic Flaw,Protocol Logic,7,0.49,5,18473400.00,14333400.00,380000.00
+Proxy Upgrade Hijack,Access Control,6,0.42,4,430455000.00,366355000.00,32050000.00
+Key Stored Publicly,Frontend & Infrastructure,6,0.42,2,16242693.00,10017693.00,937500.00
+Signer Phishing,Social Engineering,5,0.35,2,1637090000.00,1402000000.00,2000000.00
+Database Breach,Frontend & Infrastructure,5,0.35,2,224050000.00,2050000.00,2000000.00
+Flashloan Governance Attack,Governance,5,0.35,2,186881000.00,5020000.00,820000.00
+Incorrect Fee Accounting,Token & Share Accounting,5,0.35,2,7404000.00,504000.00,252000.00
+Social Account Takeover,Social Engineering,5,0.35,1,3180713.00,479885.00,479885.00
+Proof Verifier Bug,Bridge & Cross-Chain,4,0.28,3,572872262.00,2872262.00,1433631.00
+CDN Compromise,Frontend & Infrastructure,4,0.28,0,131465000.00,0,5600000.00
+Delegatecall Hijack,Access Control,4,0.28,1,50250000.00,11300000.00,12650000.00
+Borrow Logic Flaw,Protocol Logic,4,0.28,0,45402000.00,0,3625000.00
+Read-Only Reentrancy,Reentrancy,4,0.28,0,11125000.00,0,3350000.00
+Redeem Logic Flaw,Protocol Logic,4,0.28,2,4197100.00,206100.00,1044300.00
+Ownership Takeover,Access Control,4,0.28,2,1435200.00,260200.00,168500.00
+Session Key Compromised,Frontend & Infrastructure,3,0.21,1,33870000.00,170000.00,16935000.00
+First Depositor Attack,Token & Share Accounting,3,0.21,3,9857000.00,9857000.00,257000.00
+Decimal Miscalculation,Token & Share Accounting,3,0.21,2,5150000.00,3250000.00,1900000.00
+Staking Logic Flaw,Protocol Logic,3,0.21,2,647000.00,147000.00,97000.00
+Key Brute Forced,Key Compromise,2,0.14,0,72000000.00,0,72000000.00
+Spoofed Event Log,Bridge & Cross-Chain,2,0.14,1,17500000.00,4500000.00,8750000.00
+Treasury Misappropriation,Rugpull,2,0.14,0,8600000.00,0,4300000.00
+Exit Scam,Rugpull,2,0.14,0,1900000.00,0,950000.00
+Signature Replay,Input Validation,2,0.14,1,97984.00,29984.00,48992.00
+Market Maker Bot Exploited,Market Manipulation,1,0.07,1,100000000.00,100000000.00,100000000.00
+Vyper Compiler Bug,Reentrancy,1,0.07,0,61700000.00,0,61700000.00
+Blind Signing,Social Engineering,1,0.07,0,50000000.00,0,50000000.00
+MEV Bot Drained,Market Manipulation,1,0.07,1,7500000.00,7500000.00,7500000.00
+Missing Slippage Check,Protocol Logic,1,0.07,1,3600000.00,3600000.00,3600000.00
+Address Poisoning,Social Engineering,1,0.07,0,1450000.00,0,1450000.00
+Incomplete Signature Coverage,Input Validation,1,0.07,1,1300000.00,1300000.00,1300000.00
+Funding Rate Arbitrage,Market Manipulation,1,0.07,1,960000.00,960000.00,960000.00
+Merkle Proof Forgery,Access Control,1,0.07,1,730000.00,730000.00,730000.00
+Stale Price Arbitrage,Market Manipulation,1,0.07,0,565000.00,0,565000.00
+Predictable Oracle Update,Oracle Manipulation,1,0.07,1,401000.00,401000.00,401000.00
+Hash Collision,Input Validation,1,0.07,1,0.00,0.00,0.00
