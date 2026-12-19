@@ -61,7 +61,7 @@ The 13 attack vectors are DefiLlama's hack classifications:
 
 Four pillars (audits, maturity, complexity, value) are not tied to a specific past incident of the protocol, so their points are spread across vectors using empirical classification mixes. Mixes are computed from **all direct-linked hacks across all protocols** (not only the scored universe) and are written to [`data/risk/vector_weights.csv`](../data/risk/vector_weights.csv).
 
-History weights used in the mixes:
+The recency and severity functions used by the two history pillars (and, in its recency-only form, as a building block of the mixes):
 
 ```
 recency_history(age)  = 1.0 if age <= 2y; 0.6 if age <= 5y; else 0.3
@@ -69,7 +69,7 @@ severity_bonus(amount) = +1.0 if amount >= $100M; +0.5 if >= $10M; +0.25 if >= $
 history_unit(hack)    = recency_history(age) * (1 + severity_bonus(amount))
 ```
 
-(`amount = null` gives no bonus.) Hacks with a null/unrecognized classification are distributed according to the global direct-linked mix `g`; the global mix itself is the `recency_history`-weighted share of each classification among direct-linked hacks.
+(`amount = null` gives no bonus.) The global direct-linked mix `g` is the `recency_history(age)`-weighted share of each classification among direct-linked hacks that carry a recognized classification. The four pillar mixes use the weights listed in the table below; a hack with a null/unrecognized classification is routed to the fallback `g` in the maturity, complexity and value mixes, while the audit mix simply ignores it (as it does classifications outside the six code vectors).
 
 | Mix | Basis | Snapshot shares (nonzero) |
 |---|---|---|
