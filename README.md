@@ -7,7 +7,7 @@ Every incident in [DefiLlama's hacks dataset](https://defillama.com/hacks) (pull
 ## Current snapshot
 
 <!-- STATS:START -->
-- **Snapshot (UTC):** 2026-12-19 06:07:27
+- **Snapshot (UTC):** 2026-12-19 06:13:29
 - **Sources:** [DefiLlama `/hacks`](https://api.llama.fi/hacks) — 1,423 incidents (2011-06-19 → 2026-12-18); [DefiLlama `/protocols`](https://api.llama.fi/protocols) — 9,304 protocols listed
 - **Recorded losses (gross):** $27.74B across 1,349 incidents with an amount; `returnedFunds` is populated for 30 incidents totalling $8.73B
 - **Bridge hacks:** 109 incidents, $3.72B
