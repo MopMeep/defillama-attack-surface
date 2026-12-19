@@ -1,11 +1,11 @@
 category,protocols_in_scope,protocols_with_direct_hacks,hacks_all,hacks_last_2y,losses_usd,losses_last_2y_usd,distinct_vectors,top_classification
-Dexs,280,29,44,19,535971618.17,393347291.17,11,Protocol Logic
-Lending,130,25,33,23,384569883.53,188583883.53,9,Oracle Manipulation
+Dexs,278,29,44,19,535971618.17,393347291.17,11,Protocol Logic
+Lending,131,25,33,23,384569883.53,188583883.53,9,Oracle Manipulation
 CEX,66,20,30,11,9582200828.00,8475091000.00,6,Key Compromise
 Yield,94,11,15,7,110126127.00,9840935.00,8,Oracle Manipulation
 Yield Aggregator,39,8,13,3,284192842.00,5900000.00,7,Access Control
 Bridge,72,7,10,4,559430000.00,16300000.00,4,Input Validation
-Derivatives,55,7,9,6,87033403.00,77437403.00,7,Market Manipulation
+Derivatives,54,7,9,6,87033403.00,77437403.00,7,Market Manipulation
 Liquidity Manager,15,4,7,2,48207100.00,2507100.00,3,Oracle Manipulation
 CDP,36,2,4,3,28840000.00,22340000.00,4,Access Control
 Onchain Capital Allocator,43,4,4,3,7589840.00,4579840.00,3,Access Control
