@@ -1,10 +1,10 @@
 pillar,vector,share_pct,basis
-audits,Protocol Logic,23.63,"Global recency-weighted classification mix of hacks among code/process vectors (Access Control, Protocol Logic, Token & Share Accounting, Oracle Manipulation, Input Validation, Reentrancy)"
-audits,Access Control,22.50,"Global recency-weighted classification mix of hacks among code/process vectors (Access Control, Protocol Logic, Token & Share Accounting, Oracle Manipulation, Input Validation, Reentrancy)"
-audits,Oracle Manipulation,20.59,"Global recency-weighted classification mix of hacks among code/process vectors (Access Control, Protocol Logic, Token & Share Accounting, Oracle Manipulation, Input Validation, Reentrancy)"
-audits,Token & Share Accounting,18.08,"Global recency-weighted classification mix of hacks among code/process vectors (Access Control, Protocol Logic, Token & Share Accounting, Oracle Manipulation, Input Validation, Reentrancy)"
-audits,Input Validation,8.68,"Global recency-weighted classification mix of hacks among code/process vectors (Access Control, Protocol Logic, Token & Share Accounting, Oracle Manipulation, Input Validation, Reentrancy)"
-audits,Reentrancy,6.52,"Global recency-weighted classification mix of hacks among code/process vectors (Access Control, Protocol Logic, Token & Share Accounting, Oracle Manipulation, Input Validation, Reentrancy)"
+audits,Protocol Logic,23.56,"Global recency-weighted classification mix of hacks among code/process vectors (Access Control, Protocol Logic, Token & Share Accounting, Oracle Manipulation, Input Validation, Reentrancy)"
+audits,Access Control,22.43,"Global recency-weighted classification mix of hacks among code/process vectors (Access Control, Protocol Logic, Token & Share Accounting, Oracle Manipulation, Input Validation, Reentrancy)"
+audits,Oracle Manipulation,20.52,"Global recency-weighted classification mix of hacks among code/process vectors (Access Control, Protocol Logic, Token & Share Accounting, Oracle Manipulation, Input Validation, Reentrancy)"
+audits,Token & Share Accounting,18.34,"Global recency-weighted classification mix of hacks among code/process vectors (Access Control, Protocol Logic, Token & Share Accounting, Oracle Manipulation, Input Validation, Reentrancy)"
+audits,Input Validation,8.65,"Global recency-weighted classification mix of hacks among code/process vectors (Access Control, Protocol Logic, Token & Share Accounting, Oracle Manipulation, Input Validation, Reentrancy)"
+audits,Reentrancy,6.50,"Global recency-weighted classification mix of hacks among code/process vectors (Access Control, Protocol Logic, Token & Share Accounting, Oracle Manipulation, Input Validation, Reentrancy)"
 audits,Bridge & Cross-Chain,0.00,"Global recency-weighted classification mix of hacks among code/process vectors (Access Control, Protocol Logic, Token & Share Accounting, Oracle Manipulation, Input Validation, Reentrancy)"
 audits,Frontend & Infrastructure,0.00,"Global recency-weighted classification mix of hacks among code/process vectors (Access Control, Protocol Logic, Token & Share Accounting, Oracle Manipulation, Input Validation, Reentrancy)"
 audits,Governance,0.00,"Global recency-weighted classification mix of hacks among code/process vectors (Access Control, Protocol Logic, Token & Share Accounting, Oracle Manipulation, Input Validation, Reentrancy)"
@@ -12,41 +12,41 @@ audits,Key Compromise,0.00,"Global recency-weighted classification mix of hacks 
 audits,Market Manipulation,0.00,"Global recency-weighted classification mix of hacks among code/process vectors (Access Control, Protocol Logic, Token & Share Accounting, Oracle Manipulation, Input Validation, Reentrancy)"
 audits,Rugpull,0.00,"Global recency-weighted classification mix of hacks among code/process vectors (Access Control, Protocol Logic, Token & Share Accounting, Oracle Manipulation, Input Validation, Reentrancy)"
 audits,Social Engineering,0.00,"Global recency-weighted classification mix of hacks among code/process vectors (Access Control, Protocol Logic, Token & Share Accounting, Oracle Manipulation, Input Validation, Reentrancy)"
-maturity,Oracle Manipulation,20.44,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
-maturity,Protocol Logic,15.45,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
-maturity,Access Control,15.44,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
-maturity,Token & Share Accounting,11.59,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
-maturity,Key Compromise,10.04,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
-maturity,Reentrancy,5.79,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
-maturity,Input Validation,4.64,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
-maturity,Frontend & Infrastructure,4.26,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
-maturity,Rugpull,4.24,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
-maturity,Bridge & Cross-Chain,3.48,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
-maturity,Social Engineering,2.70,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
-maturity,Market Manipulation,1.16,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
+maturity,Oracle Manipulation,20.36,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
+maturity,Protocol Logic,15.39,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
+maturity,Access Control,15.38,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
+maturity,Token & Share Accounting,11.93,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
+maturity,Key Compromise,10.00,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
+maturity,Reentrancy,5.76,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
+maturity,Input Validation,4.62,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
+maturity,Frontend & Infrastructure,4.24,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
+maturity,Rugpull,4.22,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
+maturity,Bridge & Cross-Chain,3.47,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
+maturity,Social Engineering,2.69,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
+maturity,Market Manipulation,1.15,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
 maturity,Governance,0.78,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
-complexity,Key Compromise,16.40,Classification mix of hacks against multi-chain protocols (>= 5 chains)
-complexity,Protocol Logic,11.67,Classification mix of hacks against multi-chain protocols (>= 5 chains)
-complexity,Oracle Manipulation,11.66,Classification mix of hacks against multi-chain protocols (>= 5 chains)
-complexity,Access Control,10.31,Classification mix of hacks against multi-chain protocols (>= 5 chains)
-complexity,Token & Share Accounting,10.29,Classification mix of hacks against multi-chain protocols (>= 5 chains)
-complexity,Frontend & Infrastructure,8.90,Classification mix of hacks against multi-chain protocols (>= 5 chains)
-complexity,Input Validation,7.52,Classification mix of hacks against multi-chain protocols (>= 5 chains)
-complexity,Reentrancy,7.51,Classification mix of hacks against multi-chain protocols (>= 5 chains)
-complexity,Bridge & Cross-Chain,6.15,Classification mix of hacks against multi-chain protocols (>= 5 chains)
-complexity,Social Engineering,6.14,Classification mix of hacks against multi-chain protocols (>= 5 chains)
-complexity,Governance,2.06,Classification mix of hacks against multi-chain protocols (>= 5 chains)
-complexity,Market Manipulation,0.69,Classification mix of hacks against multi-chain protocols (>= 5 chains)
+complexity,Key Compromise,16.29,Classification mix of hacks against multi-chain protocols (>= 5 chains)
+complexity,Protocol Logic,11.60,Classification mix of hacks against multi-chain protocols (>= 5 chains)
+complexity,Oracle Manipulation,11.58,Classification mix of hacks against multi-chain protocols (>= 5 chains)
+complexity,Token & Share Accounting,10.90,Classification mix of hacks against multi-chain protocols (>= 5 chains)
+complexity,Access Control,10.24,Classification mix of hacks against multi-chain protocols (>= 5 chains)
+complexity,Frontend & Infrastructure,8.84,Classification mix of hacks against multi-chain protocols (>= 5 chains)
+complexity,Input Validation,7.47,Classification mix of hacks against multi-chain protocols (>= 5 chains)
+complexity,Reentrancy,7.46,Classification mix of hacks against multi-chain protocols (>= 5 chains)
+complexity,Bridge & Cross-Chain,6.11,Classification mix of hacks against multi-chain protocols (>= 5 chains)
+complexity,Social Engineering,6.10,Classification mix of hacks against multi-chain protocols (>= 5 chains)
+complexity,Governance,2.04,Classification mix of hacks against multi-chain protocols (>= 5 chains)
 complexity,Rugpull,0.69,Classification mix of hacks against multi-chain protocols (>= 5 chains)
-value,Key Compromise,25.05,"Loss-weighted classification mix, each hack capped at $50M"
+complexity,Market Manipulation,0.68,Classification mix of hacks against multi-chain protocols (>= 5 chains)
+value,Key Compromise,25.03,"Loss-weighted classification mix, each hack capped at $50M"
 value,Oracle Manipulation,12.66,"Loss-weighted classification mix, each hack capped at $50M"
-value,Token & Share Accounting,11.65,"Loss-weighted classification mix, each hack capped at $50M"
-value,Access Control,9.60,"Loss-weighted classification mix, each hack capped at $50M"
+value,Token & Share Accounting,11.66,"Loss-weighted classification mix, each hack capped at $50M"
+value,Access Control,9.61,"Loss-weighted classification mix, each hack capped at $50M"
 value,Frontend & Infrastructure,8.01,"Loss-weighted classification mix, each hack capped at $50M"
 value,Input Validation,7.80,"Loss-weighted classification mix, each hack capped at $50M"
 value,Reentrancy,6.94,"Loss-weighted classification mix, each hack capped at $50M"
-value,Social Engineering,6.31,"Loss-weighted classification mix, each hack capped at $50M"
-value,Protocol Logic,3.92,"Loss-weighted classification mix, each hack capped at $50M"
+value,Social Engineering,6.30,"Loss-weighted classification mix, each hack capped at $50M"
+value,Protocol Logic,3.93,"Loss-weighted classification mix, each hack capped at $50M"
 value,Bridge & Cross-Chain,3.58,"Loss-weighted classification mix, each hack capped at $50M"
 value,Governance,1.71,"Loss-weighted classification mix, each hack capped at $50M"
 value,Market Manipulation,1.71,"Loss-weighted classification mix, each hack capped at $50M"
