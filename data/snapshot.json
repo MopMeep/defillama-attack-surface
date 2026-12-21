@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:53:14Z",
+  "generated_at": "2026-12-21T16:16:09Z",
   "sources": {
     "hacks": "https://api.llama.fi/hacks",
     "protocols": "https://api.llama.fi/protocols"
@@ -19,7 +19,7 @@
     "bridge_hacks": 110,
     "bridge_losses_usd": 3720365019.55,
     "last_2y": {
-      "since": "2024-12-20",
+      "since": "2024-12-21",
       "records": 568,
       "losses_usd": 11637500877.32
     },
@@ -32,58 +32,58 @@
       "family_only_hacks": 36,
       "unlinked_hacks": 740,
       "scored_protocols_with_direct_hacks": 153,
-      "scored_protocols_with_family_only_hacks": 114,
-      "scored_protocols_with_any_hack_link": 267
+      "scored_protocols_with_family_only_hacks": 112,
+      "scored_protocols_with_any_hack_link": 265
     }
   },
   "risk": {
     "model_version": "1.0",
     "min_tvl_usd": 500000.0,
-    "protocols_scored": 1358,
-    "total_tvl_usd": 370713013709.24,
+    "protocols_scored": 1344,
+    "total_tvl_usd": 361750282563.75,
     "score": {
-      "min": 8.9,
-      "median": 34.6,
-      "mean": 34.36,
+      "min": 9.1,
+      "median": 34.75,
+      "mean": 34.39,
       "p90": 45.6,
-      "p99": 59.5,
-      "max": 67.1
+      "p99": 58.7,
+      "max": 67.2
     },
     "bands": [
       {
         "band": "Low",
         "min_score_inclusive": 0.0,
         "max_score_exclusive": 20.0,
-        "protocols": 68,
-        "share_pct": 5.01
+        "protocols": 63,
+        "share_pct": 4.69
       },
       {
         "band": "Moderate",
         "min_score_inclusive": 20.0,
         "max_score_exclusive": 32.0,
-        "protocols": 492,
-        "share_pct": 36.23
+        "protocols": 485,
+        "share_pct": 36.09
       },
       {
         "band": "Elevated",
         "min_score_inclusive": 32.0,
         "max_score_exclusive": 44.0,
-        "protocols": 608,
-        "share_pct": 44.77
+        "protocols": 609,
+        "share_pct": 45.31
       },
       {
         "band": "High",
         "min_score_inclusive": 44.0,
         "max_score_exclusive": 56.0,
-        "protocols": 166,
-        "share_pct": 12.22
+        "protocols": 165,
+        "share_pct": 12.28
       },
       {
         "band": "Very High",
         "min_score_inclusive": 56.0,
         "max_score_exclusive": null,
-        "protocols": 24,
-        "share_pct": 1.77
+        "protocols": 22,
+        "share_pct": 1.64
       }
     ],
     "pillar_caps": {
@@ -96,32 +96,32 @@
       "value": 9.0
     },
     "pillar_means": {
-      "history_direct": 1.47,
+      "history_direct": 1.48,
       "history_family": 0.52,
-      "category": 11.78,
-      "audits": 11.15,
+      "category": 11.76,
+      "audits": 11.17,
       "maturity": 5.12,
-      "complexity": 1.75,
-      "value": 2.57
+      "complexity": 1.77,
+      "value": 2.58
     },
     "vector_total_points": {
-      "Access Control": 7479.8,
-      "Protocol Logic": 7913.8,
-      "Token & Share Accounting": 6730.1,
-      "Key Compromise": 4133.2,
-      "Oracle Manipulation": 7741.1,
-      "Frontend & Infrastructure": 2550.2,
-      "Input Validation": 3329.2,
-      "Reentrancy": 2609.8,
-      "Social Engineering": 1230.8,
-      "Bridge & Cross-Chain": 1461.4,
-      "Rugpull": 523.6,
-      "Governance": 569.5,
-      "Market Manipulation": 388.0
+      "Access Control": 7413.1,
+      "Protocol Logic": 7849.2,
+      "Token & Share Accounting": 6662.4,
+      "Key Compromise": 4101.5,
+      "Oracle Manipulation": 7677.3,
+      "Frontend & Infrastructure": 2535.7,
+      "Input Validation": 3297.3,
+      "Reentrancy": 2564.8,
+      "Social Engineering": 1224.2,
+      "Bridge & Cross-Chain": 1436.3,
+      "Rugpull": 489.9,
+      "Governance": 566.9,
+      "Market Manipulation": 399.7
     },
     "reference": {
-      "global_freq_rate": 0.115243,
-      "global_loss_rate": 0.028526,
+      "global_freq_rate": 0.116443,
+      "global_loss_rate": 0.029232,
       "direct_links": 650,
       "family_only_links": 36,
       "unlinked_links": 740
