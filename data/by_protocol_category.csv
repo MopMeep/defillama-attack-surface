@@ -1,18 +1,18 @@
 category,protocols_in_scope,protocols_with_direct_hacks,hacks_all,hacks_last_2y,losses_usd,losses_last_2y_usd,distinct_vectors,top_classification
-Dexs,276,29,44,19,535971618.17,393347291.17,11,Protocol Logic
+Dexs,275,29,44,19,535971618.17,393347291.17,11,Protocol Logic
 Lending,130,26,34,24,385741676.53,189755676.53,9,Oracle Manipulation
 CEX,66,20,30,11,9582200828.00,8475091000.00,6,Key Compromise
 Yield,94,11,15,7,110126127.00,9840935.00,8,Oracle Manipulation
 Yield Aggregator,38,8,13,3,284192842.00,5900000.00,7,Access Control
 Bridge,70,7,10,4,559430000.00,16300000.00,4,Input Validation
-Derivatives,53,7,9,6,87033403.00,77437403.00,7,Market Manipulation
+Derivatives,53,8,10,7,87643403.00,78047403.00,8,Market Manipulation
 Liquidity Manager,14,4,7,2,48207100.00,2507100.00,3,Oracle Manipulation
-CDP,36,2,4,3,28840000.00,22340000.00,4,Access Control
-Onchain Capital Allocator,43,4,4,3,7589840.00,4579840.00,3,Access Control
+CDP,37,2,4,3,28840000.00,22340000.00,4,Access Control
+Leveraged Farming,8,2,4,1,12228000.00,448000.00,4,Access Control
+Onchain Capital Allocator,44,4,4,3,7589840.00,4579840.00,3,Access Control
 Cross Chain Bridge,10,3,4,4,6536000.00,6536000.00,3,Bridge & Cross-Chain
-Canonical Bridge,50,2,3,1,637700000.00,1700000.00,3,Access Control
-Leveraged Farming,8,1,3,0,11780000.00,0,3,Access Control
-Liquid Staking,117,2,3,1,9210000.00,410000.00,3,Access Control
+Canonical Bridge,51,2,3,1,637700000.00,1700000.00,3,Access Control
+Liquid Staking,116,2,3,1,9210000.00,410000.00,3,Access Control
 Launchpad,15,2,3,3,7563000.00,7563000.00,3,Access Control
 Prediction Market,12,2,3,3,6100000.00,6100000.00,1,Frontend & Infrastructure
 Options,4,1,3,2,2908537.00,2880000.00,3,Key Compromise
@@ -21,7 +21,7 @@ Token Locker,7,2,2,1,15886000.00,86000.00,2,Input Validation
 Payments,7,1,2,1,9650000.00,950000.00,2,Input Validation
 DEX Aggregator,1,1,2,1,5723000.00,5000000.00,2,Access Control
 Options Vault,4,1,2,1,2712000.00,2700000.00,2,Access Control
-RWA,44,2,2,2,144400.00,144400.00,2,Access Control
+RWA,45,2,2,2,144400.00,144400.00,2,Access Control
 NFT Automated Strategies,1,1,2,2,0,0.00,1,Access Control
 Liquid Restaking,12,1,1,1,293000000.00,293000000.00,1,Bridge & Cross-Chain
 Basis Trading,27,1,1,1,24500000.00,24500000.00,1,Frontend & Infrastructure
@@ -37,14 +37,14 @@ Stablecoin Wrapper,6,1,1,0,9000.00,0,1,Oracle Manipulation
 Restaking,10,1,1,1,0,0.00,1,Protocol Logic
 AI Agents,2,0,0,0,0,0,0,
 Algo-Stables,2,0,0,0,0,0,0,
-Anchor BTC,4,0,0,0,0,0,0,
+Anchor BTC,5,0,0,0,0,0,0,
 CDP Manager,2,0,0,0,0,0,0,
 CeDeFi,4,0,0,0,0,0,0,
 Chain,11,0,0,0,0,0,0,
 Collateral Management,2,0,0,0,0,0,0,
 Collateral Markets,1,0,0,0,0,0,0,
 Crypto Card Issuer,3,0,0,0,0,0,0,
-Decentralized AI,1,0,0,0,0,0,0,
+Decentralized AI,2,0,0,0,0,0,0,
 DOR,1,0,0,0,0,0,0,
 Farm,16,0,0,0,0,0,0,
 Gamified Mining,1,0,0,0,0,0,0,
