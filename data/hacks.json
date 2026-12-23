@@ -1,5 +1,72 @@
 [
   {
+    "date": 1797897600,
+    "name": "CoTrader (Bancor LM fund)",
+    "classification": "Oracle Manipulation",
+    "technique": "Spot Price Manipulation",
+    "amount": 13976.79,
+    "chain": [
+      "Ethereum"
+    ],
+    "bridgeHack": false,
+    "targetType": "DeFi Protocol",
+    "source": "",
+    "returnedFunds": null,
+    "defillamaId": null,
+    "language": "Solidity",
+    "description": "The Bancor LM fund (FND), a CoTrader smart fund and not the Bancor protocol itself, calculated deposit share issuance using asset valuations obtained through ExchangePortal and 1inch's getExpectedReturn function, which relied on manipulable Uniswap V2 spot reserves. The attacker used a Morpho flash loan to artificially reduce the valuation of an asset representing 99.99% of the fund's value, then deposited 0.002 ETH to acquire a disproportionate share of the fund and withdraw approximately 80% of its assets."
+  },
+  {
+    "date": 1797897600,
+    "name": "Jasper Vault PPO",
+    "classification": "Protocol Logic",
+    "technique": "Unknown",
+    "amount": 21000,
+    "chain": [
+      "Jasper Vault"
+    ],
+    "bridgeHack": false,
+    "targetType": "DeFi Protocol",
+    "source": "",
+    "returnedFunds": null,
+    "defillamaId": "9714",
+    "parentProtocolId": "parent#jasper-vault",
+    "language": "Solidity",
+    "description": "An apparent pricing discrepancy in Jasper Vault's PPO options allowed four accounts to purchase BTC call options with a $1 strike at approximately 56% of their reported fair value and subsequently close them at higher valuations. Across 54 trades, the accounts generated approximately $21,000 in net proceeds by repeatedly reinvesting their returns. Approximately $15,500 in USDC was subsequently bridged to Base through Hyperlane. The incident and underlying pricing vulnerability have not been publicly confirmed by Jasper Vault."
+  },
+  {
+    "date": 1797897600,
+    "name": "Paribu",
+    "classification": null,
+    "technique": null,
+    "amount": null,
+    "chain": [],
+    "bridgeHack": false,
+    "targetType": "CEX",
+    "source": "",
+    "returnedFunds": null,
+    "defillamaId": null,
+    "language": null,
+    "description": "Turkish cryptocurrency exchange Paribu reported a security incident involving a limited amount of funds held in a hot wallet. According to founder and CEO Yasin Oral, Paribu Custody's security mechanisms contained the incident, and user funds remained safe. The exchange identified the underlying cause and temporarily suspended deposits and withdrawals as a precaution. The technical details of the incident have not been publicly disclosed."
+  },
+  {
+    "date": 1797897600,
+    "name": "Symbiosis",
+    "classification": null,
+    "technique": null,
+    "amount": 124993,
+    "chain": [
+      "TON"
+    ],
+    "bridgeHack": true,
+    "targetType": "DeFi Protocol",
+    "source": "",
+    "returnedFunds": null,
+    "defillamaId": "1594",
+    "language": null,
+    "description": "Symbiosis experienced a security incident affecting its contracts on TON, resulting in the extraction of 124,993 USDT. The protocol activated Safe Mode and subsequently reported the full recovery of the affected funds. Swap users were unaffected, and Symbiosis committed to compensating all affected liquidity providers. Swap services resumed on other networks, while native Symbiosis routing on TON remained suspended pending remediation and a security review."
+  },
+  {
     "date": 1797811200,
     "name": "SynFutures V3",
     "classification": null,
