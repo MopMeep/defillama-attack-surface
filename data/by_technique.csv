@@ -1,20 +1,20 @@
 technique,dominant_classification,hacks,share_of_hacks_pct,hacks_last_2y,losses_usd,losses_last_2y_usd,median_loss_usd
-Improper Access Control,Access Control,146,10.15,49,1194397151.00,85427783.00,590000.00
-Spot Price Manipulation,Oracle Manipulation,138,9.60,50,840392340.45,101587191.45,700000.00
-Unknown,Protocol Logic,89,6.19,51,82587881.00,62794115.00,200000.00
-Private Key Compromised,Key Compromise,77,5.35,38,1261738076.00,224823366.00,2750000.00
-Hot Wallet Key Compromised,Key Compromise,60,4.17,11,3084392500.00,632375000.00,17350000.00
-Reentrancy,Reentrancy,58,4.03,7,385304515.00,44635700.00,1400000.00
+Improper Access Control,Access Control,146,10.13,49,1194397151.00,85427783.00,590000.00
+Spot Price Manipulation,Oracle Manipulation,139,9.65,51,840442340.45,101637191.45,696750.00
+Unknown,Protocol Logic,89,6.18,51,96187881.00,76394115.00,200000.00
+Private Key Compromised,Key Compromise,77,5.34,38,1261738076.00,224823366.00,2750000.00
+Hot Wallet Key Compromised,Key Compromise,60,4.16,11,3084392500.00,632375000.00,17350000.00
+Reentrancy,Reentrancy,58,4.02,7,385304515.00,44635700.00,1400000.00
 Missing Input Validation,Input Validation,57,3.96,19,334766461.53,11945859.53,542000.00
-Incorrect Share Accounting,Token & Share Accounting,49,3.41,29,69772366.36,20105366.36,200000.00
-Key Leaked via Infrastructure,Frontend & Infrastructure,46,3.20,14,6734259150.00,6438584150.00,4254000.00
+Incorrect Share Accounting,Token & Share Accounting,49,3.40,29,69772366.36,20105366.36,200000.00
+Key Leaked via Infrastructure,Frontend & Infrastructure,47,3.26,15,6734307150.00,6438632150.00,4208000.00
 Swap Logic Flaw,Protocol Logic,41,2.85,19,53333029.88,5116468.88,191741.44
 Arithmetic Error,Token & Share Accounting,38,2.64,18,564789615.00,317143215.00,825000.00
 Infinite Mint,Token & Share Accounting,37,2.57,11,213565912.00,21196000.00,980000.00
 Withdrawal Logic Flaw,Protocol Logic,36,2.50,17,61868357.47,20624184.47,437000.00
 Arbitrary External Call,Access Control,33,2.29,13,37108508.00,9005530.00,608000.00
-Reward Logic Flaw,Protocol Logic,32,2.23,11,38765932.00,7096294.00,164500.00
-Phishing,Social Engineering,29,2.02,5,871993000.00,17700000.00,1735000.00
+Reward Logic Flaw,Protocol Logic,32,2.22,11,38765932.00,7096294.00,164500.00
+Phishing,Social Engineering,29,2.01,5,871993000.00,17700000.00,1735000.00
 Token Approval Abuse,Access Control,24,1.67,13,28908868.00,8839868.00,315000.00
 Admin Drain,Rugpull,21,1.46,3,180722316.00,4145000.00,2815000.00
 DNS Hijack,Frontend & Infrastructure,20,1.39,6,6947600.00,1930000.00,240000.00
@@ -30,13 +30,13 @@ Weak Key Generation,Key Compromise,12,0.83,6,3832740000.00,160340000.00,2350000.
 Deployer Key Compromised,Key Compromise,12,0.83,9,27694964.00,15057964.00,1157000.00
 Validator Key Compromised,Key Compromise,11,0.76,4,893321029.00,38050000.00,5300500.00
 Supply Chain Attack,Frontend & Infrastructure,11,0.76,7,233715260.00,132508260.00,1826500.00
-Uninitialized Proxy,Access Control,10,0.70,4,197707442.00,4215442.00,1400000.00
-Frontend Compromise,Frontend & Infrastructure,10,0.70,3,33148000.00,16830000.00,2450000.00
-Deposit Logic Flaw,Protocol Logic,10,0.70,3,10569998.00,1058461.00,576000.00
-Unbacked Cross-Chain Mint,Bridge & Cross-Chain,9,0.63,9,340366000.00,340366000.00,3150000.00
-Liquidity Rug,Rugpull,9,0.63,1,55319400.00,7300000.00,2500000.00
-Caller Impersonation,Access Control,9,0.63,7,28519000.00,22619000.00,2230000.00
-Unbacked Mint,Token & Share Accounting,9,0.63,6,25609666.00,11379666.00,731500.00
+Frontend Compromise,Frontend & Infrastructure,11,0.76,4,33148000.00,16830000.00,2450000.00
+Uninitialized Proxy,Access Control,10,0.69,4,197707442.00,4215442.00,1400000.00
+Deposit Logic Flaw,Protocol Logic,10,0.69,3,10569998.00,1058461.00,576000.00
+Unbacked Cross-Chain Mint,Bridge & Cross-Chain,9,0.62,9,340366000.00,340366000.00,3150000.00
+Liquidity Rug,Rugpull,9,0.62,1,55319400.00,7300000.00,2500000.00
+Caller Impersonation,Access Control,9,0.62,7,28519000.00,22619000.00,2230000.00
+Unbacked Mint,Token & Share Accounting,9,0.62,6,25609666.00,11379666.00,731500.00
 Cross-Chain Message Spoofing,Bridge & Cross-Chain,8,0.56,8,309249529.00,309249529.00,2035000.00
 API Key Compromised,Frontend & Infrastructure,8,0.56,2,123013057.00,51893057.00,7696528.50
 Impersonation Scam,Social Engineering,8,0.56,4,61675800.00,13130000.00,3390000.00

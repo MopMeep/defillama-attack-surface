@@ -7,14 +7,14 @@ Every incident in [DefiLlama's hacks dataset](https://defillama.com/hacks) (pull
 ## Current snapshot
 
 <!-- STATS:START -->
-- **Snapshot (UTC):** 2026-12-23 14:23:06
-- **Sources:** [DefiLlama `/hacks`](https://api.llama.fi/hacks) — 1,438 incidents (2011-06-19 → 2026-12-22); [DefiLlama `/protocols`](https://api.llama.fi/protocols) — 9,335 protocols listed
-- **Recorded losses (gross):** $27.76B across 1,362 incidents with an amount; `returnedFunds` is populated for 30 incidents totalling $8.73B
+- **Snapshot (UTC):** 2026-12-24 14:24:22
+- **Sources:** [DefiLlama `/hacks`](https://api.llama.fi/hacks) — 1,441 incidents (2011-06-19 → 2026-12-22); [DefiLlama `/protocols`](https://api.llama.fi/protocols) — 9,342 protocols listed
+- **Recorded losses (gross):** $27.77B across 1,365 incidents with an amount; `returnedFunds` is populated for 30 incidents totalling $8.73B
 - **Bridge hacks:** 113 incidents, $3.73B
-- **Last 24 months (since 2024-12-23):** 580 incidents, $11.65B
-- **Risk matrix:** 1,354 protocols with TVL ≥ $500K scored on 7 pillars × 13 attack vectors; scored TVL $369.60B
-- **Band distribution:** Very High 22 · High 165 · Elevated 604 · Moderate 497 · Low 66
-- **Hack → protocol linking:** 221 hacks linked directly to scored protocols (154 protocols), 36 linked only via protocol family, 436 linked to protocols outside the scored set, 745 unlinked
+- **Last 24 months (since 2024-12-24):** 583 incidents, $11.66B
+- **Risk matrix:** 1,355 protocols with TVL ≥ $500K scored on 7 pillars × 13 attack vectors; scored TVL $379.93B
+- **Band distribution:** Very High 22 · High 152 · Elevated 603 · Moderate 501 · Low 77
+- **Hack → protocol linking:** 222 hacks linked directly to scored protocols (155 protocols), 36 linked only via protocol family, 436 linked to protocols outside the scored set, 747 unlinked
 <!-- STATS:END -->
 
 ## Largest hacks on record
@@ -69,15 +69,15 @@ Every classification, including `Unclassified`. Loss figures are gross (`amount`
 | Protocol Logic | 210 | 94 | $306.83M | $102.36M | $246K | Unknown |
 | Token & Share Accounting | 178 | 86 | $1.47B | $665.99M | $340K | Incorrect Share Accounting |
 | Key Compromise | 174 | 68 | $9.17B | $1.07B | $5.30M | Private Key Compromised |
-| Oracle Manipulation | 167 | 65 | $900.38M | $114.19M | $825K | Spot Price Manipulation |
-| Frontend & Infrastructure | 114 | 38 | $7.54B | $6.65B | $2.00M | Key Leaked via Infrastructure |
+| Oracle Manipulation | 168 | 66 | $900.43M | $114.24M | $800K | Spot Price Manipulation |
+| Frontend & Infrastructure | 116 | 40 | $7.54B | $6.65B | $1.95M | Key Leaked via Infrastructure |
 | Input Validation | 79 | 33 | $765.09M | $30.87M | $446K | Missing Input Validation |
 | Reentrancy | 63 | 7 | $458.13M | $44.64M | $1.70M | Reentrancy |
 | Social Engineering | 62 | 14 | $2.96B | $1.55B | $2.00M | Phishing |
 | Bridge & Cross-Chain | 60 | 42 | $1.54B | $725.20M | $1.91M | Forged Proof |
 | Rugpull | 42 | 6 | $284.68M | $11.61M | $2.12M | Admin Drain |
 | Governance | 24 | 13 | $250.03M | $47.92M | $1.88M | Malicious Proposal |
-| Unclassified | 15 | 15 | $12.30M | $12.30M | $448K | Unknown |
+| Unclassified | 15 | 15 | $25.90M | $25.90M | $529K | Unknown |
 | Market Manipulation | 12 | 4 | $135.41M | $108.75M | $945K | Risk Parameter Abuse |
 <!-- CLASSIFICATIONS:END -->
 
@@ -105,10 +105,10 @@ The pillars are allocated to vectors with weights learned from the hack data —
 | Band | Score | Protocols | Share |
 |---|---|---:|---:|
 | Very High | ≥ 56.0 | 22 | 1.62% |
-| High | 44.0 – <56.0 | 165 | 12.19% |
-| Elevated | 32.0 – <44.0 | 604 | 44.61% |
-| Moderate | 20.0 – <32.0 | 497 | 36.71% |
-| Low | < 20.0 | 66 | 4.87% |
+| High | 44.0 – <56.0 | 152 | 11.22% |
+| Elevated | 32.0 – <44.0 | 603 | 44.50% |
+| Moderate | 20.0 – <32.0 | 501 | 36.97% |
+| Low | < 20.0 | 77 | 5.68% |
 <!-- BANDS:END -->
 
 ### Highest attack-surface scores — all scored protocols
@@ -118,26 +118,26 @@ Highest-scoring protocols in the current snapshot. Full list with all pillars, v
 <!-- RISK_TOP:START -->
 | # | Protocol | Category | TVL | Score | Band | Audits | Hacks (direct + family) | Top vectors (points) |
 |---:|---|---|---:|---:|---|---:|---:|---|
-| 1 | [Yearn Finance](https://defillama.com/protocol/yearn-finance) | Yield Aggregator | $126.59M | 67.0 | Very High | 2 | 3 + 1 | Token & Share Accounting 21.9; Oracle Manipulation 19.4; Access Control 6.4 |
-| 2 | [Balancer V2](https://defillama.com/protocol/balancer-v2) | Dexs | $12.18M | 66.5 | Very High | 2 | 3 + 3 | Token & Share Accounting 24.7; Protocol Logic 9.4; Oracle Manipulation 9.4 |
-| 3 | [Binance CEX](https://defillama.com/protocol/binance-cex) | CEX | $97.62B | 62.0 | Very High | n/a (CEX) | 2 + 0 | Frontend & Infrastructure 24.7; Key Compromise 14.0; Social Engineering 4.0 |
-| 4 | [Bitget](https://defillama.com/protocol/bitget) | CEX | $4.49B | 62.0 | Very High | n/a (CEX) | 2 + 0 | Key Compromise 21.9; Market Manipulation 13.4; Frontend & Infrastructure 4.8 |
-| 5 | [Multichain](https://defillama.com/protocol/multichain) | Bridge | $31.33M | 61.0 | Very High | 2 | 4 + 0 | Key Compromise 19.4; Input Validation 15.0; Token & Share Accounting 4.7 |
-| 6 | [Curve LlamaLend](https://defillama.com/protocol/curve-llamalend) | Lending | $82.55M | 60.9 | Very High | 0 | 1 + 2 | Token & Share Accounting 17.5; Oracle Manipulation 8.8; Protocol Logic 8.1 |
-| 7 | [Curve DEX](https://defillama.com/protocol/curve-dex) | Dexs | $860.76M | 60.7 | Very High | 2 | 2 + 1 | Reentrancy 11.1; Token & Share Accounting 10.5; Frontend & Infrastructure 9.5 |
-| 8 | [TokenWorks](https://defillama.com/protocol/tokenworks) | NFT Automated Strategies | $1.60M | 60.6 | Very High | 0 | 2 + 0 | Access Control 30.2; Protocol Logic 7.4; Oracle Manipulation 6.7 |
-| 9 | [TermFinance Vaults](https://defillama.com/protocol/termfinance-vaults) | Yield | $1.73M | 60.4 | Very High | 0 | 1 + 1 | Oracle Manipulation 13.7; Governance 13.4; Access Control 7.7 |
-| 10 | [NEAR Intents](https://defillama.com/protocol/near-intents) | Bridge | $136.06M | 60.2 | Very High | 0 | 1 + 0 | Bridge & Cross-Chain 14.4; Protocol Logic 7.4; Access Control 7.2 |
-| 11 | [CoinDCX](https://defillama.com/protocol/coindcx) | CEX | $125.61M | 59.8 | Very High | n/a (CEX) | 2 + 0 | Key Compromise 33.5; Frontend & Infrastructure 4.4; Social Engineering 3.7 |
-| 12 | [Arcus Perps](https://defillama.com/protocol/arcus-perps) | Derivatives | $47.65M | 59.8 | Very High | 0 | 1 + 0 | Protocol Logic 20.9; Oracle Manipulation 9.2; Access Control 8.2 |
-| 13 | [Venus Core Pool](https://defillama.com/protocol/venus-core-pool) | Lending | $719.09M | 59.6 | Very High | 2 | 2 + 0 | Token & Share Accounting 28.5; Oracle Manipulation 7.1; Protocol Logic 5.7 |
-| 14 | [Polymarket International](https://defillama.com/protocol/polymarket-international) | Prediction Market | $291.38M | 59.6 | Very High | 2 | 2 + 2 | Frontend & Infrastructure 30.4; Key Compromise 6.7; Social Engineering 4.7 |
-| 15 | [THORChain DEX](https://defillama.com/protocol/thorchain-dex) | Dexs | $47.30M | 58.3 | Very High | 3 | 4 + 0 | Bridge & Cross-Chain 23.1; Protocol Logic 9.2; Token & Share Accounting 4.4 |
-| 16 | [Cetus CLMM](https://defillama.com/protocol/cetus-clmm) | Dexs | $15.67M | 58.0 | Very High | 0 | 1 + 0 | Token & Share Accounting 26.1; Protocol Logic 7.7; Access Control 6.2 |
-| 17 | [Bybit](https://defillama.com/protocol/bybit) | CEX | $12.49B | 57.3 | Very High | n/a (CEX) | 1 + 0 | Social Engineering 24.0; Key Compromise 9.5; Frontend & Infrastructure 4.7 |
-| 18 | [Portal](https://defillama.com/protocol/portal) | Bridge | $856.41M | 57.2 | Very High | 0 | 1 + 0 | Input Validation 16.4; Access Control 6.8; Protocol Logic 6.7 |
-| 19 | [SolvBTC](https://defillama.com/protocol/solvbtc) | Bridge | $274.58M | 56.9 | Very High | 0 | 1 + 0 | Token & Share Accounting 19.1; Protocol Logic 6.8; Access Control 6.7 |
-| 20 | [Aero Slipstream](https://defillama.com/protocol/aero-slipstream) | Dexs | $121.76M | 56.9 | Very High | 0 | 0 + 1 | Protocol Logic 9.6; Oracle Manipulation 8.2; Frontend & Infrastructure 8.2 |
+| 1 | [Yearn Finance](https://defillama.com/protocol/yearn-finance) | Yield Aggregator | $127.78M | 66.7 | Very High | 2 | 3 + 1 | Token & Share Accounting 21.8; Oracle Manipulation 19.4; Access Control 6.3 |
+| 2 | [Balancer V2](https://defillama.com/protocol/balancer-v2) | Dexs | $12.24M | 66.1 | Very High | 2 | 3 + 3 | Token & Share Accounting 24.6; Protocol Logic 9.4; Oracle Manipulation 9.3 |
+| 3 | [Binance CEX](https://defillama.com/protocol/binance-cex) | CEX | $99.41B | 61.9 | Very High | n/a (CEX) | 2 + 0 | Frontend & Infrastructure 24.7; Key Compromise 13.9; Social Engineering 4.0 |
+| 4 | [Bitget](https://defillama.com/protocol/bitget) | CEX | $4.70B | 61.9 | Very High | n/a (CEX) | 2 + 0 | Key Compromise 21.8; Market Manipulation 13.4; Frontend & Infrastructure 4.8 |
+| 5 | [Curve LlamaLend](https://defillama.com/protocol/curve-llamalend) | Lending | $82.79M | 60.8 | Very High | 0 | 1 + 2 | Token & Share Accounting 17.4; Oracle Manipulation 8.8; Protocol Logic 8.1 |
+| 6 | [Multichain](https://defillama.com/protocol/multichain) | Bridge | $31.84M | 60.5 | Very High | 2 | 4 + 0 | Key Compromise 19.2; Input Validation 14.9; Oracle Manipulation 4.7 |
+| 7 | [TokenWorks](https://defillama.com/protocol/tokenworks) | NFT Automated Strategies | $1.68M | 60.5 | Very High | 0 | 2 + 0 | Access Control 30.1; Protocol Logic 7.4; Oracle Manipulation 6.7 |
+| 8 | [Curve DEX](https://defillama.com/protocol/curve-dex) | Dexs | $867.83M | 60.3 | Very High | 2 | 2 + 1 | Reentrancy 11.1; Token & Share Accounting 10.4; Frontend & Infrastructure 9.4 |
+| 9 | [TermFinance Vaults](https://defillama.com/protocol/termfinance-vaults) | Yield | $1.73M | 60.0 | Very High | 0 | 1 + 1 | Oracle Manipulation 13.6; Governance 13.4; Access Control 7.6 |
+| 10 | [NEAR Intents](https://defillama.com/protocol/near-intents) | Bridge | $139.83M | 59.7 | Very High | 0 | 1 + 0 | Bridge & Cross-Chain 14.4; Protocol Logic 7.3; Access Control 7.2 |
+| 11 | [CoinDCX](https://defillama.com/protocol/coindcx) | CEX | $129.24M | 59.7 | Very High | n/a (CEX) | 2 + 0 | Key Compromise 33.4; Frontend & Infrastructure 4.4; Social Engineering 3.7 |
+| 12 | [Arcus Perps](https://defillama.com/protocol/arcus-perps) | Derivatives | $47.68M | 59.7 | Very High | 0 | 1 + 0 | Protocol Logic 20.9; Oracle Manipulation 9.2; Access Control 8.2 |
+| 13 | [Venus Core Pool](https://defillama.com/protocol/venus-core-pool) | Lending | $780.90M | 59.6 | Very High | 2 | 2 + 0 | Token & Share Accounting 28.4; Oracle Manipulation 7.2; Protocol Logic 5.7 |
+| 14 | [Polymarket International](https://defillama.com/protocol/polymarket-international) | Prediction Market | $297.32M | 59.4 | Very High | 2 | 2 + 2 | Frontend & Infrastructure 30.4; Key Compromise 6.6; Social Engineering 4.7 |
+| 15 | [THORChain DEX](https://defillama.com/protocol/thorchain-dex) | Dexs | $48.43M | 58.0 | Very High | 3 | 4 + 0 | Bridge & Cross-Chain 23.2; Protocol Logic 9.2; Token & Share Accounting 4.3 |
+| 16 | [Cetus CLMM](https://defillama.com/protocol/cetus-clmm) | Dexs | $15.80M | 57.6 | Very High | 0 | 1 + 0 | Token & Share Accounting 26.0; Protocol Logic 7.7; Access Control 6.2 |
+| 17 | [Bybit](https://defillama.com/protocol/bybit) | CEX | $12.68B | 57.2 | Very High | n/a (CEX) | 1 + 0 | Social Engineering 24.0; Key Compromise 9.4; Frontend & Infrastructure 4.7 |
+| 18 | [Portal](https://defillama.com/protocol/portal) | Bridge | $887.81M | 56.7 | Very High | 0 | 1 + 0 | Input Validation 16.3; Access Control 6.8; Protocol Logic 6.6 |
+| 19 | [SolvBTC](https://defillama.com/protocol/solvbtc) | Bridge | $280.71M | 56.5 | Very High | 0 | 1 + 0 | Token & Share Accounting 19.0; Access Control 6.8; Protocol Logic 6.7 |
+| 20 | [Aero Slipstream](https://defillama.com/protocol/aero-slipstream) | Dexs | $127.64M | 56.5 | Very High | 0 | 0 + 1 | Protocol Logic 9.6; Access Control 8.1; Oracle Manipulation 8.1 |
 <!-- RISK_TOP:END -->
 
 ### Highest scores among large DeFi protocols (TVL ≥ $100M, excluding CEX)
@@ -147,21 +147,21 @@ DeFi protocols with TVL of at least $100M, excluding `CEX`, in overall rank orde
 <!-- RISK_LARGE:START -->
 | # | Protocol | Category | TVL | Score | Band | Audits | Hacks (direct + family) | Top vectors (points) |
 |---:|---|---|---:|---:|---|---:|---:|---|
-| 1 | [Yearn Finance](https://defillama.com/protocol/yearn-finance) | Yield Aggregator | $126.59M | 67.0 | Very High | 2 | 3 + 1 | Token & Share Accounting 21.9; Oracle Manipulation 19.4; Access Control 6.4 |
-| 7 | [Curve DEX](https://defillama.com/protocol/curve-dex) | Dexs | $860.76M | 60.7 | Very High | 2 | 2 + 1 | Reentrancy 11.1; Token & Share Accounting 10.5; Frontend & Infrastructure 9.5 |
-| 10 | [NEAR Intents](https://defillama.com/protocol/near-intents) | Bridge | $136.06M | 60.2 | Very High | 0 | 1 + 0 | Bridge & Cross-Chain 14.4; Protocol Logic 7.4; Access Control 7.2 |
-| 13 | [Venus Core Pool](https://defillama.com/protocol/venus-core-pool) | Lending | $719.09M | 59.6 | Very High | 2 | 2 + 0 | Token & Share Accounting 28.5; Oracle Manipulation 7.1; Protocol Logic 5.7 |
-| 14 | [Polymarket International](https://defillama.com/protocol/polymarket-international) | Prediction Market | $291.38M | 59.6 | Very High | 2 | 2 + 2 | Frontend & Infrastructure 30.4; Key Compromise 6.7; Social Engineering 4.7 |
-| 18 | [Portal](https://defillama.com/protocol/portal) | Bridge | $856.41M | 57.2 | Very High | 0 | 1 + 0 | Input Validation 16.4; Access Control 6.8; Protocol Logic 6.7 |
-| 19 | [SolvBTC](https://defillama.com/protocol/solvbtc) | Bridge | $274.58M | 56.9 | Very High | 0 | 1 + 0 | Token & Share Accounting 19.1; Protocol Logic 6.8; Access Control 6.7 |
-| 20 | [Aero Slipstream](https://defillama.com/protocol/aero-slipstream) | Dexs | $121.76M | 56.9 | Very High | 0 | 0 + 1 | Protocol Logic 9.6; Oracle Manipulation 8.2; Frontend & Infrastructure 8.2 |
-| 39 | [Kelp](https://defillama.com/protocol/kelp) | Liquid Restaking | $423.21M | 53.1 | High | 2 | 1 + 1 | Bridge & Cross-Chain 22.8; Token & Share Accounting 7.5; Access Control 4.2 |
-| 45 | [Hyperliquid Earn](https://defillama.com/protocol/hyperliquid-earn) | Lending | $1.55B | 52.1 | High | 0 | 0 + 1 | Oracle Manipulation 10.0; Protocol Logic 8.8; Token & Share Accounting 8.2 |
-| 46 | [CCIP](https://defillama.com/protocol/ccip) | Bridge | $1.71B | 52.0 | High | 0 | 0 + 0 | Oracle Manipulation 7.9; Protocol Logic 7.8; Access Control 7.7 |
-| 47 | [Raydium AMM](https://defillama.com/protocol/raydium-amm) | Dexs | $662.37M | 51.5 | High | 2 | 2 + 0 | Token & Share Accounting 17.0; Social Engineering 8.5; Protocol Logic 5.4 |
-| 57 | [Aave V3](https://defillama.com/protocol/aave-v3) | Lending | $12.53B | 50.5 | High | 2 | 1 + 1 | Oracle Manipulation 16.8; Access Control 7.5; Token & Share Accounting 5.9 |
-| 62 | [EtherFi Borrowing Market](https://defillama.com/protocol/etherfi-borrowing-market) | Lending | $318.21M | 50.0 | High | 0 | 0 + 1 | Access Control 12.1; Oracle Manipulation 9.1; Protocol Logic 8.2 |
-| 63 | [Fluid Lite](https://defillama.com/protocol/fluid-lite) | Yield Aggregator | $133.22M | 50.0 | High | missing | 0 + 1 | Access Control 8.7; Protocol Logic 8.3; Oracle Manipulation 7.9 |
+| 1 | [Yearn Finance](https://defillama.com/protocol/yearn-finance) | Yield Aggregator | $127.78M | 66.7 | Very High | 2 | 3 + 1 | Token & Share Accounting 21.8; Oracle Manipulation 19.4; Access Control 6.3 |
+| 8 | [Curve DEX](https://defillama.com/protocol/curve-dex) | Dexs | $867.83M | 60.3 | Very High | 2 | 2 + 1 | Reentrancy 11.1; Token & Share Accounting 10.4; Frontend & Infrastructure 9.4 |
+| 10 | [NEAR Intents](https://defillama.com/protocol/near-intents) | Bridge | $139.83M | 59.7 | Very High | 0 | 1 + 0 | Bridge & Cross-Chain 14.4; Protocol Logic 7.3; Access Control 7.2 |
+| 13 | [Venus Core Pool](https://defillama.com/protocol/venus-core-pool) | Lending | $780.90M | 59.6 | Very High | 2 | 2 + 0 | Token & Share Accounting 28.4; Oracle Manipulation 7.2; Protocol Logic 5.7 |
+| 14 | [Polymarket International](https://defillama.com/protocol/polymarket-international) | Prediction Market | $297.32M | 59.4 | Very High | 2 | 2 + 2 | Frontend & Infrastructure 30.4; Key Compromise 6.6; Social Engineering 4.7 |
+| 18 | [Portal](https://defillama.com/protocol/portal) | Bridge | $887.81M | 56.7 | Very High | 0 | 1 + 0 | Input Validation 16.3; Access Control 6.8; Protocol Logic 6.6 |
+| 19 | [SolvBTC](https://defillama.com/protocol/solvbtc) | Bridge | $280.71M | 56.5 | Very High | 0 | 1 + 0 | Token & Share Accounting 19.0; Access Control 6.8; Protocol Logic 6.7 |
+| 20 | [Aero Slipstream](https://defillama.com/protocol/aero-slipstream) | Dexs | $127.64M | 56.5 | Very High | 0 | 0 + 1 | Protocol Logic 9.6; Access Control 8.1; Oracle Manipulation 8.1 |
+| 40 | [Kelp](https://defillama.com/protocol/kelp) | Liquid Restaking | $436.01M | 52.8 | High | 2 | 1 + 1 | Bridge & Cross-Chain 22.7; Token & Share Accounting 7.5; Access Control 4.2 |
+| 44 | [Hyperliquid Earn](https://defillama.com/protocol/hyperliquid-earn) | Lending | $1.55B | 52.0 | High | 0 | 0 + 1 | Oracle Manipulation 10.0; Protocol Logic 8.8; Token & Share Accounting 8.1 |
+| 46 | [CCIP](https://defillama.com/protocol/ccip) | Bridge | $1.72B | 51.5 | High | 0 | 0 + 0 | Oracle Manipulation 7.9; Access Control 7.7; Protocol Logic 7.7 |
+| 48 | [Raydium AMM](https://defillama.com/protocol/raydium-amm) | Dexs | $678.43M | 51.2 | High | 2 | 2 + 0 | Token & Share Accounting 16.9; Social Engineering 8.5; Protocol Logic 5.4 |
+| 57 | [Aave V3](https://defillama.com/protocol/aave-v3) | Lending | $12.79B | 50.4 | High | 2 | 1 + 1 | Oracle Manipulation 16.8; Access Control 7.5; Token & Share Accounting 5.8 |
+| 60 | [EtherFi Borrowing Market](https://defillama.com/protocol/etherfi-borrowing-market) | Lending | $319.25M | 49.9 | High | 0 | 0 + 1 | Access Control 12.1; Oracle Manipulation 9.1; Protocol Logic 8.2 |
+| 62 | [Fluid Lite](https://defillama.com/protocol/fluid-lite) | Yield Aggregator | $136.60M | 49.7 | High | missing | 0 + 1 | Access Control 8.6; Protocol Logic 8.2; Oracle Manipulation 7.9 |
 <!-- RISK_LARGE:END -->
 
 ### Category threat baseline
@@ -171,26 +171,26 @@ Categories ranked by the category pillar (0–20 points), computed only from hac
 <!-- RISK_CATEGORIES:START -->
 | Category | Protocols | Direct hacks (all / 24m) | Direct losses | Baseline points (of 20) | Top vectors |
 |---|---:|---:|---:|---:|---|
-| CEX | 67 | 30 / 11 | $9.58B | 17.2 | Key Compromise 32%; Frontend & Infrastructure 18%; Social Engineering 16% |
+| CEX | 67 | 30 / 11 | $9.58B | 17.1 | Key Compromise 32%; Frontend & Infrastructure 18%; Social Engineering 16% |
 | Cross Chain Bridge | 10 | 5 / 5 | $6.66M | 16.7 | Protocol Logic 19%; Bridge & Cross-Chain 19%; Frontend & Infrastructure 13% |
-| Liquid Restaking | 12 | 1 / 1 | $293.00M | 16.3 | Bridge & Cross-Chain 15%; Protocol Logic 14%; Access Control 14% |
-| Liquidity Manager | 14 | 7 / 2 | $48.21M | 16.1 | Oracle Manipulation 28%; Reentrancy 14%; Protocol Logic 11% |
-| DEX Aggregator | 1 | 2 / 1 | $5.72M | 16.0 | Access Control 23%; Protocol Logic 14%; Frontend & Infrastructure 13% |
-| NFT Automated Strategies | 1 | 2 / 2 | $0 | 16.0 | Access Control 32%; Protocol Logic 13%; Oracle Manipulation 11% |
-| Yield Aggregator | 38 | 13 / 3 | $284.19M | 15.9 | Access Control 20%; Protocol Logic 18%; Token & Share Accounting 18% |
-| Options | 4 | 3 / 2 | $2.91M | 15.4 | Oracle Manipulation 21%; Key Compromise 18%; Protocol Logic 14% |
-| Derivatives | 53 | 10 / 7 | $87.64M | 15.2 | Oracle Manipulation 20%; Protocol Logic 15%; Access Control 15% |
-| Indexes | 10 | 3 / 3 | $384K | 15.0 | Token & Share Accounting 18%; Frontend & Infrastructure 15%; Reentrancy 12% |
-| Prediction Market | 12 | 3 / 3 | $6.10M | 14.9 | Frontend & Infrastructure 33%; Protocol Logic 12%; Access Control 11% |
-| Launchpad | 15 | 3 / 3 | $7.56M | 14.8 | Protocol Logic 21%; Access Control 20%; Rugpull 10% |
-| Leveraged Farming | 7 | 3 / 0 | $11.78M | 14.8 | Access Control 19%; Key Compromise 15%; Protocol Logic 13% |
-| NFT Lending | 1 | 1 / 1 | $230K | 14.8 | Access Control 25%; Protocol Logic 14%; Oracle Manipulation 12% |
-| Options Vault | 4 | 2 / 1 | $2.71M | 14.7 | Access Control 24%; Protocol Logic 14%; Oracle Manipulation 12% |
-| Reserve Currency | 2 | 1 / 1 | $324K | 14.6 | Protocol Logic 26%; Access Control 14%; Oracle Manipulation 12% |
-| Yield Lottery | 3 | 1 / 1 | $157K | 14.4 | Access Control 25%; Protocol Logic 14%; Oracle Manipulation 12% |
-| Dual-Token Stablecoin | 5 | 1 / 1 | $5.19M | 14.3 | Oracle Manipulation 24%; Protocol Logic 14%; Access Control 14% |
-| Token Locker | 7 | 2 / 1 | $15.89M | 14.1 | Token & Share Accounting 21%; Protocol Logic 14%; Access Control 13% |
-| Payments | 7 | 2 / 1 | $9.65M | 14.0 | Protocol Logic 14%; Social Engineering 13%; Access Control 13% |
+| Liquidity Manager | 14 | 7 / 2 | $48.21M | 16.0 | Oracle Manipulation 28%; Reentrancy 14%; Protocol Logic 11% |
+| DEX Aggregator | 1 | 2 / 1 | $5.72M | 15.9 | Access Control 23%; Protocol Logic 14%; Frontend & Infrastructure 13% |
+| Liquid Restaking | 12 | 1 / 1 | $293.00M | 15.9 | Bridge & Cross-Chain 15%; Protocol Logic 14%; Access Control 14% |
+| NFT Automated Strategies | 1 | 2 / 2 | $0 | 15.9 | Access Control 32%; Protocol Logic 13%; Oracle Manipulation 11% |
+| Yield Aggregator | 38 | 13 / 3 | $284.19M | 15.6 | Access Control 20%; Protocol Logic 18%; Token & Share Accounting 18% |
+| Options | 4 | 3 / 2 | $2.91M | 15.3 | Oracle Manipulation 21%; Key Compromise 18%; Protocol Logic 14% |
+| Derivatives | 52 | 10 / 7 | $87.64M | 15.1 | Oracle Manipulation 20%; Protocol Logic 15%; Access Control 15% |
+| Indexes | 10 | 3 / 3 | $384K | 14.9 | Token & Share Accounting 18%; Frontend & Infrastructure 15%; Reentrancy 12% |
+| NFT Lending | 1 | 1 / 1 | $230K | 14.7 | Access Control 25%; Protocol Logic 14%; Oracle Manipulation 12% |
+| Prediction Market | 12 | 3 / 3 | $6.10M | 14.7 | Frontend & Infrastructure 33%; Protocol Logic 12%; Access Control 11% |
+| Leveraged Farming | 7 | 3 / 0 | $11.78M | 14.6 | Access Control 19%; Key Compromise 15%; Protocol Logic 13% |
+| Launchpad | 16 | 3 / 3 | $7.56M | 14.5 | Protocol Logic 21%; Access Control 20%; Rugpull 10% |
+| Options Vault | 4 | 2 / 1 | $2.71M | 14.5 | Access Control 24%; Protocol Logic 14%; Oracle Manipulation 12% |
+| Reserve Currency | 2 | 1 / 1 | $324K | 14.4 | Protocol Logic 26%; Access Control 14%; Oracle Manipulation 12% |
+| Yield Lottery | 3 | 1 / 1 | $157K | 14.2 | Access Control 25%; Protocol Logic 14%; Oracle Manipulation 12% |
+| Dual-Token Stablecoin | 5 | 1 / 1 | $5.19M | 14.1 | Oracle Manipulation 24%; Protocol Logic 14%; Access Control 14% |
+| Payments | 7 | 2 / 1 | $9.65M | 13.8 | Protocol Logic 14%; Social Engineering 13%; Access Control 13% |
+| Token Locker | 7 | 2 / 1 | $15.89M | 13.8 | Token & Share Accounting 21%; Protocol Logic 14%; Access Control 13% |
 <!-- RISK_CATEGORIES:END -->
 
 ## Files

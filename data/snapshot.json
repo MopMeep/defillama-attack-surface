@@ -1,82 +1,82 @@
 {
-  "generated_at": "2026-12-23T14:23:06Z",
+  "generated_at": "2026-12-24T14:24:22Z",
   "sources": {
     "hacks": "https://api.llama.fi/hacks",
     "protocols": "https://api.llama.fi/protocols"
   },
-  "protocols_listed_by_source": 9335,
+  "protocols_listed_by_source": 9342,
   "hacks": {
     "source_url": "https://api.llama.fi/hacks",
-    "records": 1438,
+    "records": 1441,
     "first_date": "2011-06-19",
     "last_date": "2026-12-22",
     "years": 16,
-    "with_amount": 1362,
-    "total_losses_usd": 27756845377.11,
-    "median_loss_usd": 832500.0,
+    "with_amount": 1365,
+    "total_losses_usd": 27770543377.11,
+    "median_loss_usd": 825000.0,
     "returned_funds_records": 30,
     "returned_funds_usd": 8727879670.98,
     "bridge_hacks": 113,
     "bridge_losses_usd": 3730360012.55,
     "last_2y": {
-      "since": "2024-12-23",
-      "records": 580,
-      "losses_usd": 11650038847.11
+      "since": "2024-12-24",
+      "records": 583,
+      "losses_usd": 11663736847.11
     },
     "unclassified": 15,
     "unknown_technique": 15,
-    "missing_chain": 27,
+    "missing_chain": 26,
     "linking": {
-      "direct_in_scope_hacks": 221,
+      "direct_in_scope_hacks": 222,
       "direct_out_of_scope_hacks": 436,
       "family_only_hacks": 36,
-      "unlinked_hacks": 745,
-      "scored_protocols_with_direct_hacks": 154,
+      "unlinked_hacks": 747,
+      "scored_protocols_with_direct_hacks": 155,
       "scored_protocols_with_family_only_hacks": 113,
-      "scored_protocols_with_any_hack_link": 267
+      "scored_protocols_with_any_hack_link": 268
     }
   },
   "risk": {
     "model_version": "1.0",
     "min_tvl_usd": 500000.0,
-    "protocols_scored": 1354,
-    "total_tvl_usd": 369599927281.19,
+    "protocols_scored": 1355,
+    "total_tvl_usd": 379927583137.31,
     "score": {
       "min": 9.1,
-      "median": 34.45,
-      "mean": 34.23,
-      "p90": 45.4,
-      "p99": 58.3,
-      "max": 67.0
+      "median": 34.0,
+      "mean": 33.86,
+      "p90": 45.2,
+      "p99": 58.0,
+      "max": 66.7
     },
     "bands": [
       {
         "band": "Low",
         "min_score_inclusive": 0.0,
         "max_score_exclusive": 20.0,
-        "protocols": 66,
-        "share_pct": 4.87
+        "protocols": 77,
+        "share_pct": 5.68
       },
       {
         "band": "Moderate",
         "min_score_inclusive": 20.0,
         "max_score_exclusive": 32.0,
-        "protocols": 497,
-        "share_pct": 36.71
+        "protocols": 501,
+        "share_pct": 36.97
       },
       {
         "band": "Elevated",
         "min_score_inclusive": 32.0,
         "max_score_exclusive": 44.0,
-        "protocols": 604,
-        "share_pct": 44.61
+        "protocols": 603,
+        "share_pct": 44.5
       },
       {
         "band": "High",
         "min_score_inclusive": 44.0,
         "max_score_exclusive": 56.0,
-        "protocols": 165,
-        "share_pct": 12.19
+        "protocols": 152,
+        "share_pct": 11.22
       },
       {
         "band": "Very High",
@@ -96,35 +96,35 @@
       "value": 9.0
     },
     "pillar_means": {
-      "history_direct": 1.48,
+      "history_direct": 1.49,
       "history_family": 0.52,
-      "category": 11.67,
-      "audits": 11.08,
-      "maturity": 5.13,
+      "category": 11.33,
+      "audits": 11.06,
+      "maturity": 5.12,
       "complexity": 1.76,
       "value": 2.59
     },
     "vector_total_points": {
-      "Access Control": 7502.8,
-      "Protocol Logic": 8005.0,
-      "Token & Share Accounting": 6671.4,
-      "Key Compromise": 4090.0,
-      "Oracle Manipulation": 7694.2,
-      "Frontend & Infrastructure": 2545.9,
-      "Input Validation": 3246.1,
-      "Reentrancy": 2492.6,
-      "Social Engineering": 1211.9,
-      "Bridge & Cross-Chain": 1432.4,
-      "Rugpull": 493.1,
-      "Governance": 567.8,
-      "Market Manipulation": 395.8
+      "Access Control": 7440.7,
+      "Protocol Logic": 7929.1,
+      "Token & Share Accounting": 6594.6,
+      "Key Compromise": 4042.9,
+      "Oracle Manipulation": 7612.6,
+      "Frontend & Infrastructure": 2540.8,
+      "Input Validation": 3190.3,
+      "Reentrancy": 2477.0,
+      "Social Engineering": 1188.9,
+      "Bridge & Cross-Chain": 1417.5,
+      "Rugpull": 492.4,
+      "Governance": 562.2,
+      "Market Manipulation": 386.4
     },
     "reference": {
-      "global_freq_rate": 0.117061,
-      "global_loss_rate": 0.028614,
-      "direct_links": 657,
+      "global_freq_rate": 0.117712,
+      "global_loss_rate": 0.027836,
+      "direct_links": 658,
       "family_only_links": 36,
-      "unlinked_links": 745
+      "unlinked_links": 747
     }
   },
   "model_constants": {

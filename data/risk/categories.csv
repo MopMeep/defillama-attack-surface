@@ -1,62 +1,62 @@
 category,protocols,tvl_usd,direct_hacks_all,direct_hacks_24m,losses_usd,weighted_hacks,weighted_losses_usd,smoothed_hacks_per_protocol,smoothed_loss_ratio,freq_index,loss_index,category_points,vector_mix
-CEX,67,186479966389.62,30,11,9582200828.00,17.750,8783221346.80,0.23093,0.047051,0.9722,0.7116,17.2,Key Compromise 32%; Frontend & Infrastructure 18%; Social Engineering 16%
-Cross Chain Bridge,10,243199711.52,5,5,6660993.00,5.000,6660993.00,0.24471,0.028213,1.0000,0.6303,16.7,Protocol Logic 19%; Bridge & Cross-Chain 19%; Frontend & Infrastructure 13%
-Liquid Restaking,12,563929027.90,1,1,293000000.00,1.000,293000000.00,0.10441,0.288841,0.5909,1.0000,16.3,Bridge & Cross-Chain 15%; Protocol Logic 14%; Access Control 14%
-Liquidity Manager,14,153511683.69,7,2,48207100.00,3.800,17567100.00,0.18062,0.048773,0.8542,0.7173,16.1,Oracle Manipulation 28%; Reentrancy 14%; Protocol Logic 11%
-DEX Aggregator,1,1964723.99,2,1,5723000.00,1.600,5433800.00,0.18768,0.039327,0.8726,0.6831,16.0,Access Control 23%; Protocol Logic 14%; Frontend & Infrastructure 13%
-NFT Automated Strategies,1,1604102.52,2,2,0.00,2.000,0.00,0.20672,0.028522,0.9190,0.6320,16.0,Access Control 32%; Protocol Logic 13%; Oracle Manipulation 11%
-Yield Aggregator,38,905233109.60,13,3,284192842.00,6.300,86369552.60,0.14899,0.071644,0.7617,0.7784,15.9,Access Control 20%; Protocol Logic 18%; Token & Share Accounting 18%
-Options,4,160208294.20,3,2,2908537.00,2.150,2884280.55,0.18713,0.026039,0.8712,0.6175,15.4,Oracle Manipulation 21%; Key Compromise 18%; Protocol Logic 14%
-Derivatives,53,1586245247.47,10,7,87643403.00,8.500,83635503.00,0.14851,0.046947,0.7601,0.7112,15.2,Oracle Manipulation 20%; Protocol Logic 15%; Access Control 15%
-Indexes,10,126231045.92,3,3,384472.67,3.000,384472.67,0.17804,0.023460,0.8472,0.6009,15.0,Token & Share Accounting 18%; Frontend & Infrastructure 15%; Reentrancy 12%
-Prediction Market,12,311163468.24,3,3,6100000.00,3.000,6100000.00,0.16691,0.025157,0.8162,0.6121,14.9,Frontend & Infrastructure 33%; Protocol Logic 12%; Access Control 11%
-Launchpad,15,166451816.60,3,3,7563000.00,3.000,7563000.00,0.15261,0.032815,0.7732,0.6543,14.8,Protocol Logic 21%; Access Control 20%; Rugpull 10%
-Leveraged Farming,7,161472176.42,3,0,11780000.00,1.800,7068000.00,0.15338,0.032314,0.7756,0.6518,14.8,Access Control 19%; Key Compromise 15%; Protocol Logic 13%
-NFT Lending,1,2842782.57,1,1,230000.00,1.000,230000.00,0.15911,0.028909,0.7932,0.6341,14.8,Access Control 25%; Protocol Logic 14%; Oracle Manipulation 12%
-Options Vault,4,52910863.94,2,1,2712000.00,1.300,2703600.00,0.15172,0.030765,0.7704,0.6440,14.7,Access Control 24%; Protocol Logic 14%; Oracle Manipulation 12%
-Reserve Currency,2,6339243.09,1,1,324000.00,1.000,324000.00,0.15187,0.028895,0.7709,0.6341,14.6,Protocol Logic 26%; Access Control 14%; Oracle Manipulation 12%
-Yield Lottery,3,2766247.25,1,1,157000.00,1.000,157000.00,0.14527,0.028768,0.7495,0.6334,14.4,Access Control 25%; Protocol Logic 14%; Oracle Manipulation 12%
-Dual-Token Stablecoin,5,67768331.33,1,1,5190000.00,1.000,5190000.00,0.13365,0.034339,0.7095,0.6615,14.3,Oracle Manipulation 24%; Protocol Logic 14%; Access Control 14%
-Token Locker,7,170218790.30,2,1,15886000.00,1.300,4826000.00,0.13486,0.028547,0.7138,0.6321,14.1,Token & Share Accounting 21%; Protocol Logic 14%; Access Control 13%
-Payments,7,159156174.71,2,1,9650000.00,1.300,3560000.00,0.13486,0.027106,0.7138,0.6239,14.0,Protocol Logic 14%; Social Engineering 13%; Access Control 13%
-Uncollateralized Lending,4,119671203.61,1,1,330000.00,1.000,330000.00,0.13922,0.023620,0.7291,0.6020,14.0,Access Control 25%; Protocol Logic 14%; Oracle Manipulation 12%
-Lending,131,38673064803.40,34,24,385741676.53,28.350,248791476.53,0.20325,0.006716,0.9108,0.4021,13.8,Oracle Manipulation 25%; Token & Share Accounting 21%; Protocol Logic 19%
-Dexs,278,9400266027.41,44,19,535971618.17,28.000,456219006.52,0.10182,0.047527,0.5788,0.7132,13.6,Protocol Logic 22%; Token & Share Accounting 15%; Frontend & Infrastructure 14%
-Gamified Mining,1,565230.98,0,0,0.00,0.000,0.00,0.11149,0.028581,0.6224,0.6323,13.3,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-Interest Rate Derivatives,1,4443825.35,0,0,0.00,0.000,0.00,0.11149,0.028361,0.6224,0.6311,13.3,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-Liquidations,1,657192.02,0,0,0.00,0.000,0.00,0.11149,0.028576,0.6224,0.6323,13.3,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-SoFi,1,1358177.42,0,0,0.00,0.000,0.00,0.11149,0.028536,0.6224,0.6321,13.3,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-DOR,1,39430522.90,0,0,0.00,0.000,0.00,0.11149,0.026522,0.6224,0.6204,13.2,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-AI Agents,2,13651346.78,0,0,0.00,0.000,0.00,0.10642,0.027853,0.6000,0.6282,13.1,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-Collateral Management,2,10801976.92,0,0,0.00,0.000,0.00,0.10642,0.028008,0.6000,0.6291,13.1,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-Luck Games,2,1753253.46,0,0,0.00,0.000,0.00,0.10642,0.028514,0.6000,0.6320,13.1,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-Algo-Stables,2,20167272.73,0,0,0.00,0.000,0.00,0.10642,0.027504,0.6000,0.6262,13.0,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-Decentralized AI,2,45094248.93,0,0,0.00,0.000,0.00,0.10642,0.026246,0.6000,0.6188,13.0,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-NFT Marketplace,3,9345614.64,0,0,0.00,0.000,0.00,0.10179,0.028089,0.5787,0.6296,12.9,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-Collateral Markets,1,189606290.04,0,0,0.00,0.000,0.00,0.11149,0.020746,0.6224,0.5814,12.8,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-Governance Incentives,3,44469040.15,0,0,0.00,0.000,0.00,0.10179,0.026277,0.5787,0.6190,12.8,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-Stablecoin Wrapper,6,219507555.81,1,0,9000.00,0.600,5400.00,0.11312,0.019892,0.6294,0.5747,12.8,Oracle Manipulation 20%; Protocol Logic 15%; Access Control 14%
-OTC Marketplace,2,149468967.72,0,0,0.00,0.000,0.00,0.10642,0.022028,0.6000,0.5909,12.7,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-CeDeFi,4,94652591.75,0,0,0.00,0.000,0.00,0.09755,0.024059,0.5583,0.6050,12.5,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-Decentralized BTC,5,156551980.45,1,0,6400000.00,0.150,960000.00,0.09965,0.023253,0.5685,0.5995,12.5,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
-Yield,94,3306382711.43,15,7,110126127.00,10.300,48497850.20,0.11089,0.016500,0.6198,0.5450,12.5,Access Control 18%; Oracle Manipulation 17%; Key Compromise 16%
-Synthetics,5,37607305.27,0,0,0.00,0.000,0.00,0.09365,0.026612,0.5386,0.6210,12.4,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-CDP Manager,2,432341728.87,0,0,0.00,0.000,0.00,0.10642,0.015345,0.6000,0.5335,12.2,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-Crypto Card Issuer,3,304087507.38,0,0,0.00,0.000,0.00,0.10179,0.017793,0.5787,0.5570,12.2,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-Stablecoin Issuer,3,342172983.22,0,0,0.00,0.000,0.00,0.10179,0.016988,0.5787,0.5496,12.2,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-Insurance,6,118027946.67,0,0,0.00,0.000,0.00,0.09005,0.023149,0.5198,0.5988,12.1,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-Privacy,9,537927616.84,1,0,2173500.00,0.600,1304100.00,0.10142,0.015040,0.5769,0.5303,12.0,Protocol Logic 15%; Access Control 14%; Oracle Manipulation 13%
-Restaked BTC,3,416244183.21,0,0,0.00,0.000,0.00,0.10179,0.015615,0.5787,0.5362,12.0,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-Anchor BTC,6,189869667.08,0,0,0.00,0.000,0.00,0.09005,0.020738,0.5198,0.5813,11.9,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-CDP,37,5746027026.44,4,3,28840000.00,3.600,26240000.00,0.10423,0.006492,0.5901,0.3967,10.9,Protocol Logic 20%; Access Control 19%; Key Compromise 16%
-Bridge,70,35567008244.10,10,4,559430000.00,6.700,241588000.00,0.10046,0.007095,0.5724,0.4109,10.8,Key Compromise 26%; Input Validation 15%; Token & Share Accounting 14%
-Chain,11,469699211.56,0,0,0.00,0.000,0.00,0.07552,0.014754,0.4353,0.5272,10.7,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-Canonical Bridge,49,9210294124.90,3,1,637700000.00,1.900,196100000.00,0.06147,0.021668,0.3364,0.5883,10.3,Access Control 19%; Bridge & Cross-Chain 14%; Protocol Logic 13%
-Restaking,10,3449549307.83,1,1,0.00,1.000,0.00,0.11137,0.003622,0.6219,0.3040,10.3,Protocol Logic 26%; Access Control 14%; Oracle Manipulation 12%
-Farm,16,335975534.11,0,0,0.00,0.000,0.00,0.06503,0.017114,0.3635,0.5508,10.2,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-Onchain Capital Allocator,44,6661063574.57,4,3,7589840.00,3.600,6385840.00,0.09283,0.002890,0.5344,0.2681,9.2,Access Control 28%; Oracle Manipulation 18%; Token & Share Accounting 14%
-Basis Trading,27,7588923785.26,1,1,24500000.00,1.000,24500000.00,0.07109,0.004798,0.4063,0.3487,8.8,Frontend & Infrastructure 18%; Protocol Logic 14%; Access Control 14%
-RWA,45,2232736738.36,2,2,144400.00,2.000,144400.00,0.06679,0.005288,0.3763,0.3641,8.7,Access Control 22%; Input Validation 15%; Protocol Logic 13%
-Staking Pool,13,9599059861.61,0,0,0.00,0.000,0.00,0.07095,0.001417,0.4053,0.1548,7.0,Protocol Logic 16%; Access Control 16%; Oracle Manipulation 14%
-Risk Curators,57,8463806006.43,1,1,3428800.00,1.000,3428800.00,0.04339,0.001979,0.1691,0.2079,5.4,Input Validation 16%; Protocol Logic 14%; Access Control 14%
-Liquid Staking,119,34073411862.58,3,1,9210000.00,1.900,4190000.00,0.03051,0.000535,0.0000,0.0000,2.0,Token & Share Accounting 20%; Access Control 16%; Protocol Logic 13%
+CEX,67,189928077292.51,30,11,9582200828.00,17.750,8783221346.80,0.23108,0.046197,0.9685,0.7130,17.1,Key Compromise 32%; Frontend & Infrastructure 18%; Social Engineering 16%
+Cross Chain Bridge,10,244102410.62,5,5,6660993.00,5.000,6660993.00,0.24514,0.027656,1.0000,0.6319,16.7,Protocol Logic 19%; Bridge & Cross-Chain 19%; Frontend & Infrastructure 13%
+Liquidity Manager,14,155982231.49,7,2,48207100.00,3.800,17567100.00,0.18101,0.047997,0.8384,0.7191,16.0,Oracle Manipulation 28%; Reentrancy 14%; Protocol Logic 11%
+DEX Aggregator,1,2008603.25,2,1,5723000.00,1.600,5433800.00,0.18830,0.038548,0.8594,0.6844,15.9,Access Control 23%; Protocol Logic 14%; Frontend & Infrastructure 13%
+Liquid Restaking,12,581745971.78,1,1,293000000.00,1.000,293000000.00,0.10482,0.283725,0.5473,1.0000,15.9,Bridge & Cross-Chain 15%; Protocol Logic 14%; Access Control 14%
+NFT Automated Strategies,1,1677652.65,2,2,0.00,2.000,0.00,0.20734,0.027743,0.9108,0.6324,15.9,Access Control 32%; Protocol Logic 13%; Oracle Manipulation 11%
+Yield Aggregator,38,920862072.24,13,3,284192842.00,6.300,86369552.60,0.14921,0.070582,0.7355,0.7800,15.6,Access Control 20%; Protocol Logic 18%; Token & Share Accounting 18%
+Options,4,162186963.08,3,2,2908537.00,2.150,2884280.55,0.18768,0.025374,0.8577,0.6183,15.3,Oracle Manipulation 21%; Key Compromise 18%; Protocol Logic 14%
+Derivatives,52,1600498104.09,10,7,87643403.00,8.500,83635503.00,0.15075,0.046443,0.7409,0.7138,15.1,Oracle Manipulation 20%; Protocol Logic 15%; Access Control 15%
+Indexes,10,128697051.64,3,3,384472.67,3.000,384472.67,0.17847,0.022749,0.8309,0.6010,14.9,Token & Share Accounting 18%; Frontend & Infrastructure 15%; Reentrancy 12%
+NFT Lending,1,3033625.55,1,1,230000.00,1.000,230000.00,0.15973,0.028125,0.7717,0.6345,14.7,Access Control 25%; Protocol Logic 14%; Oracle Manipulation 12%
+Prediction Market,12,317101150.00,3,3,6100000.00,3.000,6100000.00,0.16732,0.024499,0.7965,0.6127,14.7,Frontend & Infrastructure 33%; Protocol Logic 12%; Access Control 11%
+Leveraged Farming,7,164887694.33,3,0,11780000.00,1.800,7068000.00,0.15386,0.031563,0.7518,0.6528,14.6,Access Control 19%; Key Compromise 15%; Protocol Logic 13%
+Launchpad,16,169236040.57,3,3,7563000.00,3.000,7563000.00,0.14873,0.032098,0.7337,0.6554,14.5,Protocol Logic 21%; Access Control 20%; Rugpull 10%
+Options Vault,4,55043245.81,2,1,2712000.00,1.300,2703600.00,0.15226,0.029946,0.7462,0.6445,14.5,Access Control 24%; Protocol Logic 14%; Oracle Manipulation 12%
+Reserve Currency,2,6419076.08,1,1,324000.00,1.000,324000.00,0.15247,0.028123,0.7469,0.6345,14.4,Protocol Logic 26%; Access Control 14%; Oracle Manipulation 12%
+Yield Lottery,3,2772798.69,1,1,157000.00,1.000,157000.00,0.14584,0.027994,0.7233,0.6338,14.2,Access Control 25%; Protocol Logic 14%; Oracle Manipulation 12%
+Dual-Token Stablecoin,5,68610986.41,1,1,5190000.00,1.000,5190000.00,0.13417,0.033604,0.6788,0.6627,14.1,Oracle Manipulation 24%; Protocol Logic 14%; Access Control 14%
+Payments,7,162070548.83,2,1,9650000.00,1.300,3560000.00,0.13534,0.026399,0.6835,0.6245,13.8,Protocol Logic 14%; Social Engineering 13%; Access Control 13%
+Token Locker,7,174007025.37,2,1,15886000.00,1.300,4826000.00,0.13534,0.027810,0.6835,0.6328,13.8,Token & Share Accounting 21%; Protocol Logic 14%; Access Control 13%
+Lending,131,39427731013.66,34,24,385741676.53,28.350,248791476.53,0.20334,0.006580,0.9004,0.4049,13.7,Oracle Manipulation 25%; Token & Share Accounting 21%; Protocol Logic 19%
+Uncollateralized Lending,4,123404799.69,1,1,330000.00,1.000,330000.00,0.13976,0.022855,0.7006,0.6017,13.7,Access Control 25%; Protocol Logic 14%; Oracle Manipulation 12%
+Dexs,278,9624681649.71,44,19,535971618.17,28.000,456219006.52,0.10186,0.046435,0.5320,0.7138,13.2,Protocol Logic 22%; Token & Share Accounting 15%; Frontend & Infrastructure 14%
+Gamified Mining,1,587071.88,0,0,0.00,0.000,0.00,0.11211,0.027803,0.5831,0.6327,12.9,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+Interest Rate Derivatives,1,4537985.01,0,0,0.00,0.000,0.00,0.11211,0.027585,0.5831,0.6315,12.9,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+Liquidations,1,654874.02,0,0,0.00,0.000,0.00,0.11211,0.027799,0.5831,0.6327,12.9,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+SoFi,1,1404129.52,0,0,0.00,0.000,0.00,0.11211,0.027758,0.5831,0.6325,12.9,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+DOR,1,40533140.11,0,0,0.00,0.000,0.00,0.11211,0.025748,0.5831,0.6206,12.8,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+AI Agents,2,14324480.91,0,0,0.00,0.000,0.00,0.10701,0.027060,0.5583,0.6284,12.7,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+Algo-Stables,2,22553291.98,0,0,0.00,0.000,0.00,0.10701,0.026634,0.5583,0.6259,12.7,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+Collateral Management,2,10993577.33,0,0,0.00,0.000,0.00,0.10701,0.027237,0.5583,0.6295,12.7,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+Luck Games,2,1793284.69,0,0,0.00,0.000,0.00,0.10701,0.027736,0.5583,0.6323,12.7,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+Decentralized AI,2,47019061.04,0,0,0.00,0.000,0.00,0.10701,0.025443,0.5583,0.6187,12.6,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+Collateral Markets,1,195428261.86,0,0,0.00,0.000,0.00,0.11211,0.020013,0.5831,0.5807,12.5,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+NFT Marketplace,3,9762372.99,0,0,0.00,0.000,0.00,0.10236,0.027303,0.5346,0.6299,12.5,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+Stablecoin Wrapper,6,222365724.48,1,0,9000.00,0.600,5400.00,0.11362,0.019275,0.5903,0.5748,12.5,Oracle Manipulation 20%; Protocol Logic 15%; Access Control 14%
+Governance Incentives,3,45255834.73,0,0,0.00,0.000,0.00,0.10236,0.025525,0.5346,0.6192,12.4,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+OTC Marketplace,2,200678281.93,0,0,0.00,0.000,0.00,0.10701,0.019863,0.5583,0.5796,12.2,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+CeDeFi,4,96676235.85,0,0,0.00,0.000,0.00,0.09809,0.023326,0.5120,0.6050,12.1,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+Decentralized BTC,5,160678550.02,1,0,6400000.00,0.150,960000.00,0.10017,0.022519,0.5231,0.5994,12.1,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+Yield,94,3291349806.81,15,7,110126127.00,10.300,48497850.20,0.11100,0.016463,0.5778,0.5499,12.1,Access Control 18%; Oracle Manipulation 16%; Key Compromise 16%
+Synthetics,5,38434810.35,0,0,0.00,0.000,0.00,0.09417,0.025849,0.4902,0.6212,12.0,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+Anchor BTC,5,132839883.93,0,0,0.00,0.000,0.00,0.09417,0.021993,0.4902,0.5957,11.8,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+CDP Manager,2,445365500.10,0,0,0.00,0.000,0.00,0.10701,0.014722,0.5583,0.5322,11.8,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+Crypto Card Issuer,3,308424660.65,0,0,0.00,0.000,0.00,0.10236,0.017216,0.5346,0.5569,11.8,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+Stablecoin Issuer,3,343143250.08,0,0,0.00,0.000,0.00,0.10236,0.016507,0.5346,0.5503,11.8,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+Restaked BTC,3,395269318.00,0,0,0.00,0.000,0.00,0.10236,0.015546,0.5346,0.5408,11.7,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+Insurance,6,121256949.68,0,0,0.00,0.000,0.00,0.09055,0.022403,0.4693,0.5986,11.6,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+Privacy,9,539821492.16,1,0,2173500.00,0.600,1304100.00,0.10187,0.014639,0.5321,0.5313,11.6,Protocol Logic 15%; Access Control 14%; Oracle Manipulation 13%
+CDP,37,5757324932.16,4,3,28840000.00,3.600,26240000.00,0.10446,0.006418,0.5455,0.4009,10.5,Protocol Logic 20%; Access Control 19%; Key Compromise 16%
+Bridge,70,39590006320.20,10,4,559430000.00,6.700,241588000.00,0.10060,0.006373,0.5254,0.3998,10.3,Key Compromise 26%; Input Validation 15%; Token & Share Accounting 14%
+Chain,11,475711968.54,0,0,0.00,0.000,0.00,0.07594,0.014264,0.3756,0.5272,10.1,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+Restaking,10,3499088525.88,1,1,0.00,1.000,0.00,0.11181,0.003480,0.5817,0.3042,10.0,Protocol Logic 26%; Access Control 14%; Oracle Manipulation 12%
+Canonical Bridge,49,9377916199.29,3,1,637700000.00,1.900,196100000.00,0.06166,0.021261,0.2645,0.5903,9.7,Access Control 19%; Bridge & Cross-Chain 14%; Protocol Logic 13%
+Farm,16,343349688.36,0,0,0.00,0.000,0.00,0.06540,0.016503,0.2959,0.5502,9.6,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+Onchain Capital Allocator,44,6740608601.04,4,3,7589840.00,3.600,6385840.00,0.09304,0.002804,0.4837,0.2700,8.8,Access Control 28%; Oracle Manipulation 18%; Token & Share Accounting 14%
+Basis Trading,27,7640919834.45,1,1,24500000.00,1.000,24500000.00,0.07137,0.004719,0.3425,0.3523,8.3,Frontend & Infrastructure 18%; Protocol Logic 14%; Access Control 14%
+RWA,46,2235752225.95,2,2,144400.00,2.000,144400.00,0.06597,0.005140,0.3006,0.3658,8.0,Access Control 22%; Input Validation 15%; Protocol Logic 13%
+Staking Pool,13,9904568491.01,0,0,0.00,0.000,0.00,0.07134,0.001338,0.3423,0.1530,6.5,Protocol Logic 16%; Access Control 15%; Oracle Manipulation 14%
+Risk Curators,57,8527804673.04,1,1,3428800.00,1.000,3428800.00,0.04356,0.001921,0.0794,0.2102,4.6,Input Validation 16%; Protocol Logic 14%; Access Control 14%
+Liquid Staking,120,35118541839.22,4,2,9210000.00,2.900,4190000.00,0.03753,0.000508,0.0000,0.0000,2.0,Token & Share Accounting 18%; Frontend & Infrastructure 15%; Access Control 14%
