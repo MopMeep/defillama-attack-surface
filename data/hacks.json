@@ -4343,10 +4343,10 @@
     "bridgeHack": true,
     "targetType": "DeFi Protocol",
     "source": "",
-    "returnedFunds": null,
+    "returnedFunds": 3700000,
     "defillamaId": "1207",
     "language": "Rust",
-    "description": "Between 05:07 and 06:14 UTC on 17 July 2026 an attacker submitted 1,627 forged Solana deposits (face value ~$41.7M) from single-use wallets across 18 destination chains; Risk Labs' relayer filled 581 of them, paying out roughly $4.5M of its own capital before Solana was disabled as an origin chain. No user funds were affected."
+    "description": "Between 05:07 and 06:14 UTC on 17 July 2026 an attacker submitted 1,627 forged Solana deposits (face value ~$41.7M) from single-use wallets across 18 destination chains; Risk Labs' relayer filled 581 of them, paying out roughly $4.5M of its own capital before Solana was disabled as an origin chain. No user funds were affected. The attacker later accepted a 10% bounty and returned the remaining ~$3.7M, as Across announced on 29 July 2026."
   },
   {
     "date": 1784246400,
