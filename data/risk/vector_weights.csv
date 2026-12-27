@@ -25,29 +25,29 @@ maturity,Bridge & Cross-Chain,3.45,Classification mix of hacks against young pro
 maturity,Social Engineering,2.68,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
 maturity,Market Manipulation,1.14,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
 maturity,Governance,0.79,Classification mix of hacks against young protocols (listed <= 2 years before the hack)
-complexity,Key Compromise,16.03,Classification mix of hacks against multi-chain protocols (>= 5 chains)
-complexity,Protocol Logic,11.48,Classification mix of hacks against multi-chain protocols (>= 5 chains)
-complexity,Oracle Manipulation,11.44,Classification mix of hacks against multi-chain protocols (>= 5 chains)
-complexity,Access Control,10.80,Classification mix of hacks against multi-chain protocols (>= 5 chains)
-complexity,Token & Share Accounting,10.76,Classification mix of hacks against multi-chain protocols (>= 5 chains)
+complexity,Key Compromise,16.00,Classification mix of hacks against multi-chain protocols (>= 5 chains)
+complexity,Protocol Logic,11.51,Classification mix of hacks against multi-chain protocols (>= 5 chains)
+complexity,Oracle Manipulation,11.46,Classification mix of hacks against multi-chain protocols (>= 5 chains)
+complexity,Access Control,10.83,Classification mix of hacks against multi-chain protocols (>= 5 chains)
+complexity,Token & Share Accounting,10.77,Classification mix of hacks against multi-chain protocols (>= 5 chains)
 complexity,Frontend & Infrastructure,8.71,Classification mix of hacks against multi-chain protocols (>= 5 chains)
-complexity,Input Validation,8.03,Classification mix of hacks against multi-chain protocols (>= 5 chains)
-complexity,Reentrancy,7.34,Classification mix of hacks against multi-chain protocols (>= 5 chains)
-complexity,Bridge & Cross-Chain,6.02,Classification mix of hacks against multi-chain protocols (>= 5 chains)
-complexity,Social Engineering,6.00,Classification mix of hacks against multi-chain protocols (>= 5 chains)
+complexity,Input Validation,8.01,Classification mix of hacks against multi-chain protocols (>= 5 chains)
+complexity,Reentrancy,7.32,Classification mix of hacks against multi-chain protocols (>= 5 chains)
+complexity,Bridge & Cross-Chain,6.01,Classification mix of hacks against multi-chain protocols (>= 5 chains)
+complexity,Social Engineering,5.98,Classification mix of hacks against multi-chain protocols (>= 5 chains)
 complexity,Governance,2.02,Classification mix of hacks against multi-chain protocols (>= 5 chains)
 complexity,Rugpull,0.69,Classification mix of hacks against multi-chain protocols (>= 5 chains)
 complexity,Market Manipulation,0.68,Classification mix of hacks against multi-chain protocols (>= 5 chains)
-value,Key Compromise,24.98,"Loss-weighted classification mix, each hack capped at $50M"
-value,Oracle Manipulation,12.65,"Loss-weighted classification mix, each hack capped at $50M"
-value,Token & Share Accounting,11.65,"Loss-weighted classification mix, each hack capped at $50M"
-value,Access Control,9.63,"Loss-weighted classification mix, each hack capped at $50M"
-value,Frontend & Infrastructure,8.00,"Loss-weighted classification mix, each hack capped at $50M"
-value,Input Validation,7.86,"Loss-weighted classification mix, each hack capped at $50M"
-value,Reentrancy,6.93,"Loss-weighted classification mix, each hack capped at $50M"
-value,Social Engineering,6.29,"Loss-weighted classification mix, each hack capped at $50M"
-value,Protocol Logic,3.95,"Loss-weighted classification mix, each hack capped at $50M"
-value,Bridge & Cross-Chain,3.57,"Loss-weighted classification mix, each hack capped at $50M"
-value,Governance,1.71,"Loss-weighted classification mix, each hack capped at $50M"
-value,Market Manipulation,1.71,"Loss-weighted classification mix, each hack capped at $50M"
-value,Rugpull,1.07,"Loss-weighted classification mix, each hack capped at $50M"
+value,Key Compromise,24.71,"Loss-weighted classification mix, each hack capped at $50M"
+value,Oracle Manipulation,12.51,"Loss-weighted classification mix, each hack capped at $50M"
+value,Token & Share Accounting,11.52,"Loss-weighted classification mix, each hack capped at $50M"
+value,Access Control,9.53,"Loss-weighted classification mix, each hack capped at $50M"
+value,Frontend & Infrastructure,7.91,"Loss-weighted classification mix, each hack capped at $50M"
+value,Input Validation,7.77,"Loss-weighted classification mix, each hack capped at $50M"
+value,Reentrancy,6.85,"Loss-weighted classification mix, each hack capped at $50M"
+value,Social Engineering,6.22,"Loss-weighted classification mix, each hack capped at $50M"
+value,Protocol Logic,5.01,"Loss-weighted classification mix, each hack capped at $50M"
+value,Bridge & Cross-Chain,3.53,"Loss-weighted classification mix, each hack capped at $50M"
+value,Governance,1.69,"Loss-weighted classification mix, each hack capped at $50M"
+value,Market Manipulation,1.69,"Loss-weighted classification mix, each hack capped at $50M"
+value,Rugpull,1.05,"Loss-weighted classification mix, each hack capped at $50M"
