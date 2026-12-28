@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-27T13:59:44Z",
+  "generated_at": "2026-12-28T17:16:44Z",
   "sources": {
     "hacks": "https://api.llama.fi/hacks",
     "protocols": "https://api.llama.fi/protocols"
   },
-  "protocols_listed_by_source": 9359,
+  "protocols_listed_by_source": 9370,
   "hacks": {
     "source_url": "https://api.llama.fi/hacks",
-    "records": 1452,
+    "records": 1453,
     "first_date": "2011-06-19",
-    "last_date": "2026-12-26",
+    "last_date": "2026-12-27",
     "years": 16,
     "with_amount": 1374,
     "total_losses_usd": 27860347250.47,
@@ -19,32 +19,32 @@
     "bridge_hacks": 114,
     "bridge_losses_usd": 3733660012.55,
     "last_2y": {
-      "since": "2024-12-27",
-      "records": 593,
+      "since": "2024-12-28",
+      "records": 594,
       "losses_usd": 11753525020.47
     },
     "unclassified": 18,
     "unknown_technique": 18,
-    "missing_chain": 26,
+    "missing_chain": 27,
     "linking": {
       "direct_in_scope_hacks": 221,
       "direct_out_of_scope_hacks": 444,
       "family_only_hacks": 37,
-      "unlinked_hacks": 750,
+      "unlinked_hacks": 751,
       "scored_protocols_with_direct_hacks": 154,
-      "scored_protocols_with_family_only_hacks": 112,
-      "scored_protocols_with_any_hack_link": 266
+      "scored_protocols_with_family_only_hacks": 113,
+      "scored_protocols_with_any_hack_link": 267
     }
   },
   "risk": {
     "model_version": "1.0",
     "min_tvl_usd": 500000.0,
-    "protocols_scored": 1352,
-    "total_tvl_usd": 384577080211.92,
+    "protocols_scored": 1349,
+    "total_tvl_usd": 376473942930.08,
     "score": {
-      "min": 9.1,
-      "median": 33.95,
-      "mean": 33.87,
+      "min": 9.0,
+      "median": 33.9,
+      "mean": 33.83,
       "p90": 45.2,
       "p99": 58.2,
       "max": 70.5
@@ -55,28 +55,28 @@
         "min_score_inclusive": 0.0,
         "max_score_exclusive": 20.0,
         "protocols": 77,
-        "share_pct": 5.7
+        "share_pct": 5.71
       },
       {
         "band": "Moderate",
         "min_score_inclusive": 20.0,
         "max_score_exclusive": 32.0,
         "protocols": 502,
-        "share_pct": 37.13
+        "share_pct": 37.21
       },
       {
         "band": "Elevated",
         "min_score_inclusive": 32.0,
         "max_score_exclusive": 44.0,
-        "protocols": 596,
-        "share_pct": 44.08
+        "protocols": 595,
+        "share_pct": 44.11
       },
       {
         "band": "High",
         "min_score_inclusive": 44.0,
         "max_score_exclusive": 56.0,
-        "protocols": 155,
-        "share_pct": 11.46
+        "protocols": 153,
+        "share_pct": 11.34
       },
       {
         "band": "Very High",
@@ -98,33 +98,33 @@
     "pillar_means": {
       "history_direct": 1.49,
       "history_family": 0.52,
-      "category": 11.34,
-      "audits": 11.06,
-      "maturity": 5.11,
-      "complexity": 1.76,
-      "value": 2.61
+      "category": 11.31,
+      "audits": 11.05,
+      "maturity": 5.1,
+      "complexity": 1.77,
+      "value": 2.59
     },
     "vector_total_points": {
-      "Access Control": 7422.9,
-      "Protocol Logic": 7918.7,
-      "Token & Share Accounting": 6524.3,
-      "Key Compromise": 3971.5,
-      "Oracle Manipulation": 7618.0,
-      "Frontend & Infrastructure": 2568.9,
-      "Input Validation": 3281.1,
-      "Reentrancy": 2463.4,
-      "Social Engineering": 1237.1,
-      "Bridge & Cross-Chain": 1410.7,
-      "Rugpull": 467.4,
-      "Governance": 522.8,
-      "Market Manipulation": 388.4
+      "Access Control": 7397.5,
+      "Protocol Logic": 7891.6,
+      "Token & Share Accounting": 6500.8,
+      "Key Compromise": 3965.4,
+      "Oracle Manipulation": 7599.7,
+      "Frontend & Infrastructure": 2558.4,
+      "Input Validation": 3265.4,
+      "Reentrancy": 2454.7,
+      "Social Engineering": 1233.5,
+      "Bridge & Cross-Chain": 1393.7,
+      "Rugpull": 466.9,
+      "Governance": 517.1,
+      "Market Manipulation": 387.8
     },
     "reference": {
-      "global_freq_rate": 0.117751,
-      "global_loss_rate": 0.027345,
+      "global_freq_rate": 0.118013,
+      "global_loss_rate": 0.027934,
       "direct_links": 665,
       "family_only_links": 37,
-      "unlinked_links": 750
+      "unlinked_links": 751
     }
   },
   "model_constants": {

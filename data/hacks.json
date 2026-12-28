@@ -1,5 +1,20 @@
 [
   {
+    "date": 1798329600,
+    "name": "MOOAR",
+    "classification": "Frontend & Infrastructure",
+    "technique": "Unknown",
+    "amount": null,
+    "chain": [],
+    "bridgeHack": false,
+    "targetType": "NFT Marketplace",
+    "source": "",
+    "returnedFunds": null,
+    "defillamaId": null,
+    "language": null,
+    "description": "A cyberattack targeting MOOAR's infrastructure resulted in user losses. FSL reported no evidence of compromised user private keys or wallets and confirmed that STEPN and STEPN GO were unaffected. Marathon and FSL Box services were temporarily suspended, and FSL committed to fully compensating verified user losses beginning January 4, 2027."
+  },
+  {
     "date": 1798243200,
     "name": "BOSS Token",
     "classification": "Reentrancy",

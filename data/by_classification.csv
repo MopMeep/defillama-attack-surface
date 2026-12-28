@@ -1,12 +1,12 @@
 classification,hacks,share_of_hacks_pct,hacks_last_2y,losses_usd,losses_last_2y_usd,share_of_losses_pct,median_loss_usd,top_technique,top_target_type
-Access Control,239,16.46,96,1970739969.00,509981623.00,7.07,642500.00,Improper Access Control,DeFi Protocol
-Protocol Logic,212,14.60,96,392860212.35,188391537.35,1.41,245500.00,Unknown,DeFi Protocol
-Token & Share Accounting,178,12.26,86,1466836042.23,665993122.23,5.26,340000.00,Incorrect Share Accounting,DeFi Protocol
+Access Control,239,16.45,96,1970739969.00,509981623.00,7.07,642500.00,Improper Access Control,DeFi Protocol
+Protocol Logic,212,14.59,96,392860212.35,188391537.35,1.41,245500.00,Unknown,DeFi Protocol
+Token & Share Accounting,178,12.25,86,1466836042.23,665993122.23,5.26,340000.00,Incorrect Share Accounting,DeFi Protocol
 Key Compromise,174,11.98,68,9171886569.00,1070646330.00,32.92,5300500.00,Private Key Compromised,DeFi Protocol
-Oracle Manipulation,168,11.57,66,900426440.45,114237291.45,3.23,800000.00,Spot Price Manipulation,DeFi Protocol
-Frontend & Infrastructure,118,8.13,42,7537068760.00,6654341160.00,27.05,1950000.00,Key Leaked via Infrastructure,DeFi Protocol
-Input Validation,81,5.58,35,768623951.53,34405349.53,2.76,446500.00,Missing Input Validation,DeFi Protocol
-Reentrancy,64,4.41,7,458166038.36,44656523.36,1.64,1550000.00,Reentrancy,DeFi Protocol
+Oracle Manipulation,168,11.56,66,900426440.45,114237291.45,3.23,800000.00,Spot Price Manipulation,DeFi Protocol
+Frontend & Infrastructure,119,8.19,43,7537068760.00,6654341160.00,27.05,1950000.00,Key Leaked via Infrastructure,DeFi Protocol
+Input Validation,81,5.57,35,768623951.53,34405349.53,2.76,446500.00,Missing Input Validation,DeFi Protocol
+Reentrancy,64,4.40,7,458166038.36,44656523.36,1.64,1550000.00,Reentrancy,DeFi Protocol
 Social Engineering,62,4.27,14,2956488513.00,1551309885.00,10.61,2000000.00,Phishing,DeFi Protocol
 Bridge & Cross-Chain,60,4.13,42,1541059158.55,725199822.55,5.53,1914294.69,Forged Proof,DeFi Protocol
 Rugpull,42,2.89,6,284680316.00,11614600.00,1.02,2115000.00,Admin Drain,DeFi Protocol
