@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-28T17:16:44Z",
+  "generated_at": "2026-12-29T15:28:11Z",
   "sources": {
     "hacks": "https://api.llama.fi/hacks",
     "protocols": "https://api.llama.fi/protocols"
   },
-  "protocols_listed_by_source": 9370,
+  "protocols_listed_by_source": 9392,
   "hacks": {
     "source_url": "https://api.llama.fi/hacks",
-    "records": 1453,
+    "records": 1470,
     "first_date": "2011-06-19",
-    "last_date": "2026-12-27",
+    "last_date": "2026-12-28",
     "years": 16,
-    "with_amount": 1374,
-    "total_losses_usd": 27860347250.47,
-    "median_loss_usd": 820500.0,
-    "returned_funds_records": 31,
-    "returned_funds_usd": 8731579670.98,
-    "bridge_hacks": 114,
-    "bridge_losses_usd": 3733660012.55,
+    "with_amount": 1387,
+    "total_losses_usd": 27863045701.16,
+    "median_loss_usd": 800000.0,
+    "returned_funds_records": 32,
+    "returned_funds_usd": 8731600798.98,
+    "bridge_hacks": 117,
+    "bridge_losses_usd": 3734818654.55,
     "last_2y": {
-      "since": "2024-12-28",
-      "records": 594,
-      "losses_usd": 11753525020.47
+      "since": "2024-12-29",
+      "records": 610,
+      "losses_usd": 11755153471.16
     },
-    "unclassified": 18,
-    "unknown_technique": 18,
-    "missing_chain": 27,
+    "unclassified": 25,
+    "unknown_technique": 25,
+    "missing_chain": 28,
     "linking": {
-      "direct_in_scope_hacks": 221,
-      "direct_out_of_scope_hacks": 444,
+      "direct_in_scope_hacks": 216,
+      "direct_out_of_scope_hacks": 459,
       "family_only_hacks": 37,
-      "unlinked_hacks": 751,
-      "scored_protocols_with_direct_hacks": 154,
+      "unlinked_hacks": 758,
+      "scored_protocols_with_direct_hacks": 153,
       "scored_protocols_with_family_only_hacks": 113,
-      "scored_protocols_with_any_hack_link": 267
+      "scored_protocols_with_any_hack_link": 266
     }
   },
   "risk": {
     "model_version": "1.0",
     "min_tvl_usd": 500000.0,
-    "protocols_scored": 1349,
-    "total_tvl_usd": 376473942930.08,
+    "protocols_scored": 1347,
+    "total_tvl_usd": 377120007806.4,
     "score": {
-      "min": 9.0,
+      "min": 9.1,
       "median": 33.9,
       "mean": 33.83,
       "p90": 45.2,
-      "p99": 58.2,
-      "max": 70.5
+      "p99": 58.3,
+      "max": 70.6
     },
     "bands": [
       {
@@ -55,28 +55,28 @@
         "min_score_inclusive": 0.0,
         "max_score_exclusive": 20.0,
         "protocols": 77,
-        "share_pct": 5.71
+        "share_pct": 5.72
       },
       {
         "band": "Moderate",
         "min_score_inclusive": 20.0,
         "max_score_exclusive": 32.0,
-        "protocols": 502,
-        "share_pct": 37.21
+        "protocols": 500,
+        "share_pct": 37.12
       },
       {
         "band": "Elevated",
         "min_score_inclusive": 32.0,
         "max_score_exclusive": 44.0,
-        "protocols": 595,
-        "share_pct": 44.11
+        "protocols": 599,
+        "share_pct": 44.47
       },
       {
         "band": "High",
         "min_score_inclusive": 44.0,
         "max_score_exclusive": 56.0,
-        "protocols": 153,
-        "share_pct": 11.34
+        "protocols": 149,
+        "share_pct": 11.06
       },
       {
         "band": "Very High",
@@ -96,35 +96,35 @@
       "value": 9.0
     },
     "pillar_means": {
-      "history_direct": 1.49,
+      "history_direct": 1.47,
       "history_family": 0.52,
       "category": 11.31,
-      "audits": 11.05,
-      "maturity": 5.1,
+      "audits": 11.07,
+      "maturity": 5.09,
       "complexity": 1.77,
-      "value": 2.59
+      "value": 2.6
     },
     "vector_total_points": {
-      "Access Control": 7397.5,
-      "Protocol Logic": 7891.6,
-      "Token & Share Accounting": 6500.8,
-      "Key Compromise": 3965.4,
-      "Oracle Manipulation": 7599.7,
-      "Frontend & Infrastructure": 2558.4,
-      "Input Validation": 3265.4,
-      "Reentrancy": 2454.7,
-      "Social Engineering": 1233.5,
-      "Bridge & Cross-Chain": 1393.7,
-      "Rugpull": 466.9,
-      "Governance": 517.1,
-      "Market Manipulation": 387.8
+      "Access Control": 7507.9,
+      "Protocol Logic": 7779.1,
+      "Token & Share Accounting": 6584.9,
+      "Key Compromise": 4025.5,
+      "Oracle Manipulation": 7521.6,
+      "Frontend & Infrastructure": 2489.9,
+      "Input Validation": 3261.3,
+      "Reentrancy": 2410.7,
+      "Social Engineering": 1216.6,
+      "Bridge & Cross-Chain": 1387.3,
+      "Rugpull": 463.3,
+      "Governance": 542.3,
+      "Market Manipulation": 372.2
     },
     "reference": {
-      "global_freq_rate": 0.118013,
-      "global_loss_rate": 0.027934,
-      "direct_links": 665,
+      "global_freq_rate": 0.116592,
+      "global_loss_rate": 0.027853,
+      "direct_links": 675,
       "family_only_links": 37,
-      "unlinked_links": 751
+      "unlinked_links": 758
     }
   },
   "model_constants": {

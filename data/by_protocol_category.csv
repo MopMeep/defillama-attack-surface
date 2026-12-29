@@ -1,10 +1,10 @@
 category,protocols_in_scope,protocols_with_direct_hacks,hacks_all,hacks_last_2y,losses_usd,losses_last_2y_usd,distinct_vectors,top_classification
-Dexs,273,29,45,20,536026618.17,393402291.17,12,Protocol Logic
-Lending,132,26,34,24,385741676.53,189755676.53,9,Oracle Manipulation
-CEX,66,19,28,10,9385809828.00,8474700000.00,6,Key Compromise
+Dexs,274,30,45,21,536421618.17,393797291.17,12,Protocol Logic
+Lending,132,25,32,24,357091676.53,189755676.53,8,Oracle Manipulation
+CEX,65,19,28,10,9385809828.00,8474700000.00,6,Key Compromise
 Yield,94,11,15,7,110126127.00,9840935.00,8,Oracle Manipulation
 Yield Aggregator,38,8,13,3,284192842.00,5900000.00,7,Access Control
-Bridge,71,7,10,4,559430000.00,16300000.00,4,Input Validation
+Bridge,70,7,10,4,559430000.00,16300000.00,4,Input Validation
 Derivatives,52,8,10,7,87643403.00,78047403.00,8,Market Manipulation
 Liquidity Manager,14,4,7,2,48207100.00,2507100.00,3,Oracle Manipulation
 Cross Chain Bridge,10,3,5,5,6660993.00,6660993.00,4,Bridge & Cross-Chain
@@ -12,11 +12,10 @@ CDP,37,2,4,3,28840000.00,22340000.00,4,Access Control
 Liquid Staking,118,3,4,2,9210000.00,410000.00,4,Access Control
 Onchain Capital Allocator,46,4,4,3,7589840.00,4579840.00,3,Access Control
 Canonical Bridge,49,2,3,1,637700000.00,1700000.00,3,Access Control
-Leveraged Farming,7,1,3,0,11780000.00,0,3,Access Control
 Launchpad,16,2,3,3,7563000.00,7563000.00,3,Access Control
 Prediction Market,12,2,3,3,6100000.00,6100000.00,1,Frontend & Infrastructure
 Options,4,1,3,2,2908537.00,2880000.00,3,Key Compromise
-Indexes,9,2,3,3,384472.67,384472.67,3,Frontend & Infrastructure
+Indexes,10,2,3,3,384472.67,384472.67,3,Frontend & Infrastructure
 Token Locker,7,2,2,1,15886000.00,86000.00,2,Input Validation
 Payments,7,1,2,1,9650000.00,950000.00,2,Input Validation
 DEX Aggregator,1,1,2,1,5723000.00,5000000.00,2,Access Control
@@ -46,11 +45,12 @@ Collateral Markets,1,0,0,0,0,0,0,
 Crypto Card Issuer,3,0,0,0,0,0,0,
 Decentralized AI,2,0,0,0,0,0,0,
 DOR,1,0,0,0,0,0,0,
-Farm,17,0,0,0,0,0,0,
+Farm,16,0,0,0,0,0,0,
 Gamified Mining,1,0,0,0,0,0,0,
 Governance Incentives,3,0,0,0,0,0,0,
 Insurance,6,0,0,0,0,0,0,
 Interest Rate Derivatives,1,0,0,0,0,0,0,
+Leveraged Farming,6,0,0,0,0,0,0,
 Liquidations,1,0,0,0,0,0,0,
 Luck Games,2,0,0,0,0,0,0,
 NFT Marketplace,3,0,0,0,0,0,0,
