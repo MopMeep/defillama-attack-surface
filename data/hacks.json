@@ -1,5 +1,37 @@
 [
   {
+    "date": 1798588800,
+    "name": "Bittensor",
+    "classification": "Input Validation",
+    "technique": "Signature Verification Flaw",
+    "amount": 12360000,
+    "chain": [
+      "Bittensor"
+    ],
+    "bridgeHack": false,
+    "targetType": "Chain",
+    "source": "",
+    "returnedFunds": null,
+    "defillamaId": "chain#bittensor",
+    "language": null,
+    "description": "An attacker gained unauthorized control of multiple Bittensor accounts through the network's post-quantum key migration mechanism. Preliminary findings from the project's co-founder pointed to a vulnerability in the upstream RISC Zero dependency. The attacker transferred TAO to other networks and sold the bridged assets for ETH. Bittensor halted block production, patched the vulnerability and announced plans to compensate affected users in TAO."
+  },
+  {
+    "date": 1798588800,
+    "name": "Pumper Launchpad",
+    "classification": "Frontend & Infrastructure",
+    "technique": "Key Leaked via Infrastructure",
+    "amount": null,
+    "chain": [],
+    "bridgeHack": false,
+    "targetType": "DeFi Protocol",
+    "source": "",
+    "returnedFunds": null,
+    "defillamaId": "9108",
+    "language": null,
+    "description": "An attacker compromised Pumper's server and gained access to platform-generated wallets, resulting in the theft of user funds. The team advised users to treat all platform-generated wallets, Telegram bot wallets and imported private keys as compromised. Pumper permanently disabled email and social authentication and announced plans to reimburse affected users in full."
+  },
+  {
     "date": 1798502400,
     "name": "Brasil Bitcoin",
     "classification": null,
@@ -39,6 +71,41 @@
     "defillamaId": "4496",
     "language": null,
     "description": "Ebisu's Bay's TradeShip contract validated server-signed trade authorizations without verifying that the transaction sender matched the designated buyer. An attacker exploited this omission to execute 46 unauthorized purchases and 11 direct trades using existing marketplace approvals, taking tokens and 191 NFTs from 41 wallets. The team suspended affected contract permissions, upgraded TradeShip to enforce caller verification and recovered 154 NFTs from the attacker's wallet."
+  },
+  {
+    "date": 1798416000,
+    "name": "Nexion (LP Rewards)",
+    "classification": "Protocol Logic",
+    "technique": "Unknown",
+    "amount": 840,
+    "chain": [
+      "PulseChain"
+    ],
+    "bridgeHack": false,
+    "targetType": "DeFi Protocol",
+    "source": "",
+    "returnedFunds": null,
+    "defillamaId": null,
+    "language": null,
+    "description": "An attacker used a flashloan to exploit a vulnerability in Nexion's LP rewards contract and drained its unclaimed rewards in a single transaction. Users retained custody of their underlying liquidity positions. Due to the existing contracts being non-upgradeable, the team announced plans to deploy replacement contracts and migrate the NEON token through a tax-free 1:1 exchange."
+  },
+  {
+    "date": 1798416000,
+    "name": "Parallel Lending",
+    "classification": "Protocol Logic",
+    "technique": "Withdrawal Logic Flaw",
+    "amount": 10679,
+    "chain": [
+      "Ethereum"
+    ],
+    "bridgeHack": false,
+    "targetType": "NFTfi",
+    "source": "",
+    "returnedFunds": null,
+    "defillamaId": "3448",
+    "parentProtocolId": "parent#parax",
+    "language": "Solidity",
+    "description": "An attacker exploited a collateral accounting flaw in Parallel Finance's BAKC/APE staking integration. The protocol allowed staked APE to be withdrawn through a separate account without revalidating the original borrower's health factor. The attacker repeatedly reused the same 848 APE as collateral across 528 borrowing positions, leaving outstanding debt without backing and draining the pool's remaining USDT liquidity."
   },
   {
     "date": 1798416000,
@@ -284,6 +351,26 @@
     "defillamaId": null,
     "language": "Solidity",
     "description": "A vulnerability in Sifi's WarpLink contract allowed attackers to overwrite internal memory through an insufficiently validated caller-supplied amountOffset parameter. According to SlowMist, the attackers manipulated the payer and amount values stored in TransientState, enabling unauthorized ERC-20 transfers from wallets with existing token approvals. The exploit affected multiple networks."
+  },
+  {
+    "date": 1798156800,
+    "name": "Tizi",
+    "classification": "Access Control",
+    "technique": "Proxy Upgrade Hijack",
+    "amount": 224894,
+    "chain": [
+      "Base",
+      "Ethereum",
+      "Sei",
+      "Plume"
+    ],
+    "bridgeHack": false,
+    "targetType": "DeFi Protocol",
+    "source": "",
+    "returnedFunds": null,
+    "defillamaId": "7787",
+    "language": null,
+    "description": "Tizi's privileged owner address was used to replace contract implementations and withdraw USDC across four networks. The proceeds were subsequently consolidated on Ethereum in DAI and ETH. An on-chain message attributed to the Tizi team offered a 20% bounty for the return of the remaining funds. Whether the owner key was compromised or privileged access was intentionally misused remains unconfirmed."
   },
   {
     "date": 1798156800,
