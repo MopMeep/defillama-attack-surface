@@ -1,407 +1,409 @@
 hack_date,hack_name,classification,technique,amount_usd,target_type,link_type,counted_as,via_protocol_slug,protocol_name,protocol_slug,protocol_category,protocol_tvl_usd
-2026-12-28,Save,,,10000,DeFi Protocol,direct_id,family,save,Save SOL,save-sol,Liquid Staking,3855735.74
-2026-12-28,Save,,,10000,DeFi Protocol,direct_id,direct,save,Save,save,Lending,49144416.34
-2026-12-26,Curve DEX,,,55000,DeFi Protocol,direct_id,family,curve-dex,Curve Stellar,curve-stellar,Dexs,1499019.29
-2026-12-26,Curve DEX,,,55000,DeFi Protocol,direct_id,family,curve-dex,Curve LlamaLend V2,curve-llamalend-v2,Lending,22418726.06
-2026-12-26,Curve DEX,,,55000,DeFi Protocol,direct_id,family,curve-dex,Curve LlamaLend,curve-llamalend,Lending,82746420.27
-2026-12-26,Curve DEX,,,55000,DeFi Protocol,direct_id,direct,curve-dex,Curve DEX,curve-dex,Dexs,872658158.32
-2026-12-26,Curve DEX,,,55000,DeFi Protocol,direct_id,family,curve-dex,crvUSD,crvusd,CDP,33609887.39
-2026-12-24,Wombat Exchange,,,8600,Liquidity Pool,direct_id,direct,wombat-exchange,Wombat Exchange,wombat-exchange,Dexs,935423.32
-2026-12-24,O2 Exchange,,,497000,DeFi Protocol,direct_id,direct,o2-exchange,O2 Exchange,o2-exchange,Dexs,2289206.18
-2026-12-22,Symbiosis,,,124993,DeFi Protocol,direct_id,direct,symbiosis,Symbiosis,symbiosis,Cross Chain Bridge,6992130.57
-2026-12-21,SynFutures V3,,,610000,DeFi Protocol,direct_id,direct,synfutures-v3,SynFutures V3,synfutures-v3,Derivatives,1500642.71
-2026-12-19,GLIF,Frontend & Infrastructure,Frontend Compromise,,DeFi Protocol,direct_id,direct,glif,GLIF,glif,Liquid Staking,12002779.93
-2026-12-19,EVAA Protocol,,,1171793,DeFi Protocol,direct_id,direct,evaa-protocol,EVAA Protocol,evaa-protocol,Lending,3710093.17
-2026-12-18,TokenWorks,Access Control,Arbitrary External Call,,DeFi Protocol,direct_id,direct,tokenworks,TokenWorks,tokenworks,NFT Automated Strategies,1749000.95
-2026-12-17,Flex,Input Validation,Missing Input Validation,1180.53,DeFi Protocol,direct_id,direct,flex,Flex,flex,Lending,13753195.03
-2026-12-17,Drift Trade,Protocol Logic,Withdrawal Logic Flaw,540096,DeFi Protocol,direct_id,family,drift-trade,Drift Staked SOL,drift-staked-sol,Liquid Staking,81457045.42
-2026-12-15,PoolTogether V3,Access Control,Improper Access Control,157000,DeFi Protocol,direct_id,family,pooltogether-v3,PoolTogether V5,pooltogether-v5,Yield Lottery,879609.19
-2026-12-15,PoolTogether V3,Access Control,Improper Access Control,157000,DeFi Protocol,direct_id,family,pooltogether-v3,PoolTogether V4,pooltogether-v4,Yield Lottery,708957.69
-2026-12-15,PoolTogether V3,Access Control,Improper Access Control,157000,DeFi Protocol,direct_id,direct,pooltogether-v3,PoolTogether V3,pooltogether-v3,Yield Lottery,1194985.98
-2026-12-11,Hylo Protocol,Oracle Manipulation,Spot Price Manipulation,5190000,DeFi Protocol,direct_id,direct,hylo-protocol,Hylo Protocol,hylo-protocol,Dual-Token Stablecoin,14047236.12
-2026-12-11,Hylo Protocol,Oracle Manipulation,Spot Price Manipulation,5190000,DeFi Protocol,direct_id,family,hylo-protocol,Hylo LSTs,hylo-lsts,Liquid Staking,7634508.54
-2026-12-08,Astroport,Oracle Manipulation,Spot Price Manipulation,6850,DeFi Protocol,direct_id,direct,astroport,Astroport,astroport,Dexs,1075747.56
-2026-12-06,Hegic,Key Compromise,Private Key Compromised,1880000,DeFi Protocol,direct_id,direct,hegic,Hegic,hegic,Options,583309.27
-2026-12-06,Aquarius Stellar,Input Validation,Missing Input Validation,119600,DeFi Protocol,direct_id,direct,aquarius-stellar,Aquarius Stellar,aquarius-stellar,Dexs,33906711.82
-2026-12-05,TokenWorks,Access Control,Arbitrary External Call,,DeFi Protocol,direct_id,direct,tokenworks,TokenWorks,tokenworks,NFT Automated Strategies,1749000.95
-2026-12-04,Moola Market,,,,DeFi Protocol,direct_id,direct,moola-market,Moola Market,moola-market,Lending,648738.11
-2026-12-03,Hydration Lending,Access Control,Caller Impersonation,2230000,DeFi Protocol,direct_id,direct,hydration-lending,Hydration Lending,hydration-lending,Lending,13656925.28
-2026-12-02,ICPSwap,Protocol Logic,Swap Logic Flaw,11700,DeFi Protocol,direct_id,direct,icpswap,ICPSwap,icpswap,Dexs,1800731.17
-2026-11-27,DiversiFi,Frontend & Infrastructure,Supply Chain Attack,353000,DeFi Protocol,direct_id,direct,diversifi,DiversiFi,diversifi,Indexes,730431.08
-2026-11-26,Superfluid,Social Engineering,Impersonation Scam,950000,DeFi Protocol,direct_id,direct,superfluid,Superfluid,superfluid,Payments,3956152.50
-2026-11-24,Biswap V3,Token & Share Accounting,Incorrect Share Accounting,51000,DeFi Protocol,direct_id,family,biswap-v3,Biswap V2,biswap-v2,Dexs,3989667.25
-2026-11-21,Chainflip AMM,Frontend & Infrastructure,Key Leaked via Infrastructure,12600000,DeFi Protocol,direct_id,direct,chainflip-amm,Chainflip AMM,chainflip-amm,Dexs,2731186.39
-2026-11-18,RNT Lend,Key Compromise,Private Key Compromised,954703,DeFi Protocol,direct_id,direct,rnt-lend,RNT Lend,rnt-lend,Lending,20700827.56
-2026-11-18,Peapods Finance,Key Compromise,Deployer Key Compromised,,DeFi Protocol,direct_id,direct,peapods-finance,Peapods Finance,peapods-finance,Yield,865877.72
-2026-11-18,K3 Capital,Input Validation,Missing Input Validation,3428800,DeFi Protocol,direct_id,direct,k3-capital,K3 Capital,k3-capital,Risk Curators,89660789.44
-2026-11-17,Hegic,Oracle Manipulation,Oracle Misconfiguration,1000000,DeFi Protocol,direct_id,direct,hegic,Hegic,hegic,Options,583309.27
-2026-11-16,MORE Markets,Protocol Logic,Unknown,308000,DeFi Protocol,direct_id,family,more-markets,MORE Vaults,more-vaults,Onchain Capital Allocator,809755.61
-2026-11-16,MORE Markets,Protocol Logic,Unknown,308000,DeFi Protocol,direct_id,direct,more-markets,MORE Markets,more-markets,Lending,3236839.03
-2026-11-14,Kava Lend,Token & Share Accounting,Arithmetic Error,3700000,DeFi Protocol,direct_id,direct,kava-lend,Kava Lend,kava-lend,Lending,4253000.32
-2026-11-11,Rujira AMM Strategies,Protocol Logic,Swap Logic Flaw,200000,DeFi Protocol,direct_id,family,rujira-amm-strategies,Rujira Staking,rujira-staking,Farm,3226201.85
-2026-11-11,Rujira AMM Strategies,Protocol Logic,Swap Logic Flaw,200000,DeFi Protocol,direct_id,family,rujira-amm-strategies,Rujira Money Market,rujira-money-market,Lending,1013072.40
-2026-11-11,Rujira AMM Strategies,Protocol Logic,Swap Logic Flaw,200000,DeFi Protocol,direct_id,direct,rujira-amm-strategies,Rujira AMM Strategies,rujira-amm-strategies,Yield,1266984.02
-2026-11-10,Arcus Perps,Protocol Logic,Withdrawal Logic Flaw,2234391,DeFi Protocol,direct_id,direct,arcus-perps,Arcus Perps,arcus-perps,Derivatives,47056098.47
-2026-11-10,Across,Frontend & Infrastructure,DNS Hijack,,DeFi Protocol,direct_id,direct,across,Across,across,Cross Chain Bridge,6106628.52
-2026-11-05,Loopscale Lending,Protocol Logic,Unknown,,DeFi Protocol,direct_id,direct,loopscale-lending,Loopscale Lending,loopscale-lending,Lending,42732613.48
-2026-11-05,Loopscale Lending,Protocol Logic,Unknown,,DeFi Protocol,direct_id,family,loopscale-lending,Loopscale Curation,loopscale-curation,Risk Curators,4843768.52
-2026-11-01,Sovryn Dex,Protocol Logic,Unknown,538749,DeFi Protocol,direct_id,family,sovryn-dex,Sovryn Zero,sovryn-zero,CDP,11779311.40
-2026-11-01,Sovryn Dex,Protocol Logic,Unknown,538749,DeFi Protocol,direct_id,direct,sovryn-dex,Sovryn Dex,sovryn-dex,Dexs,3883002.75
-2026-10-31,Troves,Access Control,Improper Access Control,666935,DeFi Protocol,direct_id,direct,troves,Troves,troves,Yield,3873364.81
-2026-10-31,Sovryn Lend,Protocol Logic,Unknown,914000,DeFi Protocol,direct_id,family,sovryn-lend,Sovryn Zero,sovryn-zero,CDP,11779311.40
-2026-10-31,Sovryn Lend,Protocol Logic,Unknown,914000,DeFi Protocol,direct_id,family,sovryn-lend,Sovryn Dex,sovryn-dex,Dexs,3883002.75
-2026-10-31,b14g,Protocol Logic,Unknown,,DeFi Protocol,direct_id,direct,b14g,b14g,b14g,Restaking,87665341.51
-2026-10-29,Polymarket International,Frontend & Infrastructure,Supply Chain Attack,2700000,Prediction Market,direct_id,family,polymarket-international,Polymarket Perps,polymarket-perps,Derivatives,69808018.53
-2026-10-29,Polymarket International,Frontend & Infrastructure,Supply Chain Attack,2700000,Prediction Market,direct_id,direct,polymarket-international,Polymarket International,polymarket-international,Prediction Market,310126315.48
-2026-10-29,Binance CEX,Frontend & Infrastructure,Key Leaked via Infrastructure,6360000000,CEX,direct_id,direct,binance-cex,Binance CEX,binance-cex,CEX,101304288326.63
-2026-10-27,Predict Fun,Frontend & Infrastructure,Frontend Compromise,400000,Prediction Market,direct_id,direct,predict-fun,Predict Fun,predict-fun,Prediction Market,8065891.98
-2026-10-21,Swell,Key Compromise,Hot Wallet Key Compromised,,DeFi Protocol,family_name,family,,Swell Liquid Staking,swell-liquid-staking,Liquid Staking,16433712.74
-2026-10-21,Swell,Key Compromise,Hot Wallet Key Compromised,,DeFi Protocol,family_name,family,,Swell Liquid Restaking,swell-liquid-restaking,Liquid Restaking,17875192.49
-2026-10-21,Swell,Key Compromise,Hot Wallet Key Compromised,,DeFi Protocol,family_name,family,,Swell L2 Farm,swell-l2-farm,Farm,1189884.72
-2026-10-21,CoinDCX,Key Compromise,Hot Wallet Key Compromised,16000000,CEX,direct_id,direct,coindcx,CoinDCX,coindcx,CEX,133117295.83
-2026-10-14,UNCX Network V2,Token & Share Accounting,Incorrect Share Accounting,86000,DeFi Protocol,direct_id,family,uncx-network-v2,UNCX Network V4,uncx-network-v4,Token Locker,3094601.84
-2026-10-14,UNCX Network V2,Token & Share Accounting,Incorrect Share Accounting,86000,DeFi Protocol,direct_id,family,uncx-network-v2,UNCX Network V3,uncx-network-v3,Token Locker,16290620.08
-2026-10-14,UNCX Network V2,Token & Share Accounting,Incorrect Share Accounting,86000,DeFi Protocol,direct_id,direct,uncx-network-v2,UNCX Network V2,uncx-network-v2,Token Locker,94979216.54
-2026-10-10,Papertrade,Oracle Manipulation,Spot Price Manipulation,1280000,DeFi Protocol,direct_id,direct,papertrade,Papertrade,papertrade,Derivatives,18726251.07
-2026-10-06,Set Protocol,Token & Share Accounting,Rounding Error,21872.67,DeFi Protocol,direct_id,direct,set-protocol,Set Protocol,set-protocol,Indexes,8313040.64
-2026-10-01,NEAR Intents,Bridge & Cross-Chain,Bridge Logic Flaw,3800000,DeFi Protocol,direct_id,direct,near-intents,NEAR Intents,near-intents,Bridge,165074563.47
-2026-10-01,NEAR Intents,Bridge & Cross-Chain,Bridge Logic Flaw,3800000,DeFi Protocol,direct_id,family,near-intents,NEAR Bridge,near-bridge,Canonical Bridge,93523977.47
-2026-09-24,Bitget,Key Compromise,Hot Wallet Key Compromised,387000000,CEX,direct_id,direct,bitget,Bitget,bitget,CEX,4625283782.26
-2026-09-22,Astroport,Governance,Malicious Proposal,4900000,DeFi Protocol,direct_id,direct,astroport,Astroport,astroport,Dexs,1075747.56
-2026-09-12,Chainflip AMM,Bridge & Cross-Chain,Bridge Logic Flaw,736442.17,DeFi Protocol,direct_id,direct,chainflip-amm,Chainflip AMM,chainflip-amm,Dexs,2731186.39
-2026-09-11,ether.fi Liquid,Access Control,Arbitrary External Call,43260,DeFi Protocol,direct_id,family,ether.fi-liquid,EtherFi Cash Liquid,etherfi-cash-liquid,Crypto Card Issuer,270227908.03
-2026-09-11,ether.fi Liquid,Access Control,Arbitrary External Call,43260,DeFi Protocol,direct_id,family,ether.fi-liquid,EtherFi Borrowing Market,etherfi-borrowing-market,Lending,337951004.52
-2026-09-11,ether.fi Liquid,Access Control,Arbitrary External Call,43260,DeFi Protocol,direct_id,family,ether.fi-liquid,ether.fi Stake,ether.fi-stake,Liquid Staking,3264335856.44
-2026-09-11,ether.fi Liquid,Access Control,Arbitrary External Call,43260,DeFi Protocol,direct_id,direct,ether.fi-liquid,ether.fi Liquid,ether.fi-liquid,Onchain Capital Allocator,253898267.88
-2026-09-10,Symbiosis,Bridge & Cross-Chain,Unbacked Cross-Chain Mint,336000,DeFi Protocol,direct_id,direct,symbiosis,Symbiosis,symbiosis,Cross Chain Bridge,6992130.57
-2026-09-09,Balancer V1,Protocol Logic,Swap Logic Flaw,250000,DeFi Protocol,direct_id,family,balancer-v1,Balancer V3,balancer-v3,Dexs,2617011.24
-2026-09-09,Balancer V1,Protocol Logic,Swap Logic Flaw,250000,DeFi Protocol,direct_id,family,balancer-v1,Balancer V2,balancer-v2,Dexs,12655221.02
-2026-09-09,Balancer V1,Protocol Logic,Swap Logic Flaw,250000,DeFi Protocol,direct_id,direct,balancer-v1,Balancer V1,balancer-v1,Dexs,3584286.82
-2026-08-31,Ankr,Token & Share Accounting,Unbacked Mint,410000,DeFi Protocol,direct_id,direct,ankr,Ankr,ankr,Liquid Staking,15145415.48
-2026-08-30,Tectonic,Token & Share Accounting,Donation Attack,124470000,DeFi Protocol,direct_id,direct,tectonic,Tectonic,tectonic,Lending,6146792.69
-2026-08-30,Balancer V1,Token & Share Accounting,Rounding Error,234000,DeFi Protocol,direct_id,family,balancer-v1,Balancer V3,balancer-v3,Dexs,2617011.24
-2026-08-30,Balancer V1,Token & Share Accounting,Rounding Error,234000,DeFi Protocol,direct_id,family,balancer-v1,Balancer V2,balancer-v2,Dexs,12655221.02
-2026-08-30,Balancer V1,Token & Share Accounting,Rounding Error,234000,DeFi Protocol,direct_id,direct,balancer-v1,Balancer V1,balancer-v1,Dexs,3584286.82
-2026-08-27,Moonwell Lending,Oracle Manipulation,Spot Price Manipulation,8700000,DeFi Protocol,direct_id,family,moonwell-lending,Moonwell Vaults,moonwell-vaults,Onchain Capital Allocator,6479284.38
-2026-08-27,Moonwell Lending,Oracle Manipulation,Spot Price Manipulation,8700000,DeFi Protocol,direct_id,direct,moonwell-lending,Moonwell Lending,moonwell-lending,Lending,4276884.14
-2026-08-23,TermFinance Vaults,Governance,Malicious Proposal,8500000,DeFi Protocol,direct_id,direct,termfinance-vaults,TermFinance Vaults,termfinance-vaults,Yield,1742819.80
-2026-08-23,Surf Lending,Key Compromise,Private Key Compromised,0,DeFi Protocol,direct_id,direct,surf-lending,Surf Lending,surf-lending,Lending,2358149.52
-2026-08-23,Arrakis V1,Oracle Manipulation,Spot Price Manipulation,7100,DeFi Protocol,direct_id,direct,arrakis-v1,Arrakis V1,arrakis-v1,Liquidity Manager,1115746.59
-2026-08-23,Arrakis V1,Oracle Manipulation,Spot Price Manipulation,7100,DeFi Protocol,direct_id,family,arrakis-v1,Arrakis Modular,arrakis-modular,Liquidity Manager,51105752.97
-2026-08-18,Maya Protocol,Protocol Logic,Withdrawal Logic Flaw,1700000,DeFi Protocol,direct_id,direct,maya-protocol,Maya Protocol,maya-protocol,Cross Chain Bridge,9492452.51
-2026-08-03,RISEx,Access Control,Improper Access Control,673012,Chain,direct_id,direct,risex,RISEx,risex,Derivatives,18785460.32
-2026-07-30,Set Protocol,Reentrancy,Reentrancy,9600,DeFi Protocol,direct_id,direct,set-protocol,Set Protocol,set-protocol,Indexes,8313040.64
-2026-07-26,WEMIX.FI Lend,Access Control,Improper Access Control,737000,DeFi Protocol,direct_id,family,wemix.fi-lend,WEMIX.FI Staking,wemix.fi-staking,Staking Pool,11827057.54
-2026-07-26,WEMIX.FI Lend,Access Control,Improper Access Control,737000,DeFi Protocol,direct_id,family,wemix.fi-lend,WEMIX Full Range Deposit,wemix-full-range-deposit,Dexs,813298.74
-2026-07-26,WEMIX.FI Lend,Access Control,Improper Access Control,737000,DeFi Protocol,direct_id,family,wemix.fi-lend,WEMIX Concentrated Range Deposit,wemix-concentrated-range-deposit,Dexs,1428649.41
-2026-07-17,Across,Bridge & Cross-Chain,Spoofed Event Log,4500000,DeFi Protocol,direct_id,direct,across,Across,across,Cross Chain Bridge,6106628.52
-2026-07-15,Ostium,Key Compromise,Private Key Compromised,23750000,DeFi Protocol,direct_id,direct,ostium,Ostium,ostium,Derivatives,1477467.54
-2026-07-05,Lazy Summer Protocol,Token & Share Accounting,Donation Attack,6040000,DeFi Protocol,direct_id,family,lazy-summer-protocol,Summer.fi Pro,summer.fi-pro,CDP Manager,6229944.11
-2026-06-25,Polymarket International,Frontend & Infrastructure,Frontend Compromise,3000000,DeFi Protocol,direct_id,family,polymarket-international,Polymarket Perps,polymarket-perps,Derivatives,69808018.53
-2026-06-25,Polymarket International,Frontend & Infrastructure,Frontend Compromise,3000000,DeFi Protocol,direct_id,direct,polymarket-international,Polymarket International,polymarket-international,Prediction Market,310126315.48
-2026-06-21,Taiko Bridge,Bridge & Cross-Chain,Forged Proof,1700000,Chain,direct_id,direct,taiko-bridge,Taiko Bridge,taiko-bridge,Canonical Bridge,1609179.34
-2026-06-10,Raydium AMM,Token & Share Accounting,Infinite Mint,1340000,DeFi Protocol,direct_id,direct,raydium-amm,Raydium AMM,raydium-amm,Dexs,697579098.95
-2026-06-10,Raydium AMM,Token & Share Accounting,Infinite Mint,1340000,DeFi Protocol,direct_id,family,raydium-amm,LaunchLab,launchlab,Launchpad,988441.26
-2026-05-31,Fluid Lending,Key Compromise,Private Key Compromised,215000,DeFi Protocol,direct_id,family,fluid-lending,Fluid Lite,fluid-lite,Yield Aggregator,132798218.18
-2026-05-31,Fluid Lending,Key Compromise,Private Key Compromised,215000,DeFi Protocol,direct_id,direct,fluid-lending,Fluid Lending,fluid-lending,Lending,605977398.99
-2026-05-31,Fluid Lending,Key Compromise,Private Key Compromised,215000,DeFi Protocol,direct_id,family,fluid-lending,Fluid DEX,fluid-dex,Dexs,162759866.31
-2026-05-30,Gravity Bridge,Key Compromise,Validator Key Compromised,5400000,DeFi Protocol,direct_id,direct,gravity-bridge,Gravity Bridge,gravity-bridge,Bridge,4157489.69
-2026-05-28,DxSale,Rugpull,Liquidity Rug,7300000,DeFi Protocol,direct_id,direct,dxsale,DxSale,dxsale,Launchpad,12140397.85
-2026-05-27,Stake DAO Yield,Key Compromise,Deployer Key Compromised,91000,DeFi Protocol,direct_id,direct,stake-dao-yield,Stake DAO Yield,stake-dao-yield,Yield,89928495.52
-2026-05-27,Stake DAO Yield,Key Compromise,Deployer Key Compromised,91000,DeFi Protocol,direct_id,family,stake-dao-yield,Crossworlds (by Stake DAO),crossworlds-(by-stake-dao),Risk Curators,2121288.27
-2026-05-22,Polymarket,Key Compromise,Private Key Compromised,700000,DeFi Protocol,family_name,family,,Polymarket Perps,polymarket-perps,Derivatives,69808018.53
-2026-05-22,Polymarket,Key Compromise,Private Key Compromised,700000,DeFi Protocol,family_name,family,,Polymarket International,polymarket-international,Prediction Market,310126315.48
-2026-05-15,THORChain DEX,Bridge & Cross-Chain,Bridge Logic Flaw,10700000,Chain,direct_id,direct,thorchain-dex,THORChain DEX,thorchain-dex,Dexs,49830247.24
-2026-05-11,Huma,Access Control,Improper Access Control,101400,DeFi Protocol,direct_id,direct,huma,Huma,huma,RWA,419258502.34
-2026-05-05,Ekubo,Access Control,Token Approval Abuse,1400000,DeFi Protocol,direct_id,direct,ekubo,Ekubo,ekubo,Dexs,22900888.64
-2026-04-29,Aftermath Perps,Protocol Logic,Withdrawal Logic Flaw,1140000,DeFi Protocol,direct_id,family,aftermath-perps,Aftermath afSUI,aftermath-afsui,Liquid Staking,958375.18
-2026-04-29,Aftermath Perps,Protocol Logic,Withdrawal Logic Flaw,1140000,DeFi Protocol,direct_id,family,aftermath-perps,Aftermath afLP,aftermath-aflp,Yield,4057967.15
-2026-04-26,Scallop Lend,Protocol Logic,Reward Logic Flaw,142000,DeFi Protocol,direct_id,direct,scallop-lend,Scallop Lend,scallop-lend,Lending,5209812.71
-2026-04-22,Kipseli,Input Validation,Missing Input Validation,72350,DeFi Protocol,direct_name,direct,kipseli,Kipseli,kipseli,Dexs,3620668.83
-2026-04-21,Volo Vault,Key Compromise,Private Key Compromised,3500000,DeFi Protocol,direct_id,family,volo-vault,Volo LST,volo-lst,Liquid Staking,12647437.49
-2026-04-21,Volo Vault,Key Compromise,Private Key Compromised,3500000,DeFi Protocol,direct_id,family,volo-vault,NAVI Lending,navi-lending,Lending,58139936.01
-2026-04-21,Volo Vault,Key Compromise,Private Key Compromised,3500000,DeFi Protocol,direct_id,family,volo-vault,NAVI Curator,navi-curator,Risk Curators,4303176.63
-2026-04-20,Juicebox V3,Input Validation,Missing Input Validation,52000,DeFi Protocol,direct_id,family,juicebox-v3,Juicebox V1,juicebox-v1,Launchpad,8432357.43
-2026-04-18,Kelp,Bridge & Cross-Chain,Cross-Chain Message Spoofing,293000000,DeFi Protocol,direct_id,family,kelp,Kernel,kernel,Restaking,803363.23
-2026-04-18,Kelp,Bridge & Cross-Chain,Cross-Chain Message Spoofing,293000000,DeFi Protocol,direct_id,direct,kelp,Kelp,kelp,Liquid Restaking,448057941.41
-2026-04-18,Kelp,Bridge & Cross-Chain,Cross-Chain Message Spoofing,293000000,DeFi Protocol,direct_id,family,kelp,Gain,gain,Onchain Capital Allocator,10908268.35
-2026-04-16,Rhea Lend,Oracle Manipulation,Spot Price Manipulation,18400000,DeFi Protocol,direct_id,family,rhea-lend,RHEA LST,rhea-lst,Liquid Staking,50858723.02
-2026-04-16,Rhea Lend,Oracle Manipulation,Spot Price Manipulation,18400000,DeFi Protocol,direct_id,direct,rhea-lend,Rhea Lend,rhea-lend,Lending,106833598.80
-2026-04-16,Rhea Lend,Oracle Manipulation,Spot Price Manipulation,18400000,DeFi Protocol,direct_id,family,rhea-lend,Rhea Dex,rhea-dex,Dexs,17050778.60
-2026-04-03,Silo V2,Oracle Manipulation,Oracle Misconfiguration,359000,DeFi Protocol,direct_id,family,silo-v2,Silo V3,silo-v3,Lending,689352.67
-2026-04-03,Silo V2,Oracle Manipulation,Oracle Misconfiguration,359000,DeFi Protocol,direct_id,direct,silo-v2,Silo V2,silo-v2,Lending,1493544.86
-2026-04-01,Drift Trade,Access Control,Proxy Upgrade Hijack,295000000,DeFi Protocol,direct_id,family,drift-trade,Drift Staked SOL,drift-staked-sol,Liquid Staking,81457045.42
-2026-03-28,GoonFi,Protocol Logic,Swap Logic Flaw,254000,DeFi Protocol,direct_id,direct,goonfi,GoonFi,goonfi,Dexs,3479831.28
-2026-03-21,Resolv USR,Frontend & Infrastructure,Key Leaked via Infrastructure,24500000,DeFi Protocol,direct_id,direct,resolv-usr,Resolv USR,resolv-usr,Basis Trading,5980403.94
-2026-03-15,Venus Core Pool,Token & Share Accounting,Donation Attack,3700000,DeFi Protocol,direct_id,family,venus-core-pool,Venus Isolated Pools,venus-isolated-pools,Lending,560123.49
-2026-03-15,Venus Core Pool,Token & Share Accounting,Donation Attack,3700000,DeFi Protocol,direct_id,family,venus-core-pool,Venus Flux,venus-flux,Lending,1073482.07
-2026-03-15,Venus Core Pool,Token & Share Accounting,Donation Attack,3700000,DeFi Protocol,direct_id,direct,venus-core-pool,Venus Core Pool,venus-core-pool,Lending,783615573.07
-2026-03-12,Stake DAO Yield,Access Control,Caller Impersonation,176000,DeFi Protocol,direct_id,direct,stake-dao-yield,Stake DAO Yield,stake-dao-yield,Yield,89928495.52
-2026-03-12,Stake DAO Yield,Access Control,Caller Impersonation,176000,DeFi Protocol,direct_id,family,stake-dao-yield,Crossworlds (by Stake DAO),crossworlds-(by-stake-dao),Risk Curators,2121288.27
-2026-03-12,Aave V3,Oracle Manipulation,Oracle Misconfiguration,862000,DeFi Protocol,direct_id,family,aave-v3,Aave V4,aave-v4,Lending,1019138905.64
-2026-03-12,Aave V3,Oracle Manipulation,Oracle Misconfiguration,862000,DeFi Protocol,direct_id,direct,aave-v3,Aave V3,aave-v3,Lending,13499771386.43
-2026-03-12,Aave V3,Oracle Manipulation,Oracle Misconfiguration,862000,DeFi Protocol,direct_id,family,aave-v3,Aave V2,aave-v2,Lending,74923989.60
-2026-03-12,Aave V3,Oracle Manipulation,Oracle Misconfiguration,862000,DeFi Protocol,direct_id,family,aave-v3,Aave V1,aave-v1,Lending,5607680.46
-2026-03-12,Aave V3,Oracle Manipulation,Oracle Misconfiguration,862000,DeFi Protocol,direct_id,family,aave-v3,Aave Horizon RWA,aave-horizon-rwa,Lending,211079270.60
-2026-03-11,BONK Fun,Frontend & Infrastructure,DNS Hijack,30000,ICO,family_name,family,,Bonk Staked SOL,bonk-staked-sol,Liquid Staking,4554720.75
-2026-03-09,Gondi V3,Access Control,Token Approval Abuse,230000,NFTfi,direct_id,direct,gondi-v3,Gondi V3,gondi-v3,NFT Lending,3345738.67
-2026-03-06,SolvBTC,Token & Share Accounting,Infinite Mint,2700000,DeFi Protocol,direct_id,family,solvbtc,SolvBTC LSTs,solvbtc-lsts,Restaked BTC,44321491.74
-2026-03-06,SolvBTC,Token & Share Accounting,Infinite Mint,2700000,DeFi Protocol,direct_id,direct,solvbtc,SolvBTC,solvbtc,Bridge,295166660.28
-2026-03-06,SolvBTC,Token & Share Accounting,Infinite Mint,2700000,DeFi Protocol,direct_id,family,solvbtc,Solv Strategies,solv-strategies,Onchain Capital Allocator,41070480.71
-2026-03-06,SolvBTC,Token & Share Accounting,Infinite Mint,2700000,DeFi Protocol,direct_id,family,solvbtc,Solv RWA,solv-rwa,RWA,6593969.01
-2026-03-06,SolvBTC,Token & Share Accounting,Infinite Mint,2700000,DeFi Protocol,direct_id,family,solvbtc,Solv Others,solv-others,Anchor BTC,989674.25
-2026-03-06,SolvBTC,Token & Share Accounting,Infinite Mint,2700000,DeFi Protocol,direct_id,family,solvbtc,Solv Basis Trading,solv-basis-trading,Basis Trading,128640377.00
-2026-03-02,Curve LlamaLend,Token & Share Accounting,Donation Attack,240000,DeFi Protocol,direct_id,family,curve-llamalend,Curve Stellar,curve-stellar,Dexs,1499019.29
-2026-03-02,Curve LlamaLend,Token & Share Accounting,Donation Attack,240000,DeFi Protocol,direct_id,family,curve-llamalend,Curve LlamaLend V2,curve-llamalend-v2,Lending,22418726.06
-2026-03-02,Curve LlamaLend,Token & Share Accounting,Donation Attack,240000,DeFi Protocol,direct_id,direct,curve-llamalend,Curve LlamaLend,curve-llamalend,Lending,82746420.27
-2026-03-02,Curve LlamaLend,Token & Share Accounting,Donation Attack,240000,DeFi Protocol,direct_id,family,curve-llamalend,Curve DEX,curve-dex,Dexs,872658158.32
-2026-03-02,Curve LlamaLend,Token & Share Accounting,Donation Attack,240000,DeFi Protocol,direct_id,family,curve-llamalend,crvUSD,crvusd,CDP,33609887.39
-2026-02-22,Blend Pools V2,Oracle Manipulation,Spot Price Manipulation,10970000,DeFi Protocol,direct_id,direct,blend-pools-v2,Blend Pools V2,blend-pools-v2,Lending,88755004.88
-2026-02-15,Moonwell Lending,Oracle Manipulation,Oracle Misconfiguration,1780000,DeFi Protocol,direct_id,family,moonwell-lending,Moonwell Vaults,moonwell-vaults,Onchain Capital Allocator,6479284.38
-2026-02-15,Moonwell Lending,Oracle Manipulation,Oracle Misconfiguration,1780000,DeFi Protocol,direct_id,direct,moonwell-lending,Moonwell Lending,moonwell-lending,Lending,4276884.14
-2026-01-29,Revert Lend,Protocol Logic,Staking Logic Flaw,50000,DeFi Protocol,direct_id,direct,revert-lend,Revert Lend,revert-lend,Lending,5119900.35
-2026-01-20,Makina,Oracle Manipulation,Spot Price Manipulation,4200000,DeFi Protocol,direct_id,direct,makina,Makina,makina,Onchain Capital Allocator,40062306.99
-2026-01-17,Meteora,Social Engineering,Impersonation Scam,1500000,DeFi Protocol,family_parent_id,family,,Meteora vaults,meteora-vaults,Yield Aggregator,33877927.56
-2026-01-17,Meteora,Social Engineering,Impersonation Scam,1500000,DeFi Protocol,family_parent_id,family,,Meteora DLMM Pro,meteora-dlmm-pro,Dexs,760072.26
-2026-01-17,Meteora,Social Engineering,Impersonation Scam,1500000,DeFi Protocol,family_parent_id,family,,Meteora DLMM,meteora-dlmm,Dexs,113089940.20
-2026-01-17,Meteora,Social Engineering,Impersonation Scam,1500000,DeFi Protocol,family_parent_id,family,,Meteora DAMM V2,meteora-damm-v2,Dexs,12453571.72
-2026-01-17,Meteora,Social Engineering,Impersonation Scam,1500000,DeFi Protocol,family_parent_id,family,,Meteora DAMM V1,meteora-damm-v1,Dexs,34260436.83
-2026-01-13,YO Protocol,Protocol Logic,Missing Slippage Check,3600000,DeFi Protocol,direct_name,direct,yo-protocol,YO Protocol,yo-protocol,Yield Aggregator,21287477.67
-2026-01-06,IPOR Fusion,Access Control,Arbitrary External Call,336580,DeFi Protocol,direct_id,direct,ipor-fusion,IPOR Fusion,ipor-fusion,Onchain Capital Allocator,51398563.98
-2025-12-18,Rari Capital,Access Control,Uninitialized Proxy,2000000,DeFi Protocol,direct_id,direct,rari-capital,Rari Capital,rari-capital,Yield Aggregator,769307.64
-2025-12-16,Yearn Finance,Token & Share Accounting,Donation Attack,300000,DeFi Protocol,direct_id,direct,yearn-finance,Yearn Finance,yearn-finance,Yield Aggregator,128720075.58
-2025-12-16,Yearn Finance,Token & Share Accounting,Donation Attack,300000,DeFi Protocol,direct_id,family,yearn-finance,Yearn Curating,yearn-curating,Risk Curators,22581457.46
-2025-12-12,Ribbon,Access Control,Improper Access Control,2700000,DeFi Protocol,direct_id,family,ribbon,Ribbon Earn,ribbon-earn,Options,754175.69
-2025-12-12,Ribbon,Access Control,Improper Access Control,2700000,DeFi Protocol,direct_id,direct,ribbon,Ribbon,ribbon,Options Vault,2648337.45
-2025-12-02,Goldfinch,Access Control,Token Approval Abuse,330000,DeFi Protocol,direct_id,direct,goldfinch,Goldfinch,goldfinch,Uncollateralized Lending,1070300.75
-2025-11-30,Yearn Ether,Token & Share Accounting,Incorrect Share Accounting,9000000,DeFi Protocol,direct_id,family,yearn-ether,Yearn Finance,yearn-finance,Yield Aggregator,128720075.58
-2025-11-30,Yearn Ether,Token & Share Accounting,Incorrect Share Accounting,9000000,DeFi Protocol,direct_id,family,yearn-ether,Yearn Curating,yearn-curating,Risk Curators,22581457.46
-2025-11-21,Aerodrome V1,Frontend & Infrastructure,DNS Hijack,700000,DeFi Protocol,direct_id,family,aerodrome-v1,Velodrome V3,velodrome-v3,Dexs,1998719.79
-2025-11-21,Aerodrome V1,Frontend & Infrastructure,DNS Hijack,700000,DeFi Protocol,direct_id,family,aerodrome-v1,Velodrome V2,velodrome-v2,Dexs,3641677.97
-2025-11-21,Aerodrome V1,Frontend & Infrastructure,DNS Hijack,700000,DeFi Protocol,direct_id,direct,aerodrome-v1,Aerodrome V1,aerodrome-v1,Dexs,41680578.58
-2025-11-21,Aerodrome V1,Frontend & Infrastructure,DNS Hijack,700000,DeFi Protocol,direct_id,family,aerodrome-v1,Aerodrome Slipstream,aerodrome-slipstream,Dexs,47075286.05
-2025-11-21,Aerodrome V1,Frontend & Infrastructure,DNS Hijack,700000,DeFi Protocol,direct_id,family,aerodrome-v1,Aerodrome Ignition,aerodrome-ignition,Launchpad,16984206.13
-2025-11-21,Aerodrome V1,Frontend & Infrastructure,DNS Hijack,700000,DeFi Protocol,direct_id,family,aerodrome-v1,Aero Slipstream,aero-slipstream,Dexs,132956791.48
-2025-11-21,Aerodrome V1,Frontend & Infrastructure,DNS Hijack,700000,DeFi Protocol,direct_id,family,aerodrome-v1,Aero Basic,aero-basic,Dexs,40448517.57
-2025-11-11,Polymarket,Social Engineering,Phishing,500000,DeFi Protocol,family_name,family,,Polymarket Perps,polymarket-perps,Derivatives,69808018.53
-2025-11-11,Polymarket,Social Engineering,Phishing,500000,DeFi Protocol,family_name,family,,Polymarket International,polymarket-international,Prediction Market,310126315.48
-2025-11-04,Moonwell Lending,Oracle Manipulation,Spot Price Manipulation,1000000,DeFi Protocol,direct_id,family,moonwell-lending,Moonwell Vaults,moonwell-vaults,Onchain Capital Allocator,6479284.38
-2025-11-04,Moonwell Lending,Oracle Manipulation,Spot Price Manipulation,1000000,DeFi Protocol,direct_id,direct,moonwell-lending,Moonwell Lending,moonwell-lending,Lending,4276884.14
-2025-11-03,Balancer V2,Token & Share Accounting,Rounding Error,128000000,DeFi Protocol,direct_id,family,balancer-v2,Balancer V3,balancer-v3,Dexs,2617011.24
-2025-11-03,Balancer V2,Token & Share Accounting,Rounding Error,128000000,DeFi Protocol,direct_id,direct,balancer-v2,Balancer V2,balancer-v2,Dexs,12655221.02
-2025-11-03,Balancer V2,Token & Share Accounting,Rounding Error,128000000,DeFi Protocol,direct_id,family,balancer-v2,Balancer V1,balancer-v1,Dexs,3584286.82
-2025-10-15,Typus Perp,Oracle Manipulation,Oracle Misconfiguration,3440000,DeFi Protocol,direct_id,family,typus-perp,Typus DOV,typus-dov,Options Vault,874419.32
-2025-10-04,Abracadabra Spell,Access Control,Improper Access Control,1700000,DeFi Protocol,direct_id,direct,abracadabra-spell,Abracadabra Spell,abracadabra-spell,CDP,3232035.42
-2025-09-14,Yala,Key Compromise,Deployer Key Compromised,7640000,Token,direct_id,direct,yala,Yala,yala,CDP,1471571.84
-2025-09-09,SwissBorg,Frontend & Infrastructure,API Key Compromised,41500000,CEX,direct_id,direct,swissborg,SwissBorg,swissborg,CEX,559402245.73
-2025-07-24,WOO X,Social Engineering,Phishing,14000000,CEX,direct_id,direct,woo-x,WOO X,woo-x,CEX,899977.73
-2025-07-19,CoinDCX,Key Compromise,Hot Wallet Key Compromised,44200000,CEX,direct_id,direct,coindcx,CoinDCX,coindcx,CEX,133117295.83
-2025-07-16,BigONE,Frontend & Infrastructure,Supply Chain Attack,27000000,CEX,direct_id,direct,bigone,BigONE,bigone,CEX,38455466.12
-2025-07-15,Arcadia V2,Reentrancy,Reentrancy,2500000,DeFi Protocol,direct_id,direct,arcadia-v2,Arcadia V2,arcadia-v2,Liquidity Manager,3952389.29
-2025-07-09,GMX V1 EVM,Reentrancy,Reentrancy,42000000,DeFi Protocol,direct_id,direct,gmx-v1-evm,GMX V1 EVM,gmx-v1-evm,Derivatives,2361996.53
-2025-07-09,GMX V1 EVM,Reentrancy,Reentrancy,42000000,DeFi Protocol,direct_id,family,gmx-v1-evm,GMX Solana,gmx-solana,Derivatives,14792423.73
-2025-07-09,GMX V1 EVM,Reentrancy,Reentrancy,42000000,DeFi Protocol,direct_id,family,gmx-v1-evm,GMX EVM,gmx-evm,Derivatives,149303879.32
-2025-07-08,Peapods Finance,Oracle Manipulation,Oracle Misconfiguration,207000,DeFi Protocol,direct_name,direct,peapods-finance,Peapods Finance,peapods-finance,Yield,865877.72
-2025-06-25,Resupply,Token & Share Accounting,Donation Attack,9600000,DeFi Protocol,direct_id,direct,resupply,Resupply,resupply,Lending,31322540.49
-2025-06-06,ALEX,Access Control,Caller Impersonation,8373000,DeFi Protocol,direct_id,direct,alex,ALEX,alex,Dexs,553484.57
-2025-05-27,Usual USD0,Input Validation,Missing Input Validation,43000,DeFi Protocol,direct_id,direct,usual-usd0,Usual USD0,usual-usd0,RWA,48132051.00
-2025-05-27,Usual USD0,Input Validation,Missing Input Validation,43000,DeFi Protocol,direct_id,family,usual-usd0,Usual ETH0,usual-eth0,Synthetics,1590387.11
-2025-05-22,Cetus CLMM,Token & Share Accounting,Arithmetic Error,223000000,DeFi Protocol,direct_id,direct,cetus-clmm,Cetus CLMM,cetus-clmm,Dexs,15312045.70
-2025-04-26,Term Finance,Oracle Manipulation,Oracle Misconfiguration,1650000,DeFi Protocol,family_name,family,,TermFinance Vaults,termfinance-vaults,Yield,1742819.80
-2025-04-26,Loopscale,Oracle Manipulation,Spot Price Manipulation,5800000,DeFi Protocol,family_name,family,,Loopscale Lending,loopscale-lending,Lending,42732613.48
-2025-04-26,Loopscale,Oracle Manipulation,Spot Price Manipulation,5800000,DeFi Protocol,family_name,family,,Loopscale Curation,loopscale-curation,Risk Curators,4843768.52
-2025-04-20,Bitget,Market Manipulation,Market Maker Bot Exploited,100000000,CEX,direct_id,direct,bitget,Bitget,bitget,CEX,4625283782.26
-2025-04-14,KiloEx,Oracle Manipulation,Spot Price Manipulation,7500000,DeFi Protocol,direct_id,direct,kiloex,KiloEx,kiloex,Derivatives,837197.13
-2025-03-29,Venus Core Pool,Token & Share Accounting,Donation Attack,902000,DeFi Protocol,direct_id,family,venus-core-pool,Venus Isolated Pools,venus-isolated-pools,Lending,560123.49
-2025-03-29,Venus Core Pool,Token & Share Accounting,Donation Attack,902000,DeFi Protocol,direct_id,family,venus-core-pool,Venus Flux,venus-flux,Lending,1073482.07
-2025-03-29,Venus Core Pool,Token & Share Accounting,Donation Attack,902000,DeFi Protocol,direct_id,direct,venus-core-pool,Venus Core Pool,venus-core-pool,Lending,783615573.07
-2025-03-25,Abracadabra Spell,Protocol Logic,Liquidation Logic Flaw,13000000,DeFi Protocol,direct_id,direct,abracadabra-spell,Abracadabra Spell,abracadabra-spell,CDP,3232035.42
-2025-03-21,Zoth ZeUSD,Key Compromise,Private Key Compromised,8850000,DeFi Protocol,direct_id,family,zoth-zeusd,ZTLN-P,ztln-p,RWA,2198004.09
-2025-03-18,four.meme,Access Control,Improper Access Control,80000,DeFi Protocol,direct_id,direct,four.meme,four.meme,four.meme,Launchpad,2761627.53
-2025-03-07,1inch Swap,Access Control,Arbitrary External Call,5000000,DeFi Protocol,direct_id,direct,1inch-swap,1inch Swap,1inch-swap,DEX Aggregator,2082972.32
-2025-03-01,Zoth ZeUSD,Protocol Logic,Swap Logic Flaw,285000,DeFi Protocol,direct_id,family,zoth-zeusd,ZTLN-P,ztln-p,RWA,2198004.09
-2025-02-21,Bybit,Social Engineering,Signer Phishing,1400000000,CEX,direct_id,direct,bybit,Bybit,bybit,CEX,12334958201.43
-2025-02-11,four.meme,Protocol Logic,Swap Logic Flaw,183000,DeFi Protocol,direct_id,direct,four.meme,four.meme,four.meme,Launchpad,2761627.53
-2025-01-23,Phemex,Key Compromise,Hot Wallet Key Compromised,85000000,CEX,direct_id,direct,phemex,Phemex,phemex,CEX,223855667.37
-2025-01-14,The Idols,Protocol Logic,Reward Logic Flaw,324000,DeFi Protocol,direct_id,direct,the-idols,The Idols,the-idols,Reserve Currency,4424285.54
-2024-11-18,Tectonic,Protocol Logic,Unknown,,DeFi Protocol,direct_id,direct,tectonic,Tectonic,tectonic,Lending,6146792.69
-2024-10-31,1inch Swap,Frontend & Infrastructure,Supply Chain Attack,723000,DeFi Protocol,direct_id,direct,1inch-swap,1inch Swap,1inch-swap,DEX Aggregator,2082972.32
-2024-09-20,BingX,Key Compromise,Hot Wallet Key Compromised,43300000,CEX,direct_id,direct,bingx,BingX,bingx,CEX,774439983.12
-2024-09-10,Indodax,Frontend & Infrastructure,Key Leaked via Infrastructure,25200000,CEX,direct_id,direct,indodax,Indodax,indodax,CEX,394547845.64
-2024-09-03,Penpie,Reentrancy,Reentrancy,27000000,DeFi Protocol,direct_id,family,penpie,Wompie,wompie,Yield,584189.27
-2024-09-03,Penpie,Reentrancy,Reentrancy,27000000,DeFi Protocol,direct_id,family,penpie,Radpie,radpie,Yield,5667410.85
-2024-09-03,Penpie,Reentrancy,Reentrancy,27000000,DeFi Protocol,direct_id,direct,penpie,Penpie,penpie,Yield,3134067.26
-2024-09-03,Penpie,Reentrancy,Reentrancy,27000000,DeFi Protocol,direct_id,family,penpie,Eigenpie,eigenpie,Liquid Restaking,2816219.15
-2024-08-28,Aave,Access Control,Arbitrary External Call,56000,DeFi Protocol,family_name,family,,Aave V4,aave-v4,Lending,1019138905.64
-2024-08-28,Aave,Access Control,Arbitrary External Call,56000,DeFi Protocol,family_name,family,,Aave V3,aave-v3,Lending,13499771386.43
-2024-08-28,Aave,Access Control,Arbitrary External Call,56000,DeFi Protocol,family_name,family,,Aave V2,aave-v2,Lending,74923989.60
-2024-08-28,Aave,Access Control,Arbitrary External Call,56000,DeFi Protocol,family_name,family,,Aave V1,aave-v1,Lending,5607680.46
-2024-08-28,Aave,Access Control,Arbitrary External Call,56000,DeFi Protocol,family_name,family,,Aave Horizon RWA,aave-horizon-rwa,Lending,211079270.60
-2024-08-06,Ronin Bridge,Access Control,Uninitialized Proxy,12000000,DeFi Protocol,direct_id,direct,ronin-bridge,Ronin Bridge,ronin-bridge,Canonical Bridge,1028173.89
-2024-07-23,dYdX V3,Frontend & Infrastructure,DNS Hijack,31000,DeFi Protocol,direct_id,family,dydx-v3,dYdX V4,dydx-v4,Derivatives,49099672.14
-2024-07-23,dYdX V3,Frontend & Infrastructure,DNS Hijack,31000,DeFi Protocol,direct_id,direct,dydx-v3,dYdX V3,dydx-v3,Derivatives,5421569.38
-2024-05-16,pump.fun,Key Compromise,Private Key Compromised,1900000,DeFi Protocol,direct_id,family,pump.fun,PumpSwap,pumpswap,Dexs,215932331.48
-2024-05-16,ALEX,Social Engineering,Phishing,4300000,DeFi Protocol,direct_id,direct,alex,ALEX,alex,Dexs,553484.57
-2024-05-07,SATURN,Oracle Manipulation,Spot Price Manipulation,9000,Token,direct_name,direct,saturn,Saturn,saturn,Stablecoin Wrapper,132805056.93
-2024-04-12,Zest,Oracle Manipulation,Spot Price Manipulation,1000000,DeFi Protocol,family_name,family,,Zest V2,zest-v2,Lending,26943755.69
-2024-04-12,Zest,Oracle Manipulation,Spot Price Manipulation,1000000,DeFi Protocol,family_name,family,,Zest V1,zest-v1,Lending,899315.16
-2024-03-20,Dolomite,Access Control,Improper Access Control,1800000,DeFi Protocol,direct_name,direct,dolomite,Dolomite,dolomite,Lending,19277611.10
-2024-03-05,WOOFi Swap,Oracle Manipulation,Spot Price Manipulation,8750000,DeFi Protocol,direct_id,direct,woofi-swap,WOOFi Swap,woofi-swap,Dexs,3109520.15
-2024-03-05,WOOFi Swap,Oracle Manipulation,Spot Price Manipulation,8750000,DeFi Protocol,direct_id,family,woofi-swap,WOOFi Earn,woofi-earn,Yield,3227344.91
-2024-02-24,BlueBerry,Oracle Manipulation,Spot Price Manipulation,1340000,DeFi Protocol,direct_name,direct,blueberry,Blueberry,blueberry,Yield,1388260.00
-2024-02-22,Tectonic,Protocol Logic,Unknown,250000,DeFi Protocol,direct_id,direct,tectonic,Tectonic,tectonic,Lending,6146792.69
-2024-02-21,Gain,Token & Share Accounting,Infinite Mint,3010000,Token,direct_id,family,gain,Kernel,kernel,Restaking,803363.23
-2024-02-21,Gain,Token & Share Accounting,Infinite Mint,3010000,Token,direct_id,family,gain,Kelp,kelp,Liquid Restaking,448057941.41
-2024-02-21,Gain,Token & Share Accounting,Infinite Mint,3010000,Token,direct_id,direct,gain,Gain,gain,Onchain Capital Allocator,10908268.35
-2024-01-30,Abracadabra Spell,Token & Share Accounting,Rounding Error,6500000,DeFi Protocol,direct_id,direct,abracadabra-spell,Abracadabra Spell,abracadabra-spell,CDP,3232035.42
-2024-01-04,Gamma,Oracle Manipulation,Spot Price Manipulation,4500000,DeFi Protocol,direct_id,direct,gamma,Gamma,gamma,Liquidity Manager,1720315.70
-2023-12-31,Orbit Bridge,Input Validation,Signature Verification Flaw,81700000,DeFi Protocol,direct_id,direct,orbit-bridge,Orbit Bridge,orbit-bridge,Bridge,4754420.04
-2023-12-13,Peapods Finance,Reentrancy,Reentrancy,231192,DeFi Protocol,direct_id,direct,peapods-finance,Peapods Finance,peapods-finance,Yield,865877.72
-2023-11-22,KyberSwap Elastic,Token & Share Accounting,Rounding Error,48000000,DeFi Protocol,direct_id,family,kyberswap-elastic,KyberSwap Classic,kyberswap-classic,Dexs,894556.46
-2023-11-22,HTX,Key Compromise,Hot Wallet Key Compromised,13600000,CEX,direct_id,direct,htx,HTX,htx,CEX,3083280224.68
-2023-11-18,SpookySwap,Frontend & Infrastructure,Frontend Compromise,5000,DeFi Protocol,family_name,family,,SpookySwap V2,spookyswap-v2,Dexs,579565.05
-2023-11-18,dYdX V3,Market Manipulation,Risk Parameter Abuse,9000000,DeFi Protocol,direct_id,family,dydx-v3,dYdX V4,dydx-v4,Derivatives,49099672.14
-2023-11-18,dYdX V3,Market Manipulation,Risk Parameter Abuse,9000000,DeFi Protocol,direct_id,direct,dydx-v3,dYdX V3,dydx-v3,Derivatives,5421569.38
-2023-11-10,Poloniex,Social Engineering,Malware,126000000,CEX,direct_id,direct,poloniex,Poloniex,poloniex,CEX,971381339.52
-2023-10-07,Arena SocialFi,Reentrancy,Reentrancy,2974530,Other,direct_id,family,arena-socialfi,Arena DEX,arena-dex,Dexs,1086830.40
-2023-09-25,HTX,Key Compromise,Hot Wallet Key Compromised,8000000,CEX,direct_id,direct,htx,HTX,htx,CEX,3083280224.68
-2023-09-19,Balancer V2,Frontend & Infrastructure,Frontend Compromise,238000,DeFi Protocol,direct_id,family,balancer-v2,Balancer V3,balancer-v3,Dexs,2617011.24
-2023-09-19,Balancer V2,Frontend & Infrastructure,Frontend Compromise,238000,DeFi Protocol,direct_id,direct,balancer-v2,Balancer V2,balancer-v2,Dexs,12655221.02
-2023-09-19,Balancer V2,Frontend & Infrastructure,Frontend Compromise,238000,DeFi Protocol,direct_id,family,balancer-v2,Balancer V1,balancer-v1,Dexs,3584286.82
-2023-08-27,Balancer V2,Oracle Manipulation,Spot Price Manipulation,800000,DeFi Protocol,direct_id,family,balancer-v2,Balancer V3,balancer-v3,Dexs,2617011.24
-2023-08-27,Balancer V2,Oracle Manipulation,Spot Price Manipulation,800000,DeFi Protocol,direct_id,direct,balancer-v2,Balancer V2,balancer-v2,Dexs,12655221.02
-2023-08-27,Balancer V2,Oracle Manipulation,Spot Price Manipulation,800000,DeFi Protocol,direct_id,family,balancer-v2,Balancer V1,balancer-v1,Dexs,3584286.82
-2023-08-18,Exactly,Access Control,Improper Access Control,7600000,DeFi Protocol,direct_id,direct,exactly,Exactly,exactly,Lending,10155953.65
-2023-07-30,Curve DEX,Reentrancy,Vyper Compiler Bug,61700000,DeFi Protocol,direct_id,family,curve-dex,Curve Stellar,curve-stellar,Dexs,1499019.29
-2023-07-30,Curve DEX,Reentrancy,Vyper Compiler Bug,61700000,DeFi Protocol,direct_id,family,curve-dex,Curve LlamaLend V2,curve-llamalend-v2,Lending,22418726.06
-2023-07-30,Curve DEX,Reentrancy,Vyper Compiler Bug,61700000,DeFi Protocol,direct_id,family,curve-dex,Curve LlamaLend,curve-llamalend,Lending,82746420.27
-2023-07-30,Curve DEX,Reentrancy,Vyper Compiler Bug,61700000,DeFi Protocol,direct_id,direct,curve-dex,Curve DEX,curve-dex,Dexs,872658158.32
-2023-07-30,Curve DEX,Reentrancy,Vyper Compiler Bug,61700000,DeFi Protocol,direct_id,family,curve-dex,crvUSD,crvusd,CDP,33609887.39
-2023-07-10,Arcadia V1,Access Control,Improper Access Control,455000,DeFi Protocol,direct_id,family,arcadia-v1,Arcadia V2,arcadia-v2,Liquidity Manager,3952389.29
-2023-07-07,Multichain,Key Compromise,Validator Key Compromised,126000000,DeFi Protocol,direct_id,direct,multichain,Multichain,multichain,Bridge,31794323.85
-2023-06-30,Biswap,Access Control,Improper Access Control,72000,DeFi Protocol,family_name,family,,Biswap V2,biswap-v2,Dexs,3989667.25
-2023-06-15,Hyperliquid,Market Manipulation,Risk Parameter Abuse,37000,DeFi Protocol,family_name,family,,Hyperliquid Spot Orderbook,hyperliquid-spot-orderbook,Dexs,129923774.11
-2023-06-15,Hyperliquid,Market Manipulation,Risk Parameter Abuse,37000,DeFi Protocol,family_name,family,,Hyperliquid HLP,hyperliquid-hlp,Derivatives,139952838.53
-2023-06-15,Hyperliquid,Market Manipulation,Risk Parameter Abuse,37000,DeFi Protocol,family_name,family,,Hyperliquid Earn,hyperliquid-earn,Lending,1579093332.75
-2023-06-15,Hyperliquid,Market Manipulation,Risk Parameter Abuse,37000,DeFi Protocol,family_name,family,,Hyperliquid Bridge,hyperliquid-bridge,Bridge,5439918868.54
-2023-05-20,Tornado Cash,Governance,Malicious Proposal,2173500,DAO,direct_id,direct,tornado-cash,Tornado Cash,tornado-cash,Privacy,372481861.81
-2023-04-24,KuCoin,Social Engineering,Social Account Takeover,22628,CEX,direct_id,direct,kucoin,KuCoin,kucoin,CEX,1877446859.27
-2023-04-14,Bitrue,Key Compromise,Hot Wallet Key Compromised,23000000,CEX,direct_id,direct,bitrue,Bitrue,bitrue,CEX,59500870.66
-2023-04-13,Yearn Finance,Oracle Manipulation,Oracle Misconfiguration,11539000,DeFi Protocol,direct_id,direct,yearn-finance,Yearn Finance,yearn-finance,Yield Aggregator,128720075.58
-2023-04-13,Yearn Finance,Oracle Manipulation,Oracle Misconfiguration,11539000,DeFi Protocol,direct_id,family,yearn-finance,Yearn Curating,yearn-curating,Risk Curators,22581457.46
-2023-04-10,SushiSwap,Input Validation,Missing Input Validation,3300000,DeFi Protocol,direct_name,family,sushiswap,SushiSwap V3,sushiswap-v3,Dexs,28226899.43
-2023-04-10,SushiSwap,Input Validation,Missing Input Validation,3300000,DeFi Protocol,direct_name,direct,sushiswap,SushiSwap,sushiswap,Dexs,27435103.57
-2023-04-10,SushiSwap,Input Validation,Missing Input Validation,3300000,DeFi Protocol,direct_name,family,sushiswap,Sushi Stellar,sushi-stellar,Dexs,15689367.82
-2023-04-10,SushiSwap,Input Validation,Missing Input Validation,3300000,DeFi Protocol,direct_name,family,sushiswap,Sushi BentoBox,sushi-bentobox,Yield,1553262.06
-2023-03-30,Rocket Pool,Social Engineering,Phishing,3800000,Token,direct_id,direct,rocket-pool,Rocket Pool,rocket-pool,Liquid Staking,755159789.00
-2023-03-13,Euler V1,Token & Share Accounting,Donation Attack,197000000,DeFi Protocol,direct_id,family,euler-v1,Euler V2,euler-v2,Lending,169760671.63
-2023-02-15,Multichain,Input Validation,Signature Verification Flaw,130000,DeFi Protocol,direct_id,direct,multichain,Multichain,multichain,Bridge,31794323.85
-2023-02-10,dForce Lending,Reentrancy,Read-Only Reentrancy,3650000,DeFi Protocol,direct_id,family,dforce-lending,Unitus,unitus,Lending,4522056.62
-2023-02-04,Sperax USD,Token & Share Accounting,Unbacked Mint,250000,Token,direct_id,direct,sperax-usd,Sperax USD,sperax-usd,Yield Aggregator,500817.18
-2023-01-26,Robinhood,Social Engineering,Social Account Takeover,8200,CEX,direct_id,direct,robinhood,Robinhood,robinhood,CEX,10639299357.10
-2022-12-16,Raydium AMM,Social Engineering,Malware,4400000,DeFi Protocol,direct_id,direct,raydium-amm,Raydium AMM,raydium-amm,Dexs,697579098.95
-2022-12-16,Raydium AMM,Social Engineering,Malware,4400000,DeFi Protocol,direct_id,family,raydium-amm,LaunchLab,launchlab,Launchpad,988441.26
-2022-12-02,Ankr,Access Control,Improper Access Control,5000000,DeFi Protocol,direct_id,direct,ankr,Ankr,ankr,Liquid Staking,15145415.48
-2022-11-02,Save,Oracle Manipulation,Spot Price Manipulation,1260000,DeFi Protocol,direct_id,family,save,Save SOL,save-sol,Liquid Staking,3855735.74
-2022-11-02,Save,Oracle Manipulation,Spot Price Manipulation,1260000,DeFi Protocol,direct_id,direct,save,Save,save,Lending,49144416.34
-2022-11-01,Save,Market Manipulation,Risk Parameter Abuse,1026000,DeFi Protocol,direct_id,family,save,Save SOL,save-sol,Liquid Staking,3855735.74
-2022-11-01,Save,Market Manipulation,Risk Parameter Abuse,1026000,DeFi Protocol,direct_id,direct,save,Save,save,Lending,49144416.34
-2022-10-27,Team Finance,Input Validation,Missing Input Validation,15800000,DeFi Protocol,direct_id,direct,team-finance,Team Finance,team-finance,Token Locker,40999104.29
-2022-10-18,Moola Market,Oracle Manipulation,Spot Price Manipulation,8400000,DeFi Protocol,direct_id,direct,moola-market,Moola Market,moola-market,Lending,648738.11
-2022-10-04,Sovryn,Reentrancy,Reentrancy,1100000,DeFi Protocol,family_name,family,,Sovryn Zero,sovryn-zero,CDP,11779311.40
-2022-10-04,Sovryn,Reentrancy,Reentrancy,1100000,DeFi Protocol,family_name,family,,Sovryn Dex,sovryn-dex,Dexs,3883002.75
-2022-09-18,GMX V1 EVM,Market Manipulation,Stale Price Arbitrage,565000,DeFi Protocol,direct_id,direct,gmx-v1-evm,GMX V1 EVM,gmx-v1-evm,Derivatives,2361996.53
-2022-09-18,GMX V1 EVM,Market Manipulation,Stale Price Arbitrage,565000,DeFi Protocol,direct_id,family,gmx-v1-evm,GMX Solana,gmx-solana,Derivatives,14792423.73
-2022-09-18,GMX V1 EVM,Market Manipulation,Stale Price Arbitrage,565000,DeFi Protocol,direct_id,family,gmx-v1-evm,GMX EVM,gmx-evm,Derivatives,149303879.32
-2022-09-01,KyberSwap Classic,Frontend & Infrastructure,CDN Compromise,265000,DeFi Protocol,direct_id,direct,kyberswap-classic,KyberSwap Classic,kyberswap-classic,Dexs,894556.46
-2022-08-24,KaoyaSwap,Protocol Logic,Swap Logic Flaw,118000,DeFi Protocol,direct_id,direct,kaoyaswap,KaoyaSwap,kaoyaswap,Dexs,1097658.75
-2022-08-09,Curve DEX,Frontend & Infrastructure,DNS Hijack,575000,DeFi Protocol,direct_id,family,curve-dex,Curve Stellar,curve-stellar,Dexs,1499019.29
-2022-08-09,Curve DEX,Frontend & Infrastructure,DNS Hijack,575000,DeFi Protocol,direct_id,family,curve-dex,Curve LlamaLend V2,curve-llamalend-v2,Lending,22418726.06
-2022-08-09,Curve DEX,Frontend & Infrastructure,DNS Hijack,575000,DeFi Protocol,direct_id,family,curve-dex,Curve LlamaLend,curve-llamalend,Lending,82746420.27
-2022-08-09,Curve DEX,Frontend & Infrastructure,DNS Hijack,575000,DeFi Protocol,direct_id,direct,curve-dex,Curve DEX,curve-dex,Dexs,872658158.32
-2022-08-09,Curve DEX,Frontend & Infrastructure,DNS Hijack,575000,DeFi Protocol,direct_id,family,curve-dex,crvUSD,crvusd,CDP,33609887.39
-2022-08-01,Reaper Farm,Access Control,Improper Access Control,1700000,DeFi Protocol,direct_id,direct,reaper-farm,Reaper Farm,reaper-farm,Yield Aggregator,1028212.27
-2022-07-28,Nirvana V1,Oracle Manipulation,Spot Price Manipulation,3500000,DeFi Protocol,direct_id,family,nirvana-v1,Nirvana V2,nirvana-v2,Reserve Currency,2200404.84
-2022-06-24,Ribbon,Frontend & Infrastructure,DNS Hijack,12000,DeFi Protocol,direct_id,family,ribbon,Ribbon Earn,ribbon-earn,Options,754175.69
-2022-06-24,Ribbon,Frontend & Infrastructure,DNS Hijack,12000,DeFi Protocol,direct_id,direct,ribbon,Ribbon,ribbon,Options Vault,2648337.45
-2022-06-24,Convex Finance,Frontend & Infrastructure,DNS Hijack,14000,DeFi Protocol,direct_id,direct,convex-finance,Convex Finance,convex-finance,Yield,304797741.92
-2022-06-16,Inverse Finance Frontier,Oracle Manipulation,Spot Price Manipulation,5800000,DeFi Protocol,direct_id,family,inverse-finance-frontier,Inverse Finance FiRM,inverse-finance-firm,CDP,13590963.34
-2022-05-14,Quickswap V3,Frontend & Infrastructure,DNS Hijack,107600,DeFi Protocol,direct_id,family,quickswap-v3,Quickswap V4,quickswap-v4,Dexs,1801247.96
-2022-05-14,Quickswap V3,Frontend & Infrastructure,DNS Hijack,107600,DeFi Protocol,direct_id,direct,quickswap-v3,Quickswap V3,quickswap-v3,Dexs,14669437.07
-2022-05-14,Quickswap V3,Frontend & Infrastructure,DNS Hijack,107600,DeFi Protocol,direct_id,family,quickswap-v3,Quickswap Dex,quickswap-dex,Dexs,19794058.63
-2022-05-11,Drift Trade,Market Manipulation,Risk Parameter Abuse,14500000,DeFi Protocol,direct_id,family,drift-trade,Drift Staked SOL,drift-staked-sol,Liquid Staking,81457045.42
-2022-05-04,MM Finance Cronos,Frontend & Infrastructure,DNS Hijack,2000000,DeFi Protocol,direct_id,direct,mm-finance-cronos,MM Finance Cronos,mm-finance-cronos,Dexs,879738.36
-2022-05-01,Rari Capital,Reentrancy,Reentrancy,80000000,DeFi Protocol,direct_id,direct,rari-capital,Rari Capital,rari-capital,Yield Aggregator,769307.64
-2022-04-30,Saddle Finance,Protocol Logic,Swap Logic Flaw,11000000,DeFi Protocol,direct_id,direct,saddle-finance,Saddle Finance,saddle-finance,Dexs,678669.68
-2022-04-02,Inverse Finance Frontier,Oracle Manipulation,Spot Price Manipulation,15600000,DeFi Protocol,direct_id,family,inverse-finance-frontier,Inverse Finance FiRM,inverse-finance-firm,CDP,13590963.34
-2022-03-23,Ronin Bridge,Key Compromise,Validator Key Compromised,624000000,DeFi Protocol,direct_id,direct,ronin-bridge,Ronin Bridge,ronin-bridge,Canonical Bridge,1028173.89
-2022-02-08,Superfluid,Input Validation,Missing Input Validation,8700000,DeFi Protocol,direct_id,direct,superfluid,Superfluid,superfluid,Payments,3956152.50
-2022-02-03,KlaySwap,Frontend & Infrastructure,Frontend Compromise,1900000,DeFi Protocol,family_name,family,,KlaySwap V1,klayswap-v1,Dexs,1683978.84
-2022-02-02,Portal,Input Validation,Signature Verification Flaw,326000000,DeFi Protocol,direct_id,direct,portal,Portal,portal,Bridge,896376166.46
-2022-01-18,Multichain,Input Validation,Missing Input Validation,1400000,DeFi Protocol,direct_id,direct,multichain,Multichain,multichain,Bridge,31794323.85
-2022-01-18,Crypto-com,Frontend & Infrastructure,Session Key Compromised,33700000,CEX,direct_id,family,crypto-com,Crypto.com Liquid Staking,crypto.com-liquid-staking,Liquid Staking,20071028.29
-2022-01-18,Crypto-com,Frontend & Infrastructure,Session Key Compromised,33700000,CEX,direct_id,direct,crypto-com,Crypto-com,crypto-com,CEX,1683564297.68
+2026-12-31,Liberty Swap,Protocol Logic,Missing Slippage Check,15579,DeFi Protocol,direct_id,direct,liberty-swap,Liberty Swap,liberty-swap,Dexs,993565.56
+2026-12-28,Save,,,10000,DeFi Protocol,direct_id,family,save,Save SOL,save-sol,Liquid Staking,3634896.81
+2026-12-28,Save,,,10000,DeFi Protocol,direct_id,direct,save,Save,save,Lending,48240114.88
+2026-12-26,Curve DEX,,,55000,DeFi Protocol,direct_id,family,curve-dex,Curve Stellar,curve-stellar,Dexs,1499117.43
+2026-12-26,Curve DEX,,,55000,DeFi Protocol,direct_id,family,curve-dex,Curve LlamaLend V2,curve-llamalend-v2,Lending,22365582.83
+2026-12-26,Curve DEX,,,55000,DeFi Protocol,direct_id,family,curve-dex,Curve LlamaLend,curve-llamalend,Lending,82577765.32
+2026-12-26,Curve DEX,,,55000,DeFi Protocol,direct_id,direct,curve-dex,Curve DEX,curve-dex,Dexs,865669620.41
+2026-12-26,Curve DEX,,,55000,DeFi Protocol,direct_id,family,curve-dex,crvUSD,crvusd,CDP,31853395.98
+2026-12-24,Wombat Exchange,,,8600,Liquidity Pool,direct_id,direct,wombat-exchange,Wombat Exchange,wombat-exchange,Dexs,935437.58
+2026-12-24,O2 Exchange,,,497000,DeFi Protocol,direct_id,direct,o2-exchange,O2 Exchange,o2-exchange,Dexs,2276487.51
+2026-12-22,Symbiosis,,,124993,DeFi Protocol,direct_id,direct,symbiosis,Symbiosis,symbiosis,Cross Chain Bridge,6965064.67
+2026-12-21,SynFutures V3,,,610000,DeFi Protocol,direct_id,direct,synfutures-v3,SynFutures V3,synfutures-v3,Derivatives,1500263.44
+2026-12-19,GLIF,Frontend & Infrastructure,Frontend Compromise,,DeFi Protocol,direct_id,direct,glif,GLIF,glif,Liquid Staking,11916282.39
+2026-12-19,EVAA Protocol,,,1171793,DeFi Protocol,direct_id,direct,evaa-protocol,EVAA Protocol,evaa-protocol,Lending,3714942.05
+2026-12-18,TokenWorks,Access Control,Arbitrary External Call,,DeFi Protocol,direct_id,direct,tokenworks,TokenWorks,tokenworks,NFT Automated Strategies,1717030.08
+2026-12-17,Flex,Input Validation,Missing Input Validation,1180.53,DeFi Protocol,direct_id,direct,flex,Flex,flex,Lending,13681968.96
+2026-12-17,Drift Trade,Protocol Logic,Withdrawal Logic Flaw,540096,DeFi Protocol,direct_id,family,drift-trade,Drift Staked SOL,drift-staked-sol,Liquid Staking,79452939.89
+2026-12-15,PoolTogether V3,Access Control,Improper Access Control,157000,DeFi Protocol,direct_id,family,pooltogether-v3,PoolTogether V5,pooltogether-v5,Yield Lottery,781994.38
+2026-12-15,PoolTogether V3,Access Control,Improper Access Control,157000,DeFi Protocol,direct_id,family,pooltogether-v3,PoolTogether V4,pooltogether-v4,Yield Lottery,708992.25
+2026-12-15,PoolTogether V3,Access Control,Improper Access Control,157000,DeFi Protocol,direct_id,direct,pooltogether-v3,PoolTogether V3,pooltogether-v3,Yield Lottery,1194357.26
+2026-12-11,Hylo Protocol,Oracle Manipulation,Spot Price Manipulation,5190000,DeFi Protocol,direct_id,direct,hylo-protocol,Hylo Protocol,hylo-protocol,Dual-Token Stablecoin,13946619.98
+2026-12-11,Hylo Protocol,Oracle Manipulation,Spot Price Manipulation,5190000,DeFi Protocol,direct_id,family,hylo-protocol,Hylo LSTs,hylo-lsts,Liquid Staking,7388291.10
+2026-12-08,Astroport,Oracle Manipulation,Spot Price Manipulation,6850,DeFi Protocol,direct_id,direct,astroport,Astroport,astroport,Dexs,1074255.95
+2026-12-06,Hegic,Key Compromise,Private Key Compromised,1880000,DeFi Protocol,direct_id,direct,hegic,Hegic,hegic,Options,569531.77
+2026-12-06,Aquarius Stellar,Input Validation,Missing Input Validation,119600,DeFi Protocol,direct_id,direct,aquarius-stellar,Aquarius Stellar,aquarius-stellar,Dexs,33657946.37
+2026-12-05,TokenWorks,Access Control,Arbitrary External Call,,DeFi Protocol,direct_id,direct,tokenworks,TokenWorks,tokenworks,NFT Automated Strategies,1717030.08
+2026-12-04,Moola Market,,,,DeFi Protocol,direct_id,direct,moola-market,Moola Market,moola-market,Lending,648598.15
+2026-12-03,Hydration Lending,Access Control,Caller Impersonation,2230000,DeFi Protocol,direct_id,direct,hydration-lending,Hydration Lending,hydration-lending,Lending,13484219.04
+2026-12-02,ICPSwap,Protocol Logic,Swap Logic Flaw,11700,DeFi Protocol,direct_id,direct,icpswap,ICPSwap,icpswap,Dexs,884865.30
+2026-11-27,DiversiFi,Frontend & Infrastructure,Supply Chain Attack,353000,DeFi Protocol,direct_id,direct,diversifi,DiversiFi,diversifi,Indexes,705134.42
+2026-11-26,Superfluid,Social Engineering,Impersonation Scam,950000,DeFi Protocol,direct_id,direct,superfluid,Superfluid,superfluid,Payments,3937459.35
+2026-11-24,Biswap V3,Token & Share Accounting,Incorrect Share Accounting,51000,DeFi Protocol,direct_id,family,biswap-v3,Biswap V2,biswap-v2,Dexs,3946436.19
+2026-11-21,Chainflip AMM,Frontend & Infrastructure,Key Leaked via Infrastructure,12600000,DeFi Protocol,direct_id,direct,chainflip-amm,Chainflip AMM,chainflip-amm,Dexs,2471005.18
+2026-11-18,RNT Lend,Key Compromise,Private Key Compromised,954703,DeFi Protocol,direct_id,direct,rnt-lend,RNT Lend,rnt-lend,Lending,20659509.24
+2026-11-18,Peapods Finance,Key Compromise,Deployer Key Compromised,,DeFi Protocol,direct_id,direct,peapods-finance,Peapods Finance,peapods-finance,Yield,866571.46
+2026-11-18,K3 Capital,Input Validation,Missing Input Validation,3428800,DeFi Protocol,direct_id,direct,k3-capital,K3 Capital,k3-capital,Risk Curators,89049679.58
+2026-11-17,Hegic,Oracle Manipulation,Oracle Misconfiguration,1000000,DeFi Protocol,direct_id,direct,hegic,Hegic,hegic,Options,569531.77
+2026-11-16,MORE Markets,Protocol Logic,Unknown,308000,DeFi Protocol,direct_id,family,more-markets,MORE Vaults,more-vaults,Onchain Capital Allocator,805951.14
+2026-11-16,MORE Markets,Protocol Logic,Unknown,308000,DeFi Protocol,direct_id,direct,more-markets,MORE Markets,more-markets,Lending,3222673.81
+2026-11-14,Kava Lend,Token & Share Accounting,Arithmetic Error,3700000,DeFi Protocol,direct_id,direct,kava-lend,Kava Lend,kava-lend,Lending,4240301.03
+2026-11-11,Rujira AMM Strategies,Protocol Logic,Swap Logic Flaw,200000,DeFi Protocol,direct_id,family,rujira-amm-strategies,Rujira Staking,rujira-staking,Farm,3155997.95
+2026-11-11,Rujira AMM Strategies,Protocol Logic,Swap Logic Flaw,200000,DeFi Protocol,direct_id,family,rujira-amm-strategies,Rujira Money Market,rujira-money-market,Lending,989991.16
+2026-11-11,Rujira AMM Strategies,Protocol Logic,Swap Logic Flaw,200000,DeFi Protocol,direct_id,direct,rujira-amm-strategies,Rujira AMM Strategies,rujira-amm-strategies,Yield,1241980.05
+2026-11-10,Arcus Perps,Protocol Logic,Withdrawal Logic Flaw,2234391,DeFi Protocol,direct_id,direct,arcus-perps,Arcus Perps,arcus-perps,Derivatives,46995631.38
+2026-11-10,Across,Frontend & Infrastructure,DNS Hijack,,DeFi Protocol,direct_id,direct,across,Across,across,Cross Chain Bridge,5780012.21
+2026-11-05,Loopscale Lending,Protocol Logic,Unknown,,DeFi Protocol,direct_id,direct,loopscale-lending,Loopscale Lending,loopscale-lending,Lending,42492942.89
+2026-11-05,Loopscale Lending,Protocol Logic,Unknown,,DeFi Protocol,direct_id,family,loopscale-lending,Loopscale Curation,loopscale-curation,Risk Curators,4839649.14
+2026-11-01,Sovryn Dex,Protocol Logic,Unknown,538749,DeFi Protocol,direct_id,family,sovryn-dex,Sovryn Zero,sovryn-zero,CDP,11469541.61
+2026-11-01,Sovryn Dex,Protocol Logic,Unknown,538749,DeFi Protocol,direct_id,direct,sovryn-dex,Sovryn Dex,sovryn-dex,Dexs,3779825.12
+2026-10-31,Troves,Access Control,Improper Access Control,666935,DeFi Protocol,direct_id,direct,troves,Troves,troves,Yield,3770277.61
+2026-10-31,Sovryn Lend,Protocol Logic,Unknown,914000,DeFi Protocol,direct_id,family,sovryn-lend,Sovryn Zero,sovryn-zero,CDP,11469541.61
+2026-10-31,Sovryn Lend,Protocol Logic,Unknown,914000,DeFi Protocol,direct_id,family,sovryn-lend,Sovryn Dex,sovryn-dex,Dexs,3779825.12
+2026-10-31,b14g,Protocol Logic,Unknown,,DeFi Protocol,direct_id,direct,b14g,b14g,b14g,Restaking,85513253.55
+2026-10-29,Polymarket International,Frontend & Infrastructure,Supply Chain Attack,2700000,Prediction Market,direct_id,family,polymarket-international,Polymarket Perps,polymarket-perps,Derivatives,69842427.73
+2026-10-29,Polymarket International,Frontend & Infrastructure,Supply Chain Attack,2700000,Prediction Market,direct_id,direct,polymarket-international,Polymarket International,polymarket-international,Prediction Market,211480178.00
+2026-10-29,Binance CEX,Frontend & Infrastructure,Key Leaked via Infrastructure,6360000000,CEX,direct_id,direct,binance-cex,Binance CEX,binance-cex,CEX,99962159173.77
+2026-10-27,Predict Fun,Frontend & Infrastructure,Frontend Compromise,400000,Prediction Market,direct_id,direct,predict-fun,Predict Fun,predict-fun,Prediction Market,6898724.19
+2026-10-21,Swell,Key Compromise,Hot Wallet Key Compromised,,DeFi Protocol,family_name,family,,Swell Liquid Staking,swell-liquid-staking,Liquid Staking,16213126.55
+2026-10-21,Swell,Key Compromise,Hot Wallet Key Compromised,,DeFi Protocol,family_name,family,,Swell Liquid Restaking,swell-liquid-restaking,Liquid Restaking,17705307.87
+2026-10-21,Swell,Key Compromise,Hot Wallet Key Compromised,,DeFi Protocol,family_name,family,,Swell L2 Farm,swell-l2-farm,Farm,1171947.84
+2026-10-21,CoinDCX,Key Compromise,Hot Wallet Key Compromised,16000000,CEX,direct_id,direct,coindcx,CoinDCX,coindcx,CEX,129971137.46
+2026-10-14,UNCX Network V2,Token & Share Accounting,Incorrect Share Accounting,86000,DeFi Protocol,direct_id,family,uncx-network-v2,UNCX Network V4,uncx-network-v4,Token Locker,3048117.40
+2026-10-14,UNCX Network V2,Token & Share Accounting,Incorrect Share Accounting,86000,DeFi Protocol,direct_id,family,uncx-network-v2,UNCX Network V3,uncx-network-v3,Token Locker,16127231.58
+2026-10-14,UNCX Network V2,Token & Share Accounting,Incorrect Share Accounting,86000,DeFi Protocol,direct_id,direct,uncx-network-v2,UNCX Network V2,uncx-network-v2,Token Locker,93357448.56
+2026-10-10,Papertrade,Oracle Manipulation,Spot Price Manipulation,1280000,DeFi Protocol,direct_id,direct,papertrade,Papertrade,papertrade,Derivatives,18766935.38
+2026-10-06,Set Protocol,Token & Share Accounting,Rounding Error,21872.67,DeFi Protocol,direct_id,direct,set-protocol,Set Protocol,set-protocol,Indexes,8259142.98
+2026-10-01,NEAR Intents,Bridge & Cross-Chain,Bridge Logic Flaw,3800000,DeFi Protocol,direct_id,direct,near-intents,NEAR Intents,near-intents,Bridge,162636158.20
+2026-10-01,NEAR Intents,Bridge & Cross-Chain,Bridge Logic Flaw,3800000,DeFi Protocol,direct_id,family,near-intents,NEAR Bridge,near-bridge,Canonical Bridge,93522652.00
+2026-09-24,Bitget,Key Compromise,Hot Wallet Key Compromised,387000000,CEX,direct_id,direct,bitget,Bitget,bitget,CEX,4611235402.70
+2026-09-22,Astroport,Governance,Malicious Proposal,4900000,DeFi Protocol,direct_id,direct,astroport,Astroport,astroport,Dexs,1074255.95
+2026-09-12,Chainflip AMM,Bridge & Cross-Chain,Bridge Logic Flaw,736442.17,DeFi Protocol,direct_id,direct,chainflip-amm,Chainflip AMM,chainflip-amm,Dexs,2471005.18
+2026-09-11,ether.fi Liquid,Access Control,Arbitrary External Call,43260,DeFi Protocol,direct_id,family,ether.fi-liquid,EtherFi Cash Liquid,etherfi-cash-liquid,Crypto Card Issuer,269609452.55
+2026-09-11,ether.fi Liquid,Access Control,Arbitrary External Call,43260,DeFi Protocol,direct_id,family,ether.fi-liquid,EtherFi Borrowing Market,etherfi-borrowing-market,Lending,337775142.68
+2026-09-11,ether.fi Liquid,Access Control,Arbitrary External Call,43260,DeFi Protocol,direct_id,family,ether.fi-liquid,ether.fi Stake,ether.fi-stake,Liquid Staking,3245141496.75
+2026-09-11,ether.fi Liquid,Access Control,Arbitrary External Call,43260,DeFi Protocol,direct_id,direct,ether.fi-liquid,ether.fi Liquid,ether.fi-liquid,Onchain Capital Allocator,252144687.70
+2026-09-10,Symbiosis,Bridge & Cross-Chain,Unbacked Cross-Chain Mint,336000,DeFi Protocol,direct_id,direct,symbiosis,Symbiosis,symbiosis,Cross Chain Bridge,6965064.67
+2026-09-09,Balancer V1,Protocol Logic,Swap Logic Flaw,250000,DeFi Protocol,direct_id,family,balancer-v1,Balancer V3,balancer-v3,Dexs,2588078.78
+2026-09-09,Balancer V1,Protocol Logic,Swap Logic Flaw,250000,DeFi Protocol,direct_id,family,balancer-v1,Balancer V2,balancer-v2,Dexs,12613153.07
+2026-09-09,Balancer V1,Protocol Logic,Swap Logic Flaw,250000,DeFi Protocol,direct_id,direct,balancer-v1,Balancer V1,balancer-v1,Dexs,3562275.03
+2026-08-31,Ankr,Token & Share Accounting,Unbacked Mint,410000,DeFi Protocol,direct_id,direct,ankr,Ankr,ankr,Liquid Staking,14818354.90
+2026-08-30,Tectonic,Token & Share Accounting,Donation Attack,124470000,DeFi Protocol,direct_id,direct,tectonic,Tectonic,tectonic,Lending,6077823.20
+2026-08-30,Balancer V1,Token & Share Accounting,Rounding Error,234000,DeFi Protocol,direct_id,family,balancer-v1,Balancer V3,balancer-v3,Dexs,2588078.78
+2026-08-30,Balancer V1,Token & Share Accounting,Rounding Error,234000,DeFi Protocol,direct_id,family,balancer-v1,Balancer V2,balancer-v2,Dexs,12613153.07
+2026-08-30,Balancer V1,Token & Share Accounting,Rounding Error,234000,DeFi Protocol,direct_id,direct,balancer-v1,Balancer V1,balancer-v1,Dexs,3562275.03
+2026-08-27,Moonwell Lending,Oracle Manipulation,Spot Price Manipulation,8700000,DeFi Protocol,direct_id,family,moonwell-lending,Moonwell Vaults,moonwell-vaults,Onchain Capital Allocator,6476235.98
+2026-08-27,Moonwell Lending,Oracle Manipulation,Spot Price Manipulation,8700000,DeFi Protocol,direct_id,direct,moonwell-lending,Moonwell Lending,moonwell-lending,Lending,4170747.70
+2026-08-23,TermFinance Vaults,Governance,Malicious Proposal,8500000,DeFi Protocol,direct_id,direct,termfinance-vaults,TermFinance Vaults,termfinance-vaults,Yield,1744166.02
+2026-08-23,Surf Lending,Key Compromise,Private Key Compromised,0,DeFi Protocol,direct_id,direct,surf-lending,Surf Lending,surf-lending,Lending,2360557.98
+2026-08-23,Arrakis V1,Oracle Manipulation,Spot Price Manipulation,7100,DeFi Protocol,direct_id,direct,arrakis-v1,Arrakis V1,arrakis-v1,Liquidity Manager,1107677.31
+2026-08-23,Arrakis V1,Oracle Manipulation,Spot Price Manipulation,7100,DeFi Protocol,direct_id,family,arrakis-v1,Arrakis Modular,arrakis-modular,Liquidity Manager,51002911.78
+2026-08-18,Maya Protocol,Protocol Logic,Withdrawal Logic Flaw,1700000,DeFi Protocol,direct_id,direct,maya-protocol,Maya Protocol,maya-protocol,Cross Chain Bridge,9080373.36
+2026-08-03,RISEx,Access Control,Improper Access Control,673012,Chain,direct_id,direct,risex,RISEx,risex,Derivatives,18959168.84
+2026-07-30,Set Protocol,Reentrancy,Reentrancy,9600,DeFi Protocol,direct_id,direct,set-protocol,Set Protocol,set-protocol,Indexes,8259142.98
+2026-07-26,WEMIX.FI Lend,Access Control,Improper Access Control,737000,DeFi Protocol,direct_id,family,wemix.fi-lend,WEMIX.FI Staking,wemix.fi-staking,Staking Pool,11972766.63
+2026-07-26,WEMIX.FI Lend,Access Control,Improper Access Control,737000,DeFi Protocol,direct_id,family,wemix.fi-lend,WEMIX Full Range Deposit,wemix-full-range-deposit,Dexs,817956.43
+2026-07-26,WEMIX.FI Lend,Access Control,Improper Access Control,737000,DeFi Protocol,direct_id,family,wemix.fi-lend,WEMIX Concentrated Range Deposit,wemix-concentrated-range-deposit,Dexs,1445663.05
+2026-07-17,Across,Bridge & Cross-Chain,Spoofed Event Log,4500000,DeFi Protocol,direct_id,direct,across,Across,across,Cross Chain Bridge,5780012.21
+2026-07-15,Ostium,Key Compromise,Private Key Compromised,23750000,DeFi Protocol,direct_id,direct,ostium,Ostium,ostium,Derivatives,1525410.65
+2026-07-05,Lazy Summer Protocol,Token & Share Accounting,Donation Attack,6040000,DeFi Protocol,direct_id,family,lazy-summer-protocol,Summer.fi Pro,summer.fi-pro,CDP Manager,6127376.49
+2026-06-25,Polymarket International,Frontend & Infrastructure,Frontend Compromise,3000000,DeFi Protocol,direct_id,family,polymarket-international,Polymarket Perps,polymarket-perps,Derivatives,69842427.73
+2026-06-25,Polymarket International,Frontend & Infrastructure,Frontend Compromise,3000000,DeFi Protocol,direct_id,direct,polymarket-international,Polymarket International,polymarket-international,Prediction Market,211480178.00
+2026-06-21,Taiko Bridge,Bridge & Cross-Chain,Forged Proof,1700000,Chain,direct_id,direct,taiko-bridge,Taiko Bridge,taiko-bridge,Canonical Bridge,1596987.85
+2026-06-10,Raydium AMM,Token & Share Accounting,Infinite Mint,1340000,DeFi Protocol,direct_id,direct,raydium-amm,Raydium AMM,raydium-amm,Dexs,681075284.58
+2026-06-10,Raydium AMM,Token & Share Accounting,Infinite Mint,1340000,DeFi Protocol,direct_id,family,raydium-amm,LaunchLab,launchlab,Launchpad,978332.09
+2026-05-31,Fluid Lending,Key Compromise,Private Key Compromised,215000,DeFi Protocol,direct_id,family,fluid-lending,Fluid Lite,fluid-lite,Yield Aggregator,142560013.35
+2026-05-31,Fluid Lending,Key Compromise,Private Key Compromised,215000,DeFi Protocol,direct_id,direct,fluid-lending,Fluid Lending,fluid-lending,Lending,605704427.84
+2026-05-31,Fluid Lending,Key Compromise,Private Key Compromised,215000,DeFi Protocol,direct_id,family,fluid-lending,Fluid DEX,fluid-dex,Dexs,162789241.08
+2026-05-30,Gravity Bridge,Key Compromise,Validator Key Compromised,5400000,DeFi Protocol,direct_id,direct,gravity-bridge,Gravity Bridge,gravity-bridge,Bridge,4133117.19
+2026-05-28,DxSale,Rugpull,Liquidity Rug,7300000,DeFi Protocol,direct_id,direct,dxsale,DxSale,dxsale,Launchpad,11931628.91
+2026-05-27,Stake DAO Yield,Key Compromise,Deployer Key Compromised,91000,DeFi Protocol,direct_id,direct,stake-dao-yield,Stake DAO Yield,stake-dao-yield,Yield,88715079.81
+2026-05-27,Stake DAO Yield,Key Compromise,Deployer Key Compromised,91000,DeFi Protocol,direct_id,family,stake-dao-yield,Crossworlds (by Stake DAO),crossworlds-(by-stake-dao),Risk Curators,1689593.16
+2026-05-22,Polymarket,Key Compromise,Private Key Compromised,700000,DeFi Protocol,family_name,family,,Polymarket Perps,polymarket-perps,Derivatives,69842427.73
+2026-05-22,Polymarket,Key Compromise,Private Key Compromised,700000,DeFi Protocol,family_name,family,,Polymarket International,polymarket-international,Prediction Market,211480178.00
+2026-05-15,THORChain DEX,Bridge & Cross-Chain,Bridge Logic Flaw,10700000,Chain,direct_id,direct,thorchain-dex,THORChain DEX,thorchain-dex,Dexs,49026043.78
+2026-05-11,Huma,Access Control,Improper Access Control,101400,DeFi Protocol,direct_id,direct,huma,Huma,huma,RWA,418726343.04
+2026-05-05,Ekubo,Access Control,Token Approval Abuse,1400000,DeFi Protocol,direct_id,direct,ekubo,Ekubo,ekubo,Dexs,22449148.85
+2026-04-29,Aftermath Perps,Protocol Logic,Withdrawal Logic Flaw,1140000,DeFi Protocol,direct_id,family,aftermath-perps,Aftermath afSUI,aftermath-afsui,Liquid Staking,951768.82
+2026-04-29,Aftermath Perps,Protocol Logic,Withdrawal Logic Flaw,1140000,DeFi Protocol,direct_id,family,aftermath-perps,Aftermath afLP,aftermath-aflp,Yield,4061025.75
+2026-04-26,Scallop Lend,Protocol Logic,Reward Logic Flaw,142000,DeFi Protocol,direct_id,direct,scallop-lend,Scallop Lend,scallop-lend,Lending,5179620.43
+2026-04-22,Kipseli,Input Validation,Missing Input Validation,72350,DeFi Protocol,direct_name,direct,kipseli,Kipseli,kipseli,Dexs,3607968.22
+2026-04-21,Volo Vault,Key Compromise,Private Key Compromised,3500000,DeFi Protocol,direct_id,family,volo-vault,Volo LST,volo-lst,Liquid Staking,12223663.27
+2026-04-21,Volo Vault,Key Compromise,Private Key Compromised,3500000,DeFi Protocol,direct_id,family,volo-vault,NAVI Lending,navi-lending,Lending,57450650.98
+2026-04-21,Volo Vault,Key Compromise,Private Key Compromised,3500000,DeFi Protocol,direct_id,family,volo-vault,NAVI Curator,navi-curator,Risk Curators,4308631.00
+2026-04-20,Juicebox V3,Input Validation,Missing Input Validation,52000,DeFi Protocol,direct_id,family,juicebox-v3,Juicebox V1,juicebox-v1,Launchpad,8363867.29
+2026-04-18,Kelp,Bridge & Cross-Chain,Cross-Chain Message Spoofing,293000000,DeFi Protocol,direct_id,family,kelp,Kernel,kernel,Restaking,787559.96
+2026-04-18,Kelp,Bridge & Cross-Chain,Cross-Chain Message Spoofing,293000000,DeFi Protocol,direct_id,direct,kelp,Kelp,kelp,Liquid Restaking,442482992.96
+2026-04-18,Kelp,Bridge & Cross-Chain,Cross-Chain Message Spoofing,293000000,DeFi Protocol,direct_id,family,kelp,Gain,gain,Onchain Capital Allocator,10702085.26
+2026-04-16,Rhea Lend,Oracle Manipulation,Spot Price Manipulation,18400000,DeFi Protocol,direct_id,family,rhea-lend,RHEA LST,rhea-lst,Liquid Staking,51644689.18
+2026-04-16,Rhea Lend,Oracle Manipulation,Spot Price Manipulation,18400000,DeFi Protocol,direct_id,direct,rhea-lend,Rhea Lend,rhea-lend,Lending,107746662.36
+2026-04-16,Rhea Lend,Oracle Manipulation,Spot Price Manipulation,18400000,DeFi Protocol,direct_id,family,rhea-lend,Rhea Dex,rhea-dex,Dexs,17219046.30
+2026-04-03,Silo V2,Oracle Manipulation,Oracle Misconfiguration,359000,DeFi Protocol,direct_id,family,silo-v2,Silo V3,silo-v3,Lending,681034.85
+2026-04-03,Silo V2,Oracle Manipulation,Oracle Misconfiguration,359000,DeFi Protocol,direct_id,direct,silo-v2,Silo V2,silo-v2,Lending,1473738.06
+2026-04-01,Drift Trade,Access Control,Proxy Upgrade Hijack,295000000,DeFi Protocol,direct_id,family,drift-trade,Drift Staked SOL,drift-staked-sol,Liquid Staking,79452939.89
+2026-03-28,GoonFi,Protocol Logic,Swap Logic Flaw,254000,DeFi Protocol,direct_id,direct,goonfi,GoonFi,goonfi,Dexs,3450647.60
+2026-03-21,Resolv USR,Frontend & Infrastructure,Key Leaked via Infrastructure,24500000,DeFi Protocol,direct_id,direct,resolv-usr,Resolv USR,resolv-usr,Basis Trading,5979747.56
+2026-03-15,Venus Core Pool,Token & Share Accounting,Donation Attack,3700000,DeFi Protocol,direct_id,family,venus-core-pool,Venus Isolated Pools,venus-isolated-pools,Lending,554448.28
+2026-03-15,Venus Core Pool,Token & Share Accounting,Donation Attack,3700000,DeFi Protocol,direct_id,family,venus-core-pool,Venus Flux,venus-flux,Lending,1058416.26
+2026-03-15,Venus Core Pool,Token & Share Accounting,Donation Attack,3700000,DeFi Protocol,direct_id,direct,venus-core-pool,Venus Core Pool,venus-core-pool,Lending,767898351.34
+2026-03-12,Stake DAO Yield,Access Control,Caller Impersonation,176000,DeFi Protocol,direct_id,direct,stake-dao-yield,Stake DAO Yield,stake-dao-yield,Yield,88715079.81
+2026-03-12,Stake DAO Yield,Access Control,Caller Impersonation,176000,DeFi Protocol,direct_id,family,stake-dao-yield,Crossworlds (by Stake DAO),crossworlds-(by-stake-dao),Risk Curators,1689593.16
+2026-03-12,Aave V3,Oracle Manipulation,Oracle Misconfiguration,862000,DeFi Protocol,direct_id,family,aave-v3,Aave V4,aave-v4,Lending,1071690714.14
+2026-03-12,Aave V3,Oracle Manipulation,Oracle Misconfiguration,862000,DeFi Protocol,direct_id,direct,aave-v3,Aave V3,aave-v3,Lending,12783774004.60
+2026-03-12,Aave V3,Oracle Manipulation,Oracle Misconfiguration,862000,DeFi Protocol,direct_id,family,aave-v3,Aave V2,aave-v2,Lending,74177403.51
+2026-03-12,Aave V3,Oracle Manipulation,Oracle Misconfiguration,862000,DeFi Protocol,direct_id,family,aave-v3,Aave V1,aave-v1,Lending,5524447.67
+2026-03-12,Aave V3,Oracle Manipulation,Oracle Misconfiguration,862000,DeFi Protocol,direct_id,family,aave-v3,Aave Horizon RWA,aave-horizon-rwa,Lending,211374371.23
+2026-03-11,BONK Fun,Frontend & Infrastructure,DNS Hijack,30000,ICO,family_name,family,,Bonk Staked SOL,bonk-staked-sol,Liquid Staking,4441609.32
+2026-03-09,Gondi V3,Access Control,Token Approval Abuse,230000,NFTfi,direct_id,direct,gondi-v3,Gondi V3,gondi-v3,NFT Lending,3259312.66
+2026-03-06,SolvBTC,Token & Share Accounting,Infinite Mint,2700000,DeFi Protocol,direct_id,family,solvbtc,SolvBTC LSTs,solvbtc-lsts,Restaked BTC,42871561.33
+2026-03-06,SolvBTC,Token & Share Accounting,Infinite Mint,2700000,DeFi Protocol,direct_id,direct,solvbtc,SolvBTC,solvbtc,Bridge,287700090.75
+2026-03-06,SolvBTC,Token & Share Accounting,Infinite Mint,2700000,DeFi Protocol,direct_id,family,solvbtc,Solv Strategies,solv-strategies,Onchain Capital Allocator,39889391.19
+2026-03-06,SolvBTC,Token & Share Accounting,Infinite Mint,2700000,DeFi Protocol,direct_id,family,solvbtc,Solv RWA,solv-rwa,RWA,6431623.28
+2026-03-06,SolvBTC,Token & Share Accounting,Infinite Mint,2700000,DeFi Protocol,direct_id,family,solvbtc,Solv Others,solv-others,Anchor BTC,546860.41
+2026-03-06,SolvBTC,Token & Share Accounting,Infinite Mint,2700000,DeFi Protocol,direct_id,family,solvbtc,Solv Basis Trading,solv-basis-trading,Basis Trading,124941583.54
+2026-03-02,Curve LlamaLend,Token & Share Accounting,Donation Attack,240000,DeFi Protocol,direct_id,family,curve-llamalend,Curve Stellar,curve-stellar,Dexs,1499117.43
+2026-03-02,Curve LlamaLend,Token & Share Accounting,Donation Attack,240000,DeFi Protocol,direct_id,family,curve-llamalend,Curve LlamaLend V2,curve-llamalend-v2,Lending,22365582.83
+2026-03-02,Curve LlamaLend,Token & Share Accounting,Donation Attack,240000,DeFi Protocol,direct_id,direct,curve-llamalend,Curve LlamaLend,curve-llamalend,Lending,82577765.32
+2026-03-02,Curve LlamaLend,Token & Share Accounting,Donation Attack,240000,DeFi Protocol,direct_id,family,curve-llamalend,Curve DEX,curve-dex,Dexs,865669620.41
+2026-03-02,Curve LlamaLend,Token & Share Accounting,Donation Attack,240000,DeFi Protocol,direct_id,family,curve-llamalend,crvUSD,crvusd,CDP,31853395.98
+2026-02-22,Blend Pools V2,Oracle Manipulation,Spot Price Manipulation,10970000,DeFi Protocol,direct_id,direct,blend-pools-v2,Blend Pools V2,blend-pools-v2,Lending,87515500.05
+2026-02-15,Moonwell Lending,Oracle Manipulation,Oracle Misconfiguration,1780000,DeFi Protocol,direct_id,family,moonwell-lending,Moonwell Vaults,moonwell-vaults,Onchain Capital Allocator,6476235.98
+2026-02-15,Moonwell Lending,Oracle Manipulation,Oracle Misconfiguration,1780000,DeFi Protocol,direct_id,direct,moonwell-lending,Moonwell Lending,moonwell-lending,Lending,4170747.70
+2026-01-29,Revert Lend,Protocol Logic,Staking Logic Flaw,50000,DeFi Protocol,direct_id,direct,revert-lend,Revert Lend,revert-lend,Lending,5125566.20
+2026-01-20,Makina,Oracle Manipulation,Spot Price Manipulation,4200000,DeFi Protocol,direct_id,direct,makina,Makina,makina,Onchain Capital Allocator,40026112.12
+2026-01-17,Meteora,Social Engineering,Impersonation Scam,1500000,DeFi Protocol,family_parent_id,family,,Meteora vaults,meteora-vaults,Yield Aggregator,33472048.87
+2026-01-17,Meteora,Social Engineering,Impersonation Scam,1500000,DeFi Protocol,family_parent_id,family,,Meteora DLMM Pro,meteora-dlmm-pro,Dexs,730784.25
+2026-01-17,Meteora,Social Engineering,Impersonation Scam,1500000,DeFi Protocol,family_parent_id,family,,Meteora DLMM,meteora-dlmm,Dexs,113401454.88
+2026-01-17,Meteora,Social Engineering,Impersonation Scam,1500000,DeFi Protocol,family_parent_id,family,,Meteora DAMM V2,meteora-damm-v2,Dexs,12358470.33
+2026-01-17,Meteora,Social Engineering,Impersonation Scam,1500000,DeFi Protocol,family_parent_id,family,,Meteora DAMM V1,meteora-damm-v1,Dexs,33905372.28
+2026-01-13,YO Protocol,Protocol Logic,Missing Slippage Check,3600000,DeFi Protocol,direct_name,direct,yo-protocol,YO Protocol,yo-protocol,Yield Aggregator,23900576.13
+2026-01-06,IPOR Fusion,Access Control,Arbitrary External Call,336580,DeFi Protocol,direct_id,direct,ipor-fusion,IPOR Fusion,ipor-fusion,Onchain Capital Allocator,50946314.33
+2025-12-18,Rari Capital,Access Control,Uninitialized Proxy,2000000,DeFi Protocol,direct_id,direct,rari-capital,Rari Capital,rari-capital,Yield Aggregator,768172.05
+2025-12-16,Yearn Finance,Token & Share Accounting,Donation Attack,300000,DeFi Protocol,direct_id,direct,yearn-finance,Yearn Finance,yearn-finance,Yield Aggregator,127713950.28
+2025-12-16,Yearn Finance,Token & Share Accounting,Donation Attack,300000,DeFi Protocol,direct_id,family,yearn-finance,Yearn Curating,yearn-curating,Risk Curators,22725252.86
+2025-12-12,Ribbon,Access Control,Improper Access Control,2700000,DeFi Protocol,direct_id,family,ribbon,Ribbon Earn,ribbon-earn,Options,750116.32
+2025-12-12,Ribbon,Access Control,Improper Access Control,2700000,DeFi Protocol,direct_id,direct,ribbon,Ribbon,ribbon,Options Vault,2607937.76
+2025-12-02,Goldfinch,Access Control,Token Approval Abuse,330000,DeFi Protocol,direct_id,direct,goldfinch,Goldfinch,goldfinch,Uncollateralized Lending,1070001.00
+2025-11-30,Yearn Ether,Token & Share Accounting,Incorrect Share Accounting,9000000,DeFi Protocol,direct_id,family,yearn-ether,Yearn Finance,yearn-finance,Yield Aggregator,127713950.28
+2025-11-30,Yearn Ether,Token & Share Accounting,Incorrect Share Accounting,9000000,DeFi Protocol,direct_id,family,yearn-ether,Yearn Curating,yearn-curating,Risk Curators,22725252.86
+2025-11-21,Aerodrome V1,Frontend & Infrastructure,DNS Hijack,700000,DeFi Protocol,direct_id,family,aerodrome-v1,Velodrome V3,velodrome-v3,Dexs,1971496.27
+2025-11-21,Aerodrome V1,Frontend & Infrastructure,DNS Hijack,700000,DeFi Protocol,direct_id,family,aerodrome-v1,Velodrome V2,velodrome-v2,Dexs,3604714.51
+2025-11-21,Aerodrome V1,Frontend & Infrastructure,DNS Hijack,700000,DeFi Protocol,direct_id,direct,aerodrome-v1,Aerodrome V1,aerodrome-v1,Dexs,40877080.57
+2025-11-21,Aerodrome V1,Frontend & Infrastructure,DNS Hijack,700000,DeFi Protocol,direct_id,family,aerodrome-v1,Aerodrome Slipstream,aerodrome-slipstream,Dexs,43263533.38
+2025-11-21,Aerodrome V1,Frontend & Infrastructure,DNS Hijack,700000,DeFi Protocol,direct_id,family,aerodrome-v1,Aerodrome Ignition,aerodrome-ignition,Launchpad,12890420.89
+2025-11-21,Aerodrome V1,Frontend & Infrastructure,DNS Hijack,700000,DeFi Protocol,direct_id,family,aerodrome-v1,Aero Slipstream,aero-slipstream,Dexs,136280458.80
+2025-11-21,Aerodrome V1,Frontend & Infrastructure,DNS Hijack,700000,DeFi Protocol,direct_id,family,aerodrome-v1,Aero Basic,aero-basic,Dexs,39867806.41
+2025-11-11,Polymarket,Social Engineering,Phishing,500000,DeFi Protocol,family_name,family,,Polymarket Perps,polymarket-perps,Derivatives,69842427.73
+2025-11-11,Polymarket,Social Engineering,Phishing,500000,DeFi Protocol,family_name,family,,Polymarket International,polymarket-international,Prediction Market,211480178.00
+2025-11-04,Moonwell Lending,Oracle Manipulation,Spot Price Manipulation,1000000,DeFi Protocol,direct_id,family,moonwell-lending,Moonwell Vaults,moonwell-vaults,Onchain Capital Allocator,6476235.98
+2025-11-04,Moonwell Lending,Oracle Manipulation,Spot Price Manipulation,1000000,DeFi Protocol,direct_id,direct,moonwell-lending,Moonwell Lending,moonwell-lending,Lending,4170747.70
+2025-11-03,Balancer V2,Token & Share Accounting,Rounding Error,128000000,DeFi Protocol,direct_id,family,balancer-v2,Balancer V3,balancer-v3,Dexs,2588078.78
+2025-11-03,Balancer V2,Token & Share Accounting,Rounding Error,128000000,DeFi Protocol,direct_id,direct,balancer-v2,Balancer V2,balancer-v2,Dexs,12613153.07
+2025-11-03,Balancer V2,Token & Share Accounting,Rounding Error,128000000,DeFi Protocol,direct_id,family,balancer-v2,Balancer V1,balancer-v1,Dexs,3562275.03
+2025-10-15,Typus Perp,Oracle Manipulation,Oracle Misconfiguration,3440000,DeFi Protocol,direct_id,family,typus-perp,Typus DOV,typus-dov,Options Vault,873973.54
+2025-10-04,Abracadabra Spell,Access Control,Improper Access Control,1700000,DeFi Protocol,direct_id,direct,abracadabra-spell,Abracadabra Spell,abracadabra-spell,CDP,3098546.18
+2025-09-14,Yala,Key Compromise,Deployer Key Compromised,7640000,Token,direct_id,direct,yala,Yala,yala,CDP,1432560.90
+2025-09-09,SwissBorg,Frontend & Infrastructure,API Key Compromised,41500000,CEX,direct_id,direct,swissborg,SwissBorg,swissborg,CEX,548941720.84
+2025-07-24,WOO X,Social Engineering,Phishing,14000000,CEX,direct_id,direct,woo-x,WOO X,woo-x,CEX,905844.84
+2025-07-19,CoinDCX,Key Compromise,Hot Wallet Key Compromised,44200000,CEX,direct_id,direct,coindcx,CoinDCX,coindcx,CEX,129971137.46
+2025-07-16,BigONE,Frontend & Infrastructure,Supply Chain Attack,27000000,CEX,direct_id,direct,bigone,BigONE,bigone,CEX,38142082.49
+2025-07-15,Arcadia V2,Reentrancy,Reentrancy,2500000,DeFi Protocol,direct_id,direct,arcadia-v2,Arcadia V2,arcadia-v2,Liquidity Manager,3819730.61
+2025-07-09,GMX V1 EVM,Reentrancy,Reentrancy,42000000,DeFi Protocol,direct_id,direct,gmx-v1-evm,GMX V1 EVM,gmx-v1-evm,Derivatives,2331811.11
+2025-07-09,GMX V1 EVM,Reentrancy,Reentrancy,42000000,DeFi Protocol,direct_id,family,gmx-v1-evm,GMX Solana,gmx-solana,Derivatives,14740116.19
+2025-07-09,GMX V1 EVM,Reentrancy,Reentrancy,42000000,DeFi Protocol,direct_id,family,gmx-v1-evm,GMX EVM,gmx-evm,Derivatives,146263300.19
+2025-07-08,Peapods Finance,Oracle Manipulation,Oracle Misconfiguration,207000,DeFi Protocol,direct_name,direct,peapods-finance,Peapods Finance,peapods-finance,Yield,866571.46
+2025-06-25,Resupply,Token & Share Accounting,Donation Attack,9600000,DeFi Protocol,direct_id,direct,resupply,Resupply,resupply,Lending,31286211.58
+2025-06-06,ALEX,Access Control,Caller Impersonation,8373000,DeFi Protocol,direct_id,direct,alex,ALEX,alex,Dexs,533188.36
+2025-05-27,Usual USD0,Input Validation,Missing Input Validation,43000,DeFi Protocol,direct_id,direct,usual-usd0,Usual USD0,usual-usd0,RWA,48324634.73
+2025-05-27,Usual USD0,Input Validation,Missing Input Validation,43000,DeFi Protocol,direct_id,family,usual-usd0,Usual ETH0,usual-eth0,Synthetics,1566722.57
+2025-05-22,Cetus CLMM,Token & Share Accounting,Arithmetic Error,223000000,DeFi Protocol,direct_id,direct,cetus-clmm,Cetus CLMM,cetus-clmm,Dexs,16958826.94
+2025-04-26,Term Finance,Oracle Manipulation,Oracle Misconfiguration,1650000,DeFi Protocol,family_name,family,,TermFinance Vaults,termfinance-vaults,Yield,1744166.02
+2025-04-26,Loopscale,Oracle Manipulation,Spot Price Manipulation,5800000,DeFi Protocol,family_name,family,,Loopscale Lending,loopscale-lending,Lending,42492942.89
+2025-04-26,Loopscale,Oracle Manipulation,Spot Price Manipulation,5800000,DeFi Protocol,family_name,family,,Loopscale Curation,loopscale-curation,Risk Curators,4839649.14
+2025-04-20,Bitget,Market Manipulation,Market Maker Bot Exploited,100000000,CEX,direct_id,direct,bitget,Bitget,bitget,CEX,4611235402.70
+2025-04-14,KiloEx,Oracle Manipulation,Spot Price Manipulation,7500000,DeFi Protocol,direct_id,direct,kiloex,KiloEx,kiloex,Derivatives,820183.98
+2025-03-29,Venus Core Pool,Token & Share Accounting,Donation Attack,902000,DeFi Protocol,direct_id,family,venus-core-pool,Venus Isolated Pools,venus-isolated-pools,Lending,554448.28
+2025-03-29,Venus Core Pool,Token & Share Accounting,Donation Attack,902000,DeFi Protocol,direct_id,family,venus-core-pool,Venus Flux,venus-flux,Lending,1058416.26
+2025-03-29,Venus Core Pool,Token & Share Accounting,Donation Attack,902000,DeFi Protocol,direct_id,direct,venus-core-pool,Venus Core Pool,venus-core-pool,Lending,767898351.34
+2025-03-25,Abracadabra Spell,Protocol Logic,Liquidation Logic Flaw,13000000,DeFi Protocol,direct_id,direct,abracadabra-spell,Abracadabra Spell,abracadabra-spell,CDP,3098546.18
+2025-03-21,Zoth ZeUSD,Key Compromise,Private Key Compromised,8850000,DeFi Protocol,direct_id,family,zoth-zeusd,ZTLN-P,ztln-p,RWA,2198080.24
+2025-03-18,four.meme,Access Control,Improper Access Control,80000,DeFi Protocol,direct_id,direct,four.meme,four.meme,four.meme,Launchpad,2701021.19
+2025-03-07,1inch Swap,Access Control,Arbitrary External Call,5000000,DeFi Protocol,direct_id,direct,1inch-swap,1inch Swap,1inch-swap,DEX Aggregator,2057177.01
+2025-03-01,Zoth ZeUSD,Protocol Logic,Swap Logic Flaw,285000,DeFi Protocol,direct_id,family,zoth-zeusd,ZTLN-P,ztln-p,RWA,2198080.24
+2025-02-21,Bybit,Social Engineering,Signer Phishing,1400000000,CEX,direct_id,direct,bybit,Bybit,bybit,CEX,12216985541.85
+2025-02-11,four.meme,Protocol Logic,Swap Logic Flaw,183000,DeFi Protocol,direct_id,direct,four.meme,four.meme,four.meme,Launchpad,2701021.19
+2025-01-23,Phemex,Key Compromise,Hot Wallet Key Compromised,85000000,CEX,direct_id,direct,phemex,Phemex,phemex,CEX,119920400.75
+2025-01-14,The Idols,Protocol Logic,Reward Logic Flaw,324000,DeFi Protocol,direct_id,direct,the-idols,The Idols,the-idols,Reserve Currency,4363934.01
+2024-11-18,Tectonic,Protocol Logic,Unknown,,DeFi Protocol,direct_id,direct,tectonic,Tectonic,tectonic,Lending,6077823.20
+2024-10-31,1inch Swap,Frontend & Infrastructure,Supply Chain Attack,723000,DeFi Protocol,direct_id,direct,1inch-swap,1inch Swap,1inch-swap,DEX Aggregator,2057177.01
+2024-09-20,BingX,Key Compromise,Hot Wallet Key Compromised,43300000,CEX,direct_id,direct,bingx,BingX,bingx,CEX,770070015.43
+2024-09-10,Indodax,Frontend & Infrastructure,Key Leaked via Infrastructure,25200000,CEX,direct_id,direct,indodax,Indodax,indodax,CEX,387705586.27
+2024-09-03,Penpie,Reentrancy,Reentrancy,27000000,DeFi Protocol,direct_id,family,penpie,Wompie,wompie,Yield,575121.55
+2024-09-03,Penpie,Reentrancy,Reentrancy,27000000,DeFi Protocol,direct_id,family,penpie,Radpie,radpie,Yield,5625941.56
+2024-09-03,Penpie,Reentrancy,Reentrancy,27000000,DeFi Protocol,direct_id,direct,penpie,Penpie,penpie,Yield,3067109.86
+2024-09-03,Penpie,Reentrancy,Reentrancy,27000000,DeFi Protocol,direct_id,family,penpie,Eigenpie,eigenpie,Liquid Restaking,2803434.11
+2024-08-28,Aave,Access Control,Arbitrary External Call,56000,DeFi Protocol,family_name,family,,Aave V4,aave-v4,Lending,1071690714.14
+2024-08-28,Aave,Access Control,Arbitrary External Call,56000,DeFi Protocol,family_name,family,,Aave V3,aave-v3,Lending,12783774004.60
+2024-08-28,Aave,Access Control,Arbitrary External Call,56000,DeFi Protocol,family_name,family,,Aave V2,aave-v2,Lending,74177403.51
+2024-08-28,Aave,Access Control,Arbitrary External Call,56000,DeFi Protocol,family_name,family,,Aave V1,aave-v1,Lending,5524447.67
+2024-08-28,Aave,Access Control,Arbitrary External Call,56000,DeFi Protocol,family_name,family,,Aave Horizon RWA,aave-horizon-rwa,Lending,211374371.23
+2024-08-06,Ronin Bridge,Access Control,Uninitialized Proxy,12000000,DeFi Protocol,direct_id,direct,ronin-bridge,Ronin Bridge,ronin-bridge,Canonical Bridge,1016022.68
+2024-07-23,dYdX V3,Frontend & Infrastructure,DNS Hijack,31000,DeFi Protocol,direct_id,family,dydx-v3,dYdX V4,dydx-v4,Derivatives,49014183.88
+2024-07-23,dYdX V3,Frontend & Infrastructure,DNS Hijack,31000,DeFi Protocol,direct_id,direct,dydx-v3,dYdX V3,dydx-v3,Derivatives,5384559.82
+2024-05-16,pump.fun,Key Compromise,Private Key Compromised,1900000,DeFi Protocol,direct_id,family,pump.fun,PumpSwap,pumpswap,Dexs,214377903.89
+2024-05-16,ALEX,Social Engineering,Phishing,4300000,DeFi Protocol,direct_id,direct,alex,ALEX,alex,Dexs,533188.36
+2024-05-07,SATURN,Oracle Manipulation,Spot Price Manipulation,9000,Token,direct_name,direct,saturn,Saturn,saturn,Stablecoin Wrapper,133939852.80
+2024-04-12,Zest,Oracle Manipulation,Spot Price Manipulation,1000000,DeFi Protocol,family_name,family,,Zest V2,zest-v2,Lending,26188468.80
+2024-04-12,Zest,Oracle Manipulation,Spot Price Manipulation,1000000,DeFi Protocol,family_name,family,,Zest V1,zest-v1,Lending,873147.65
+2024-03-20,Dolomite,Access Control,Improper Access Control,1800000,DeFi Protocol,direct_name,direct,dolomite,Dolomite,dolomite,Lending,18589653.44
+2024-03-05,WOOFi Swap,Oracle Manipulation,Spot Price Manipulation,8750000,DeFi Protocol,direct_id,direct,woofi-swap,WOOFi Swap,woofi-swap,Dexs,3414197.40
+2024-03-05,WOOFi Swap,Oracle Manipulation,Spot Price Manipulation,8750000,DeFi Protocol,direct_id,family,woofi-swap,WOOFi Earn,woofi-earn,Yield,3224371.08
+2024-02-24,BlueBerry,Oracle Manipulation,Spot Price Manipulation,1340000,DeFi Protocol,direct_name,direct,blueberry,Blueberry,blueberry,Yield,1388119.94
+2024-02-22,Tectonic,Protocol Logic,Unknown,250000,DeFi Protocol,direct_id,direct,tectonic,Tectonic,tectonic,Lending,6077823.20
+2024-02-21,Gain,Token & Share Accounting,Infinite Mint,3010000,Token,direct_id,family,gain,Kernel,kernel,Restaking,787559.96
+2024-02-21,Gain,Token & Share Accounting,Infinite Mint,3010000,Token,direct_id,family,gain,Kelp,kelp,Liquid Restaking,442482992.96
+2024-02-21,Gain,Token & Share Accounting,Infinite Mint,3010000,Token,direct_id,direct,gain,Gain,gain,Onchain Capital Allocator,10702085.26
+2024-01-30,Abracadabra Spell,Token & Share Accounting,Rounding Error,6500000,DeFi Protocol,direct_id,direct,abracadabra-spell,Abracadabra Spell,abracadabra-spell,CDP,3098546.18
+2024-01-04,Gamma,Oracle Manipulation,Spot Price Manipulation,4500000,DeFi Protocol,direct_id,direct,gamma,Gamma,gamma,Liquidity Manager,1694144.27
+2023-12-31,Orbit Bridge,Input Validation,Signature Verification Flaw,81700000,DeFi Protocol,direct_id,direct,orbit-bridge,Orbit Bridge,orbit-bridge,Bridge,4711738.81
+2023-12-13,Peapods Finance,Reentrancy,Reentrancy,231192,DeFi Protocol,direct_id,direct,peapods-finance,Peapods Finance,peapods-finance,Yield,866571.46
+2023-11-22,KyberSwap Elastic,Token & Share Accounting,Rounding Error,48000000,DeFi Protocol,direct_id,family,kyberswap-elastic,KyberSwap Classic,kyberswap-classic,Dexs,887560.34
+2023-11-22,HTX,Key Compromise,Hot Wallet Key Compromised,13600000,CEX,direct_id,direct,htx,HTX,htx,CEX,3080494319.45
+2023-11-18,SpookySwap,Frontend & Infrastructure,Frontend Compromise,5000,DeFi Protocol,family_name,family,,SpookySwap V2,spookyswap-v2,Dexs,536811.34
+2023-11-18,dYdX V3,Market Manipulation,Risk Parameter Abuse,9000000,DeFi Protocol,direct_id,family,dydx-v3,dYdX V4,dydx-v4,Derivatives,49014183.88
+2023-11-18,dYdX V3,Market Manipulation,Risk Parameter Abuse,9000000,DeFi Protocol,direct_id,direct,dydx-v3,dYdX V3,dydx-v3,Derivatives,5384559.82
+2023-11-10,Poloniex,Social Engineering,Malware,126000000,CEX,direct_id,direct,poloniex,Poloniex,poloniex,CEX,983027903.83
+2023-10-07,Arena SocialFi,Reentrancy,Reentrancy,2974530,Other,direct_id,family,arena-socialfi,Arena DEX,arena-dex,Dexs,1082240.21
+2023-09-25,HTX,Key Compromise,Hot Wallet Key Compromised,8000000,CEX,direct_id,direct,htx,HTX,htx,CEX,3080494319.45
+2023-09-19,Balancer V2,Frontend & Infrastructure,Frontend Compromise,238000,DeFi Protocol,direct_id,family,balancer-v2,Balancer V3,balancer-v3,Dexs,2588078.78
+2023-09-19,Balancer V2,Frontend & Infrastructure,Frontend Compromise,238000,DeFi Protocol,direct_id,direct,balancer-v2,Balancer V2,balancer-v2,Dexs,12613153.07
+2023-09-19,Balancer V2,Frontend & Infrastructure,Frontend Compromise,238000,DeFi Protocol,direct_id,family,balancer-v2,Balancer V1,balancer-v1,Dexs,3562275.03
+2023-08-27,Balancer V2,Oracle Manipulation,Spot Price Manipulation,800000,DeFi Protocol,direct_id,family,balancer-v2,Balancer V3,balancer-v3,Dexs,2588078.78
+2023-08-27,Balancer V2,Oracle Manipulation,Spot Price Manipulation,800000,DeFi Protocol,direct_id,direct,balancer-v2,Balancer V2,balancer-v2,Dexs,12613153.07
+2023-08-27,Balancer V2,Oracle Manipulation,Spot Price Manipulation,800000,DeFi Protocol,direct_id,family,balancer-v2,Balancer V1,balancer-v1,Dexs,3562275.03
+2023-08-18,Exactly,Access Control,Improper Access Control,7600000,DeFi Protocol,direct_id,direct,exactly,Exactly,exactly,Lending,10033427.32
+2023-07-30,Curve DEX,Reentrancy,Vyper Compiler Bug,61700000,DeFi Protocol,direct_id,family,curve-dex,Curve Stellar,curve-stellar,Dexs,1499117.43
+2023-07-30,Curve DEX,Reentrancy,Vyper Compiler Bug,61700000,DeFi Protocol,direct_id,family,curve-dex,Curve LlamaLend V2,curve-llamalend-v2,Lending,22365582.83
+2023-07-30,Curve DEX,Reentrancy,Vyper Compiler Bug,61700000,DeFi Protocol,direct_id,family,curve-dex,Curve LlamaLend,curve-llamalend,Lending,82577765.32
+2023-07-30,Curve DEX,Reentrancy,Vyper Compiler Bug,61700000,DeFi Protocol,direct_id,direct,curve-dex,Curve DEX,curve-dex,Dexs,865669620.41
+2023-07-30,Curve DEX,Reentrancy,Vyper Compiler Bug,61700000,DeFi Protocol,direct_id,family,curve-dex,crvUSD,crvusd,CDP,31853395.98
+2023-07-10,Arcadia V1,Access Control,Improper Access Control,455000,DeFi Protocol,direct_id,family,arcadia-v1,Arcadia V2,arcadia-v2,Liquidity Manager,3819730.61
+2023-07-07,Multichain,Key Compromise,Validator Key Compromised,126000000,DeFi Protocol,direct_id,direct,multichain,Multichain,multichain,Bridge,31512644.79
+2023-06-30,Biswap,Access Control,Improper Access Control,72000,DeFi Protocol,family_name,family,,Biswap V2,biswap-v2,Dexs,3946436.19
+2023-06-15,Hyperliquid,Market Manipulation,Risk Parameter Abuse,37000,DeFi Protocol,family_name,family,,Hyperliquid Spot Orderbook,hyperliquid-spot-orderbook,Dexs,128106237.75
+2023-06-15,Hyperliquid,Market Manipulation,Risk Parameter Abuse,37000,DeFi Protocol,family_name,family,,Hyperliquid HLP,hyperliquid-hlp,Derivatives,139714164.84
+2023-06-15,Hyperliquid,Market Manipulation,Risk Parameter Abuse,37000,DeFi Protocol,family_name,family,,Hyperliquid Earn,hyperliquid-earn,Lending,1626016128.23
+2023-06-15,Hyperliquid,Market Manipulation,Risk Parameter Abuse,37000,DeFi Protocol,family_name,family,,Hyperliquid Bridge,hyperliquid-bridge,Bridge,5407401639.27
+2023-05-20,Tornado Cash,Governance,Malicious Proposal,2173500,DAO,direct_id,direct,tornado-cash,Tornado Cash,tornado-cash,Privacy,367393731.31
+2023-04-24,KuCoin,Social Engineering,Social Account Takeover,22628,CEX,direct_id,direct,kucoin,KuCoin,kucoin,CEX,1865292237.96
+2023-04-14,Bitrue,Key Compromise,Hot Wallet Key Compromised,23000000,CEX,direct_id,direct,bitrue,Bitrue,bitrue,CEX,58137418.31
+2023-04-13,Yearn Finance,Oracle Manipulation,Oracle Misconfiguration,11539000,DeFi Protocol,direct_id,direct,yearn-finance,Yearn Finance,yearn-finance,Yield Aggregator,127713950.28
+2023-04-13,Yearn Finance,Oracle Manipulation,Oracle Misconfiguration,11539000,DeFi Protocol,direct_id,family,yearn-finance,Yearn Curating,yearn-curating,Risk Curators,22725252.86
+2023-04-10,SushiSwap,Input Validation,Missing Input Validation,3300000,DeFi Protocol,direct_name,family,sushiswap,SushiSwap V3,sushiswap-v3,Dexs,27202957.24
+2023-04-10,SushiSwap,Input Validation,Missing Input Validation,3300000,DeFi Protocol,direct_name,direct,sushiswap,SushiSwap,sushiswap,Dexs,27199661.42
+2023-04-10,SushiSwap,Input Validation,Missing Input Validation,3300000,DeFi Protocol,direct_name,family,sushiswap,Sushi Stellar,sushi-stellar,Dexs,15684523.68
+2023-04-10,SushiSwap,Input Validation,Missing Input Validation,3300000,DeFi Protocol,direct_name,family,sushiswap,Sushi BentoBox,sushi-bentobox,Yield,1540325.13
+2023-03-30,Rocket Pool,Social Engineering,Phishing,3800000,Token,direct_id,direct,rocket-pool,Rocket Pool,rocket-pool,Liquid Staking,745442541.11
+2023-03-13,Euler V1,Token & Share Accounting,Donation Attack,197000000,DeFi Protocol,direct_id,family,euler-v1,Euler V2,euler-v2,Lending,167782399.54
+2023-02-15,Multichain,Input Validation,Signature Verification Flaw,130000,DeFi Protocol,direct_id,direct,multichain,Multichain,multichain,Bridge,31512644.79
+2023-02-10,dForce Lending,Reentrancy,Read-Only Reentrancy,3650000,DeFi Protocol,direct_id,family,dforce-lending,Unitus,unitus,Lending,4493526.10
+2023-02-04,Sperax USD,Token & Share Accounting,Unbacked Mint,250000,Token,direct_id,direct,sperax-usd,Sperax USD,sperax-usd,Yield Aggregator,500230.34
+2023-01-26,Robinhood,Social Engineering,Social Account Takeover,8200,CEX,direct_id,direct,robinhood,Robinhood,robinhood,CEX,10392955447.73
+2022-12-16,Raydium AMM,Social Engineering,Malware,4400000,DeFi Protocol,direct_id,direct,raydium-amm,Raydium AMM,raydium-amm,Dexs,681075284.58
+2022-12-16,Raydium AMM,Social Engineering,Malware,4400000,DeFi Protocol,direct_id,family,raydium-amm,LaunchLab,launchlab,Launchpad,978332.09
+2022-12-02,Ankr,Access Control,Improper Access Control,5000000,DeFi Protocol,direct_id,direct,ankr,Ankr,ankr,Liquid Staking,14818354.90
+2022-11-02,Save,Oracle Manipulation,Spot Price Manipulation,1260000,DeFi Protocol,direct_id,family,save,Save SOL,save-sol,Liquid Staking,3634896.81
+2022-11-02,Save,Oracle Manipulation,Spot Price Manipulation,1260000,DeFi Protocol,direct_id,direct,save,Save,save,Lending,48240114.88
+2022-11-01,Save,Market Manipulation,Risk Parameter Abuse,1026000,DeFi Protocol,direct_id,family,save,Save SOL,save-sol,Liquid Staking,3634896.81
+2022-11-01,Save,Market Manipulation,Risk Parameter Abuse,1026000,DeFi Protocol,direct_id,direct,save,Save,save,Lending,48240114.88
+2022-10-27,Team Finance,Input Validation,Missing Input Validation,15800000,DeFi Protocol,direct_id,direct,team-finance,Team Finance,team-finance,Token Locker,40266702.50
+2022-10-18,Moola Market,Oracle Manipulation,Spot Price Manipulation,8400000,DeFi Protocol,direct_id,direct,moola-market,Moola Market,moola-market,Lending,648598.15
+2022-10-04,Sovryn,Reentrancy,Reentrancy,1100000,DeFi Protocol,family_name,family,,Sovryn Zero,sovryn-zero,CDP,11469541.61
+2022-10-04,Sovryn,Reentrancy,Reentrancy,1100000,DeFi Protocol,family_name,family,,Sovryn Dex,sovryn-dex,Dexs,3779825.12
+2022-09-18,GMX V1 EVM,Market Manipulation,Stale Price Arbitrage,565000,DeFi Protocol,direct_id,direct,gmx-v1-evm,GMX V1 EVM,gmx-v1-evm,Derivatives,2331811.11
+2022-09-18,GMX V1 EVM,Market Manipulation,Stale Price Arbitrage,565000,DeFi Protocol,direct_id,family,gmx-v1-evm,GMX Solana,gmx-solana,Derivatives,14740116.19
+2022-09-18,GMX V1 EVM,Market Manipulation,Stale Price Arbitrage,565000,DeFi Protocol,direct_id,family,gmx-v1-evm,GMX EVM,gmx-evm,Derivatives,146263300.19
+2022-09-01,KyberSwap Classic,Frontend & Infrastructure,CDN Compromise,265000,DeFi Protocol,direct_id,direct,kyberswap-classic,KyberSwap Classic,kyberswap-classic,Dexs,887560.34
+2022-08-24,KaoyaSwap,Protocol Logic,Swap Logic Flaw,118000,DeFi Protocol,direct_id,direct,kaoyaswap,KaoyaSwap,kaoyaswap,Dexs,1080990.70
+2022-08-09,Curve DEX,Frontend & Infrastructure,DNS Hijack,575000,DeFi Protocol,direct_id,family,curve-dex,Curve Stellar,curve-stellar,Dexs,1499117.43
+2022-08-09,Curve DEX,Frontend & Infrastructure,DNS Hijack,575000,DeFi Protocol,direct_id,family,curve-dex,Curve LlamaLend V2,curve-llamalend-v2,Lending,22365582.83
+2022-08-09,Curve DEX,Frontend & Infrastructure,DNS Hijack,575000,DeFi Protocol,direct_id,family,curve-dex,Curve LlamaLend,curve-llamalend,Lending,82577765.32
+2022-08-09,Curve DEX,Frontend & Infrastructure,DNS Hijack,575000,DeFi Protocol,direct_id,direct,curve-dex,Curve DEX,curve-dex,Dexs,865669620.41
+2022-08-09,Curve DEX,Frontend & Infrastructure,DNS Hijack,575000,DeFi Protocol,direct_id,family,curve-dex,crvUSD,crvusd,CDP,31853395.98
+2022-08-01,Reaper Farm,Access Control,Improper Access Control,1700000,DeFi Protocol,direct_id,direct,reaper-farm,Reaper Farm,reaper-farm,Yield Aggregator,1015383.86
+2022-08-01,Nomad,Bridge & Cross-Chain,Forged Proof,190000000,DeFi Protocol,direct_id,direct,nomad,Nomad,nomad,Bridge,527189.91
+2022-07-28,Nirvana V1,Oracle Manipulation,Spot Price Manipulation,3500000,DeFi Protocol,direct_id,family,nirvana-v1,Nirvana V2,nirvana-v2,Reserve Currency,2200497.13
+2022-06-24,Ribbon,Frontend & Infrastructure,DNS Hijack,12000,DeFi Protocol,direct_id,family,ribbon,Ribbon Earn,ribbon-earn,Options,750116.32
+2022-06-24,Ribbon,Frontend & Infrastructure,DNS Hijack,12000,DeFi Protocol,direct_id,direct,ribbon,Ribbon,ribbon,Options Vault,2607937.76
+2022-06-24,Convex Finance,Frontend & Infrastructure,DNS Hijack,14000,DeFi Protocol,direct_id,direct,convex-finance,Convex Finance,convex-finance,Yield,301618989.87
+2022-06-16,Inverse Finance Frontier,Oracle Manipulation,Spot Price Manipulation,5800000,DeFi Protocol,direct_id,family,inverse-finance-frontier,Inverse Finance FiRM,inverse-finance-firm,CDP,13555428.18
+2022-05-14,Quickswap V3,Frontend & Infrastructure,DNS Hijack,107600,DeFi Protocol,direct_id,family,quickswap-v3,Quickswap V4,quickswap-v4,Dexs,1782068.11
+2022-05-14,Quickswap V3,Frontend & Infrastructure,DNS Hijack,107600,DeFi Protocol,direct_id,direct,quickswap-v3,Quickswap V3,quickswap-v3,Dexs,14546357.95
+2022-05-14,Quickswap V3,Frontend & Infrastructure,DNS Hijack,107600,DeFi Protocol,direct_id,family,quickswap-v3,Quickswap Dex,quickswap-dex,Dexs,19573582.86
+2022-05-11,Drift Trade,Market Manipulation,Risk Parameter Abuse,14500000,DeFi Protocol,direct_id,family,drift-trade,Drift Staked SOL,drift-staked-sol,Liquid Staking,79452939.89
+2022-05-04,MM Finance Cronos,Frontend & Infrastructure,DNS Hijack,2000000,DeFi Protocol,direct_id,direct,mm-finance-cronos,MM Finance Cronos,mm-finance-cronos,Dexs,870440.60
+2022-05-01,Rari Capital,Reentrancy,Reentrancy,80000000,DeFi Protocol,direct_id,direct,rari-capital,Rari Capital,rari-capital,Yield Aggregator,768172.05
+2022-04-30,Saddle Finance,Protocol Logic,Swap Logic Flaw,11000000,DeFi Protocol,direct_id,direct,saddle-finance,Saddle Finance,saddle-finance,Dexs,667535.02
+2022-04-02,Inverse Finance Frontier,Oracle Manipulation,Spot Price Manipulation,15600000,DeFi Protocol,direct_id,family,inverse-finance-frontier,Inverse Finance FiRM,inverse-finance-firm,CDP,13555428.18
+2022-03-23,Ronin Bridge,Key Compromise,Validator Key Compromised,624000000,DeFi Protocol,direct_id,direct,ronin-bridge,Ronin Bridge,ronin-bridge,Canonical Bridge,1016022.68
+2022-02-08,Superfluid,Input Validation,Missing Input Validation,8700000,DeFi Protocol,direct_id,direct,superfluid,Superfluid,superfluid,Payments,3937459.35
+2022-02-03,KlaySwap,Frontend & Infrastructure,Frontend Compromise,1900000,DeFi Protocol,family_name,family,,KlaySwap V1,klayswap-v1,Dexs,1744442.81
+2022-02-02,Portal,Input Validation,Signature Verification Flaw,326000000,DeFi Protocol,direct_id,direct,portal,Portal,portal,Bridge,870671864.72
+2022-01-18,Multichain,Input Validation,Missing Input Validation,1400000,DeFi Protocol,direct_id,direct,multichain,Multichain,multichain,Bridge,31512644.79
+2022-01-18,Crypto-com,Frontend & Infrastructure,Session Key Compromised,33700000,CEX,direct_id,family,crypto-com,Crypto.com Liquid Staking,crypto.com-liquid-staking,Liquid Staking,19594655.65
+2022-01-18,Crypto-com,Frontend & Infrastructure,Session Key Compromised,33700000,CEX,direct_id,direct,crypto-com,Crypto-com,crypto-com,CEX,1622724569.17
 2022-01-01,Tinyman,Token & Share Accounting,Incorrect Share Accounting,3000000,DeFi Protocol,direct_id,direct,tinyman,Tinyman,tinyman,Dexs,5286259.00
-2021-12-21,Gamma,Token & Share Accounting,Arithmetic Error,4500000,DeFi Protocol,direct_id,direct,gamma,Gamma,gamma,Liquidity Manager,1720315.70
-2021-12-21,Gamma,Reentrancy,Reentrancy,8200000,DeFi Protocol,direct_id,direct,gamma,Gamma,gamma,Liquidity Manager,1720315.70
-2021-12-02,Badger DAO,Frontend & Infrastructure,CDN Compromise,120000000,DeFi Protocol,direct_id,direct,badger-dao,Badger DAO,badger-dao,Yield Aggregator,2183999.44
-2021-11-15,Nerve,Protocol Logic,Swap Logic Flaw,537000,DeFi Protocol,direct_id,direct,nerve,Nerve,nerve,Dexs,862596.08
-2021-10-27,CREAM Lending,Oracle Manipulation,Spot Price Manipulation,130000000,DeFi Protocol,direct_id,family,cream-lending,CRETH2,creth2,Liquid Staking,1114165.21
-2021-09-29,Compound V2,Token & Share Accounting,Arithmetic Error,147000000,DeFi Protocol,direct_id,family,compound-v2,Compound V3,compound-v3,Lending,977676520.84
-2021-09-29,Compound V2,Token & Share Accounting,Arithmetic Error,147000000,DeFi Protocol,direct_id,direct,compound-v2,Compound V2,compound-v2,Lending,62179376.49
-2021-09-29,Compound V2,Token & Share Accounting,Arithmetic Error,147000000,DeFi Protocol,direct_id,family,compound-v2,Compound V1,compound-v1,Lending,2139595.58
-2021-08-30,CREAM Lending,Reentrancy,Reentrancy,18800000,DeFi Protocol,direct_id,family,cream-lending,CRETH2,creth2,Liquid Staking,1114165.21
-2021-08-29,xToken,Oracle Manipulation,Spot Price Manipulation,4500000,DeFi Protocol,direct_id,direct,xtoken,xToken,xtoken,Liquidity Manager,609623.23
-2021-07-22,THORChain DEX,Protocol Logic,Withdrawal Logic Flaw,8000000,DeFi Protocol,direct_id,direct,thorchain-dex,THORChain DEX,thorchain-dex,Dexs,49830247.24
-2021-07-16,Bunny,Token & Share Accounting,Unbacked Mint,2400000,DeFi Protocol,direct_id,direct,bunny,Bunny,bunny,Yield,2877962.31
-2021-07-15,THORChain DEX,Bridge & Cross-Chain,Bridge Logic Flaw,5000000,DeFi Protocol,direct_id,direct,thorchain-dex,THORChain DEX,thorchain-dex,Dexs,49830247.24
-2021-07-10,Multichain,Key Compromise,Weak Key Generation,7900000,CEX,direct_id,direct,multichain,Multichain,multichain,Bridge,31794323.85
-2021-06-29,THORChain DEX,Bridge & Cross-Chain,Bridge Logic Flaw,350000,DeFi Protocol,direct_id,direct,thorchain-dex,THORChain DEX,thorchain-dex,Dexs,49830247.24
-2021-06-16,Alchemix V2,Protocol Logic,Borrow Logic Flaw,6500000,DeFi Protocol,direct_id,family,alchemix-v2,Alchemix V3,alchemix-v3,Synthetics,30430317.07
-2021-05-29,Belt Finance,Token & Share Accounting,Incorrect Share Accounting,6300000,DeFi Protocol,direct_id,direct,belt-finance,Belt Finance,belt-finance,Yield,4777664.31
-2021-05-19,Bunny,Oracle Manipulation,Spot Price Manipulation,45000000,DeFi Protocol,direct_id,direct,bunny,Bunny,bunny,Yield,2877962.31
-2021-05-17,BearnFi,Protocol Logic,Withdrawal Logic Flaw,18000000,DeFi Protocol,direct_id,direct,bearnfi,BearnFi,bearnfi,Yield,587331.79
-2021-05-12,xToken,Oracle Manipulation,Spot Price Manipulation,24000000,DeFi Protocol,direct_id,direct,xtoken,xToken,xtoken,Liquidity Manager,609623.23
-2021-05-08,Rari Capital,Access Control,Arbitrary External Call,10000000,DeFi Protocol,direct_id,direct,rari-capital,Rari Capital,rari-capital,Yield Aggregator,769307.64
-2021-04-12,PancakeSwap,Access Control,Improper Access Control,1800000,DeFi Protocol,family_name,family,,Pancake StableSwap,pancake-stableswap,Dexs,3441196.74
-2021-04-12,PancakeSwap,Access Control,Improper Access Control,1800000,DeFi Protocol,family_name,family,,Pancake Infinity,pancake-infinity,Dexs,63663257.58
-2021-04-12,PancakeSwap,Access Control,Improper Access Control,1800000,DeFi Protocol,family_name,family,,Pancake AMM V3,pancake-amm-v3,Dexs,453440494.56
-2021-04-12,PancakeSwap,Access Control,Improper Access Control,1800000,DeFi Protocol,family_name,family,,Pancake AMM,pancake-amm,Dexs,1027115239.42
-2021-03-09,DODO AMM,Access Control,Improper Access Control,3800000,DeFi Protocol,direct_id,direct,dodo-amm,DODO AMM,dodo-amm,Dexs,14860665.78
-2021-02-05,Yearn Finance,Oracle Manipulation,Spot Price Manipulation,11000000,DeFi Protocol,direct_id,direct,yearn-finance,Yearn Finance,yearn-finance,Yield Aggregator,128720075.58
-2021-02-05,Yearn Finance,Oracle Manipulation,Spot Price Manipulation,11000000,DeFi Protocol,direct_id,family,yearn-finance,Yearn Curating,yearn-curating,Risk Curators,22581457.46
-2021-01-27,SushiSwap,Protocol Logic,Swap Logic Flaw,103842,DeFi Protocol,direct_id,family,sushiswap,SushiSwap V3,sushiswap-v3,Dexs,28226899.43
-2021-01-27,SushiSwap,Protocol Logic,Swap Logic Flaw,103842,DeFi Protocol,direct_id,direct,sushiswap,SushiSwap,sushiswap,Dexs,27435103.57
-2021-01-27,SushiSwap,Protocol Logic,Swap Logic Flaw,103842,DeFi Protocol,direct_id,family,sushiswap,Sushi Stellar,sushi-stellar,Dexs,15689367.82
-2021-01-27,SushiSwap,Protocol Logic,Swap Logic Flaw,103842,DeFi Protocol,direct_id,family,sushiswap,Sushi BentoBox,sushi-bentobox,Yield,1553262.06
-2021-01-25,Badger DAO,Protocol Logic,Swap Logic Flaw,103842,DeFi Protocol,direct_id,direct,badger-dao,Badger DAO,badger-dao,Yield Aggregator,2183999.44
-2020-11-30,SushiSwap,Access Control,Improper Access Control,15000,DeFi Protocol,direct_id,family,sushiswap,SushiSwap V3,sushiswap-v3,Dexs,28226899.43
-2020-11-30,SushiSwap,Access Control,Improper Access Control,15000,DeFi Protocol,direct_id,direct,sushiswap,SushiSwap,sushiswap,Dexs,27435103.57
-2020-11-30,SushiSwap,Access Control,Improper Access Control,15000,DeFi Protocol,direct_id,family,sushiswap,Sushi Stellar,sushi-stellar,Dexs,15689367.82
-2020-11-30,SushiSwap,Access Control,Improper Access Control,15000,DeFi Protocol,direct_id,family,sushiswap,Sushi BentoBox,sushi-bentobox,Yield,1553262.06
-2020-11-22,Pickle,Input Validation,Missing Input Validation,19700000,DeFi Protocol,direct_id,direct,pickle,Pickle,pickle,Yield Aggregator,3615458.83
-2020-10-26,Harvest Finance,Oracle Manipulation,Spot Price Manipulation,24000000,DeFi Protocol,direct_id,direct,harvest-finance,Harvest Finance,harvest-finance,Yield Aggregator,12045567.43
-2020-09-29,KuCoin,Key Compromise,Hot Wallet Key Compromised,281000000,CEX,direct_id,direct,kucoin,KuCoin,kucoin,CEX,1877446859.27
-2020-06-28,Balancer,Token & Share Accounting,Incorrect Share Accounting,500000,DeFi Protocol,family_name,family,,Balancer V3,balancer-v3,Dexs,2617011.24
-2020-06-28,Balancer,Token & Share Accounting,Incorrect Share Accounting,500000,DeFi Protocol,family_name,family,,Balancer V2,balancer-v2,Dexs,12655221.02
-2020-06-28,Balancer,Token & Share Accounting,Incorrect Share Accounting,500000,DeFi Protocol,family_name,family,,Balancer V1,balancer-v1,Dexs,3584286.82
-2020-06-18,Bancor V3,Access Control,Improper Access Control,544885,DeFi Protocol,direct_id,direct,bancor-v3,Bancor V3,bancor-v3,Dexs,8961235.38
-2020-06-18,Bancor V3,Access Control,Improper Access Control,544885,DeFi Protocol,direct_id,family,bancor-v3,Bancor V2.1,bancor-v2.1,Dexs,6292758.55
-2020-04-25,Hegic,Protocol Logic,Deposit Logic Flaw,28537,DeFi Protocol,direct_id,direct,hegic,Hegic,hegic,Options,583309.27
-2020-04-19,dForce Lending,Reentrancy,Reentrancy,25000000,DeFi Protocol,direct_id,family,dforce-lending,Unitus,unitus,Lending,4522056.62
-2020-04-18,Uniswap V1,Reentrancy,Reentrancy,220000,DeFi Protocol,direct_id,family,uniswap-v1,Uniswap V4,uniswap-v4,Dexs,928747276.35
-2020-04-18,Uniswap V1,Reentrancy,Reentrancy,220000,DeFi Protocol,direct_id,family,uniswap-v1,Uniswap V3,uniswap-v3,Dexs,1169047195.51
-2020-04-18,Uniswap V1,Reentrancy,Reentrancy,220000,DeFi Protocol,direct_id,family,uniswap-v1,Uniswap V2,uniswap-v2,Dexs,451049076.33
-2020-04-18,Uniswap V1,Reentrancy,Reentrancy,220000,DeFi Protocol,direct_id,direct,uniswap-v1,Uniswap V1,uniswap-v1,Dexs,2552413.31
-2019-09-28,Chain Fusion,Key Compromise,Private Key Compromised,6400000,DeFi Protocol,direct_id,direct,chain-fusion,Chain Fusion,chain-fusion,Decentralized BTC,17487221.89
-2019-06-27,Bitrue,Access Control,Improper Access Control,4700000,CEX,direct_id,direct,bitrue,Bitrue,bitrue,CEX,59500870.66
-2019-06-25,Synthetix v1+v2,Oracle Manipulation,Oracle Misconfiguration,,DeFi Protocol,direct_id,family,synthetix-v1+v2,Synthetix V4,synthetix-v4,Derivatives,731791.07
-2019-05-07,Binance CEX,Key Compromise,Hot Wallet Key Compromised,40000000,CEX,direct_id,direct,binance-cex,Binance CEX,binance-cex,CEX,101304288326.63
-2018-11-07,Gate,Frontend & Infrastructure,Supply Chain Attack,,CEX,direct_id,direct,gate,Gate,gate,CEX,4708819099.40
-2018-07-09,Bancor V3,Key Compromise,Hot Wallet Key Compromised,23500000,DeFi Protocol,direct_id,direct,bancor-v3,Bancor V3,bancor-v3,Dexs,8961235.38
-2018-07-09,Bancor V3,Key Compromise,Hot Wallet Key Compromised,23500000,DeFi Protocol,direct_id,family,bancor-v3,Bancor V2.1,bancor-v2.1,Dexs,6292758.55
-2018-04-21,Gate,Key Compromise,Private Key Compromised,235000000,CEX,direct_id,direct,gate,Gate,gate,CEX,4708819099.40
-2016-08-02,Bitfinex,Key Compromise,Hot Wallet Key Compromised,72000000,CEX,direct_id,direct,bitfinex,Bitfinex,bitfinex,CEX,10344698059.21
-2015-05-22,Bitfinex,Key Compromise,Hot Wallet Key Compromised,329000,CEX,direct_id,direct,bitfinex,Bitfinex,bitfinex,CEX,10344698059.21
-2015-01-05,Bitstamp,Social Engineering,Phishing,5200000,CEX,direct_id,direct,bitstamp,Bitstamp,bitstamp,CEX,3040356982.48
-2014-03-04,Poloniex,Protocol Logic,Withdrawal Logic Flaw,50000,CEX,direct_id,direct,poloniex,Poloniex,poloniex,CEX,971381339.52
+2021-12-21,Gamma,Token & Share Accounting,Arithmetic Error,4500000,DeFi Protocol,direct_id,direct,gamma,Gamma,gamma,Liquidity Manager,1694144.27
+2021-12-21,Gamma,Reentrancy,Reentrancy,8200000,DeFi Protocol,direct_id,direct,gamma,Gamma,gamma,Liquidity Manager,1694144.27
+2021-12-02,Badger DAO,Frontend & Infrastructure,CDN Compromise,120000000,DeFi Protocol,direct_id,direct,badger-dao,Badger DAO,badger-dao,Yield Aggregator,2125579.46
+2021-11-15,Nerve,Protocol Logic,Swap Logic Flaw,537000,DeFi Protocol,direct_id,direct,nerve,Nerve,nerve,Dexs,861762.11
+2021-10-27,CREAM Lending,Oracle Manipulation,Spot Price Manipulation,130000000,DeFi Protocol,direct_id,family,cream-lending,CRETH2,creth2,Liquid Staking,1104826.98
+2021-09-29,Compound V2,Token & Share Accounting,Arithmetic Error,147000000,DeFi Protocol,direct_id,family,compound-v2,Compound V3,compound-v3,Lending,968984660.74
+2021-09-29,Compound V2,Token & Share Accounting,Arithmetic Error,147000000,DeFi Protocol,direct_id,direct,compound-v2,Compound V2,compound-v2,Lending,61495903.00
+2021-09-29,Compound V2,Token & Share Accounting,Arithmetic Error,147000000,DeFi Protocol,direct_id,family,compound-v2,Compound V1,compound-v1,Lending,2121620.13
+2021-08-30,CREAM Lending,Reentrancy,Reentrancy,18800000,DeFi Protocol,direct_id,family,cream-lending,CRETH2,creth2,Liquid Staking,1104826.98
+2021-08-29,xToken,Oracle Manipulation,Spot Price Manipulation,4500000,DeFi Protocol,direct_id,direct,xtoken,xToken,xtoken,Liquidity Manager,605388.34
+2021-07-22,THORChain DEX,Protocol Logic,Withdrawal Logic Flaw,8000000,DeFi Protocol,direct_id,direct,thorchain-dex,THORChain DEX,thorchain-dex,Dexs,49026043.78
+2021-07-16,Bunny,Token & Share Accounting,Unbacked Mint,2400000,DeFi Protocol,direct_id,direct,bunny,Bunny,bunny,Yield,2826623.52
+2021-07-15,THORChain DEX,Bridge & Cross-Chain,Bridge Logic Flaw,5000000,DeFi Protocol,direct_id,direct,thorchain-dex,THORChain DEX,thorchain-dex,Dexs,49026043.78
+2021-07-10,Multichain,Key Compromise,Weak Key Generation,7900000,CEX,direct_id,direct,multichain,Multichain,multichain,Bridge,31512644.79
+2021-06-29,THORChain DEX,Bridge & Cross-Chain,Bridge Logic Flaw,350000,DeFi Protocol,direct_id,direct,thorchain-dex,THORChain DEX,thorchain-dex,Dexs,49026043.78
+2021-06-16,Alchemix V2,Protocol Logic,Borrow Logic Flaw,6500000,DeFi Protocol,direct_id,family,alchemix-v2,Alchemix V3,alchemix-v3,Synthetics,30234867.27
+2021-05-29,Belt Finance,Token & Share Accounting,Incorrect Share Accounting,6300000,DeFi Protocol,direct_id,direct,belt-finance,Belt Finance,belt-finance,Yield,4696139.20
+2021-05-19,Bunny,Oracle Manipulation,Spot Price Manipulation,45000000,DeFi Protocol,direct_id,direct,bunny,Bunny,bunny,Yield,2826623.52
+2021-05-17,BearnFi,Protocol Logic,Withdrawal Logic Flaw,18000000,DeFi Protocol,direct_id,direct,bearnfi,BearnFi,bearnfi,Yield,588083.07
+2021-05-12,xToken,Oracle Manipulation,Spot Price Manipulation,24000000,DeFi Protocol,direct_id,direct,xtoken,xToken,xtoken,Liquidity Manager,605388.34
+2021-05-08,Rari Capital,Access Control,Arbitrary External Call,10000000,DeFi Protocol,direct_id,direct,rari-capital,Rari Capital,rari-capital,Yield Aggregator,768172.05
+2021-04-12,PancakeSwap,Access Control,Improper Access Control,1800000,DeFi Protocol,family_name,family,,Pancake StableSwap,pancake-stableswap,Dexs,3481156.41
+2021-04-12,PancakeSwap,Access Control,Improper Access Control,1800000,DeFi Protocol,family_name,family,,Pancake Infinity,pancake-infinity,Dexs,63535996.95
+2021-04-12,PancakeSwap,Access Control,Improper Access Control,1800000,DeFi Protocol,family_name,family,,Pancake AMM V3,pancake-amm-v3,Dexs,448554966.66
+2021-04-12,PancakeSwap,Access Control,Improper Access Control,1800000,DeFi Protocol,family_name,family,,Pancake AMM,pancake-amm,Dexs,1013448177.19
+2021-03-09,DODO AMM,Access Control,Improper Access Control,3800000,DeFi Protocol,direct_id,direct,dodo-amm,DODO AMM,dodo-amm,Dexs,14894661.59
+2021-02-05,Yearn Finance,Oracle Manipulation,Spot Price Manipulation,11000000,DeFi Protocol,direct_id,direct,yearn-finance,Yearn Finance,yearn-finance,Yield Aggregator,127713950.28
+2021-02-05,Yearn Finance,Oracle Manipulation,Spot Price Manipulation,11000000,DeFi Protocol,direct_id,family,yearn-finance,Yearn Curating,yearn-curating,Risk Curators,22725252.86
+2021-01-27,SushiSwap,Protocol Logic,Swap Logic Flaw,103842,DeFi Protocol,direct_id,family,sushiswap,SushiSwap V3,sushiswap-v3,Dexs,27202957.24
+2021-01-27,SushiSwap,Protocol Logic,Swap Logic Flaw,103842,DeFi Protocol,direct_id,direct,sushiswap,SushiSwap,sushiswap,Dexs,27199661.42
+2021-01-27,SushiSwap,Protocol Logic,Swap Logic Flaw,103842,DeFi Protocol,direct_id,family,sushiswap,Sushi Stellar,sushi-stellar,Dexs,15684523.68
+2021-01-27,SushiSwap,Protocol Logic,Swap Logic Flaw,103842,DeFi Protocol,direct_id,family,sushiswap,Sushi BentoBox,sushi-bentobox,Yield,1540325.13
+2021-01-25,Badger DAO,Protocol Logic,Swap Logic Flaw,103842,DeFi Protocol,direct_id,direct,badger-dao,Badger DAO,badger-dao,Yield Aggregator,2125579.46
+2020-11-30,SushiSwap,Access Control,Improper Access Control,15000,DeFi Protocol,direct_id,family,sushiswap,SushiSwap V3,sushiswap-v3,Dexs,27202957.24
+2020-11-30,SushiSwap,Access Control,Improper Access Control,15000,DeFi Protocol,direct_id,direct,sushiswap,SushiSwap,sushiswap,Dexs,27199661.42
+2020-11-30,SushiSwap,Access Control,Improper Access Control,15000,DeFi Protocol,direct_id,family,sushiswap,Sushi Stellar,sushi-stellar,Dexs,15684523.68
+2020-11-30,SushiSwap,Access Control,Improper Access Control,15000,DeFi Protocol,direct_id,family,sushiswap,Sushi BentoBox,sushi-bentobox,Yield,1540325.13
+2020-11-22,Pickle,Input Validation,Missing Input Validation,19700000,DeFi Protocol,direct_id,direct,pickle,Pickle,pickle,Yield Aggregator,3594787.23
+2020-10-26,Harvest Finance,Oracle Manipulation,Spot Price Manipulation,24000000,DeFi Protocol,direct_id,direct,harvest-finance,Harvest Finance,harvest-finance,Yield Aggregator,11884634.02
+2020-09-29,KuCoin,Key Compromise,Hot Wallet Key Compromised,281000000,CEX,direct_id,direct,kucoin,KuCoin,kucoin,CEX,1865292237.96
+2020-06-28,Balancer,Token & Share Accounting,Incorrect Share Accounting,500000,DeFi Protocol,family_name,family,,Balancer V3,balancer-v3,Dexs,2588078.78
+2020-06-28,Balancer,Token & Share Accounting,Incorrect Share Accounting,500000,DeFi Protocol,family_name,family,,Balancer V2,balancer-v2,Dexs,12613153.07
+2020-06-28,Balancer,Token & Share Accounting,Incorrect Share Accounting,500000,DeFi Protocol,family_name,family,,Balancer V1,balancer-v1,Dexs,3562275.03
+2020-06-18,Bancor V3,Access Control,Improper Access Control,544885,DeFi Protocol,direct_id,direct,bancor-v3,Bancor V3,bancor-v3,Dexs,8719416.95
+2020-06-18,Bancor V3,Access Control,Improper Access Control,544885,DeFi Protocol,direct_id,family,bancor-v3,Bancor V2.1,bancor-v2.1,Dexs,6167611.38
+2020-04-25,Hegic,Protocol Logic,Deposit Logic Flaw,28537,DeFi Protocol,direct_id,direct,hegic,Hegic,hegic,Options,569531.77
+2020-04-19,dForce Lending,Reentrancy,Reentrancy,25000000,DeFi Protocol,direct_id,family,dforce-lending,Unitus,unitus,Lending,4493526.10
+2020-04-18,Uniswap V1,Reentrancy,Reentrancy,220000,DeFi Protocol,direct_id,family,uniswap-v1,Uniswap V4,uniswap-v4,Dexs,923755016.71
+2020-04-18,Uniswap V1,Reentrancy,Reentrancy,220000,DeFi Protocol,direct_id,family,uniswap-v1,Uniswap V3,uniswap-v3,Dexs,1154875562.75
+2020-04-18,Uniswap V1,Reentrancy,Reentrancy,220000,DeFi Protocol,direct_id,family,uniswap-v1,Uniswap V2,uniswap-v2,Dexs,621409866.92
+2020-04-18,Uniswap V1,Reentrancy,Reentrancy,220000,DeFi Protocol,direct_id,direct,uniswap-v1,Uniswap V1,uniswap-v1,Dexs,2514918.80
+2019-09-28,Chain Fusion,Key Compromise,Private Key Compromised,6400000,DeFi Protocol,direct_id,direct,chain-fusion,Chain Fusion,chain-fusion,Decentralized BTC,17142248.81
+2019-06-27,Bitrue,Access Control,Improper Access Control,4700000,CEX,direct_id,direct,bitrue,Bitrue,bitrue,CEX,58137418.31
+2019-06-25,Synthetix v1+v2,Oracle Manipulation,Oracle Misconfiguration,,DeFi Protocol,direct_id,family,synthetix-v1+v2,Synthetix V4,synthetix-v4,Derivatives,731306.38
+2019-05-07,Binance CEX,Key Compromise,Hot Wallet Key Compromised,40000000,CEX,direct_id,direct,binance-cex,Binance CEX,binance-cex,CEX,99962159173.77
+2018-11-07,Gate,Frontend & Infrastructure,Supply Chain Attack,,CEX,direct_id,direct,gate,Gate,gate,CEX,4663960334.95
+2018-07-09,Bancor V3,Key Compromise,Hot Wallet Key Compromised,23500000,DeFi Protocol,direct_id,direct,bancor-v3,Bancor V3,bancor-v3,Dexs,8719416.95
+2018-07-09,Bancor V3,Key Compromise,Hot Wallet Key Compromised,23500000,DeFi Protocol,direct_id,family,bancor-v3,Bancor V2.1,bancor-v2.1,Dexs,6167611.38
+2018-04-21,Gate,Key Compromise,Private Key Compromised,235000000,CEX,direct_id,direct,gate,Gate,gate,CEX,4663960334.95
+2016-08-02,Bitfinex,Key Compromise,Hot Wallet Key Compromised,72000000,CEX,direct_id,direct,bitfinex,Bitfinex,bitfinex,CEX,10032452041.95
+2015-05-22,Bitfinex,Key Compromise,Hot Wallet Key Compromised,329000,CEX,direct_id,direct,bitfinex,Bitfinex,bitfinex,CEX,10032452041.95
+2015-01-05,Bitstamp,Social Engineering,Phishing,5200000,CEX,direct_id,direct,bitstamp,Bitstamp,bitstamp,CEX,3136162761.05
+2014-03-04,Poloniex,Protocol Logic,Withdrawal Logic Flaw,50000,CEX,direct_id,direct,poloniex,Poloniex,poloniex,CEX,983027903.83
