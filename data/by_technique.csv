@@ -1,11 +1,11 @@
 technique,dominant_classification,hacks,share_of_hacks_pct,hacks_last_2y,losses_usd,losses_last_2y_usd,median_loss_usd
-Improper Access Control,Access Control,146,9.84,49,1194397151.00,85427783.00,590000.00
-Spot Price Manipulation,Oracle Manipulation,140,9.44,52,840575851.45,101770702.45,693500.00
-Unknown,Protocol Logic,107,7.22,69,104206749.00,84412983.00,132377.00
-Private Key Compromised,Key Compromise,78,5.26,39,1262163527.00,225248817.00,2700000.00
+Improper Access Control,Access Control,146,9.83,49,1194397151.00,85427783.00,590000.00
+Spot Price Manipulation,Oracle Manipulation,140,9.43,52,840575851.45,101770702.45,693500.00
+Unknown,Protocol Logic,107,7.21,69,104206749.00,84412983.00,132377.00
+Private Key Compromised,Key Compromise,78,5.25,39,1262163527.00,225248817.00,2700000.00
 Missing Input Validation,Input Validation,61,4.11,23,338444912.53,15624310.53,466000.00
-Hot Wallet Key Compromised,Key Compromise,60,4.05,11,3084392500.00,632375000.00,17350000.00
-Reentrancy,Reentrancy,59,3.98,7,385341038.36,44656523.36,1400000.00
+Hot Wallet Key Compromised,Key Compromise,60,4.04,11,3084392500.00,632375000.00,17350000.00
+Reentrancy,Reentrancy,59,3.97,7,385341038.36,44656523.36,1400000.00
 Incorrect Share Accounting,Token & Share Accounting,50,3.37,30,69885203.36,20218203.36,198900.00
 Key Leaked via Infrastructure,Frontend & Infrastructure,49,3.30,17,6734307150.00,6438632150.00,4208000.00
 Swap Logic Flaw,Protocol Logic,41,2.76,19,53333029.88,5116468.88,191741.44
@@ -13,17 +13,17 @@ Arithmetic Error,Token & Share Accounting,38,2.56,18,564789615.00,317143215.00,8
 Withdrawal Logic Flaw,Protocol Logic,38,2.56,19,61899347.16,20655174.16,395000.00
 Infinite Mint,Token & Share Accounting,37,2.49,11,213565912.00,21196000.00,980000.00
 Arbitrary External Call,Access Control,34,2.29,14,37923508.00,9820530.00,716000.00
-Reward Logic Flaw,Protocol Logic,33,2.23,12,38765951.00,7096313.00,142000.00
-Phishing,Social Engineering,29,1.96,5,871993000.00,17700000.00,1735000.00
-Token Approval Abuse,Access Control,25,1.69,14,28908868.00,8839868.00,315000.00
-Admin Drain,Rugpull,21,1.42,3,180722316.00,4145000.00,2815000.00
+Reward Logic Flaw,Protocol Logic,33,2.22,12,38765951.00,7096313.00,142000.00
+Phishing,Social Engineering,29,1.95,5,871993000.00,17700000.00,1735000.00
+Token Approval Abuse,Access Control,25,1.68,13,28908868.00,8539868.00,315000.00
+Admin Drain,Rugpull,21,1.41,3,180722316.00,4145000.00,2815000.00
 DNS Hijack,Frontend & Infrastructure,20,1.35,6,6947600.00,1930000.00,240000.00
 Signature Verification Flaw,Input Validation,19,1.28,12,441285506.00,29955506.00,440000.00
 Forged Proof,Bridge & Cross-Chain,19,1.28,10,265452500.00,44033000.00,2260000.00
 Malicious Proposal,Governance,19,1.28,11,63149178.00,42904674.00,2173500.00
+Bridge Logic Flaw,Bridge & Cross-Chain,19,1.28,12,46518867.55,35079031.55,800000.00
 Oracle Misconfiguration,Oracle Manipulation,19,1.28,12,27948500.00,11895500.00,894500.00
-Bridge Logic Flaw,Bridge & Cross-Chain,18,1.21,11,35618867.55,24179031.55,768221.08
-Rounding Error,Token & Share Accounting,17,1.15,7,197333982.87,136901374.87,234000.00
+Rounding Error,Token & Share Accounting,17,1.14,7,197333982.87,136901374.87,234000.00
 Donation Attack,Token & Share Accounting,16,1.08,7,372949000.00,145252000.00,1501000.00
 Malware,Social Engineering,13,0.88,2,331099000.00,118000000.00,4600000.00
 Weak Key Generation,Key Compromise,12,0.81,6,3832740000.00,160340000.00,2350000.00
@@ -50,10 +50,10 @@ Incorrect Fee Accounting,Token & Share Accounting,6,0.40,3,7808500.00,908500.00,
 Signer Phishing,Social Engineering,5,0.34,2,1637090000.00,1402000000.00,2000000.00
 Database Breach,Frontend & Infrastructure,5,0.34,2,224050000.00,2050000.00,2000000.00
 Flashloan Governance Attack,Governance,5,0.34,2,186881000.00,5020000.00,820000.00
+Delegatecall Hijack,Access Control,5,0.34,2,50257447.00,11307447.00,11300000.00
 Social Account Takeover,Social Engineering,5,0.34,1,3180713.00,479885.00,479885.00
 Proof Verifier Bug,Bridge & Cross-Chain,4,0.27,3,572872262.00,2872262.00,1433631.00
 CDN Compromise,Frontend & Infrastructure,4,0.27,0,131465000.00,0,5600000.00
-Delegatecall Hijack,Access Control,4,0.27,1,50250000.00,11300000.00,12650000.00
 Borrow Logic Flaw,Protocol Logic,4,0.27,0,45402000.00,0,3625000.00
 Read-Only Reentrancy,Reentrancy,4,0.27,0,11125000.00,0,3350000.00
 Redeem Logic Flaw,Protocol Logic,4,0.27,2,4197100.00,206100.00,1044300.00

@@ -1,14 +1,14 @@
 classification,hacks,share_of_hacks_pct,hacks_last_2y,losses_usd,losses_last_2y_usd,share_of_losses_pct,median_loss_usd,top_technique,top_target_type
-Access Control,244,16.45,101,1972136788.00,511378442.00,7.07,630000.00,Improper Access Control,DeFi Protocol
-Protocol Logic,217,14.63,101,392907640.04,188438965.04,1.41,236000.00,Unknown,DeFi Protocol
-Token & Share Accounting,180,12.14,88,1466948879.23,666105959.23,5.26,339000.00,Incorrect Share Accounting,DeFi Protocol
-Key Compromise,175,11.80,69,9172312020.00,1071071781.00,32.90,5201000.00,Private Key Compromised,DeFi Protocol
-Oracle Manipulation,169,11.40,67,900559951.45,114370802.45,3.23,800000.00,Spot Price Manipulation,DeFi Protocol
-Frontend & Infrastructure,121,8.16,45,7537068760.00,6654341160.00,27.03,1950000.00,Key Leaked via Infrastructure,DeFi Protocol
+Access Control,245,16.50,101,1972144235.00,511085889.00,7.07,620000.00,Improper Access Control,DeFi Protocol
+Protocol Logic,217,14.61,101,392907640.04,188438965.04,1.41,236000.00,Unknown,DeFi Protocol
+Token & Share Accounting,180,12.12,88,1466948879.23,666105959.23,5.26,339000.00,Incorrect Share Accounting,DeFi Protocol
+Key Compromise,175,11.78,69,9172312020.00,1071071781.00,32.88,5201000.00,Private Key Compromised,DeFi Protocol
+Oracle Manipulation,169,11.38,67,900559951.45,114370802.45,3.23,800000.00,Spot Price Manipulation,DeFi Protocol
+Frontend & Infrastructure,121,8.15,45,7537068760.00,6654341160.00,27.02,1950000.00,Key Leaked via Infrastructure,DeFi Protocol
 Input Validation,84,5.66,38,781128402.53,46909800.53,2.80,427000.00,Missing Input Validation,DeFi Protocol
-Reentrancy,64,4.32,7,458166038.36,44656523.36,1.64,1550000.00,Reentrancy,DeFi Protocol
+Reentrancy,64,4.31,7,458166038.36,44656523.36,1.64,1550000.00,Reentrancy,DeFi Protocol
+Bridge & Cross-Chain,62,4.18,42,1551969408.55,727140072.55,5.56,1914294.69,Bridge Logic Flaw,DeFi Protocol
 Social Engineering,62,4.18,14,2956488513.00,1551309885.00,10.60,2000000.00,Phishing,DeFi Protocol
-Bridge & Cross-Chain,61,4.11,41,1541069408.55,716240072.55,5.53,1828589.38,Forged Proof,DeFi Protocol
 Rugpull,42,2.83,6,284680316.00,11614600.00,1.02,2115000.00,Admin Drain,DeFi Protocol
 Unclassified,28,1.89,28,33878664.00,33878664.00,0.12,129838.50,Unknown,DeFi Protocol
 Governance,24,1.62,13,250030178.00,47924674.00,0.90,1876750.00,Malicious Proposal,DeFi Protocol
